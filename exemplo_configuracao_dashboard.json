@@ -1,0 +1,42 @@
+{
+  "titulo": "POC Fábrica de Bolos - Dashboard ML Personalizado",
+  "icone_pagina": "🧁",
+  "layout": "wide",
+  "porta": 8502,
+  "tema": "light",
+  "cores": {
+    "primaria": "#FF6B6B",
+    "secundaria": "#4ECDC4",
+    "sucesso": "#45B7D1",
+    "aviso": "#FFA07A",
+    "erro": "#FF6B6B"
+  },
+  "altura_grafico": 450,
+  "template_plotly": "plotly_white",
+  "filtros_padrao": {
+    "periodo_historico": 730,
+    "tipos_bolo_padrao": "Todos"
+  },
+  "cache_ttl": 600,
+  "cache_max_entries": 200,
+  "secoes": [
+    "Visão Geral",
+    "Demanda Histórica",
+    "Previsões",
+    "Análise de Custos",
+    "Impacto de Feriados",
+    "Padrões Semanais",
+    "Sazonalidade"
+  ],
+  "opcoes_avancadas": {
+    "mostrar_alertas_detalhados": true,
+    "habilitar_download_dados": true,
+    "mostrar_metricas_tecnicas": true,
+    "auto_refresh_segundos": 300
+  },
+  "personalizacao": {
+    "logo_empresa": "",
+    "rodape_personalizado": "© 2024 Fábrica de Bolos ML - Versão Personalizada",
+    "contato_suporte": "suporte@fabricabolos.com"
+  }
+}

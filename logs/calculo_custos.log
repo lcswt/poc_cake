@@ -1,0 +1,3 @@
+2026-01-09 22:18:45,467 - calculo_custos - INFO - exemplo_logging_modulos_diferentes:213 - Módulo calculo_custos inicializado com sucesso
+2026-01-09 22:18:45,468 - calculo_custos - INFO - log_inicio_operacao:159 - Iniciando operacao_calculo_custos
+2026-01-09 22:18:45,478 - calculo_custos - INFO - log_fim_operacao:190 - Operação operacao_calculo_custos concluída com sucesso

@@ -1,0 +1,25 @@
+============================================================
+RELATÓRIO DE MANUTENÇÃO DE LOGS
+============================================================
+Data/Hora: 2026-01-09 22:19:19
+Duração: 0.00 segundos
+
+RESULTADOS DA MANUTENÇÃO:
+  Arquivos comprimidos: 0
+  Arquivos removidos: 0
+
+ESTATÍSTICAS DOS LOGS:
+                        ANTES    DEPOIS   DIFERENÇA
+--------------------------------------------------
+Total de arquivos:         15        15         +0
+Tamanho total (MB):       0.0       0.0       +0.0
+Arquivos de backup:         0         0         +0
+
+CONFIGURAÇÃO ATUAL:
+  Nível de logging: INFO
+  Tamanho máximo por arquivo: 10 MB
+  Número de backups: 5
+  Dias de retenção: 30
+  Compressão ativa: True
+
+============================================================

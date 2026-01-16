@@ -1,0 +1,42 @@
+====================================================================================================
+RELATÓRIO DE VALIDAÇÃO COMPLETA DO SISTEMA - POC FÁBRICA DE BOLOS ML
+====================================================================================================
+Data/Hora Início: 2026-01-11T15:49:06.334483
+Data/Hora Fim: 2026-01-11T15:49:09.339258
+Tempo Total: 3.0 segundos
+Status Geral: FALHA_CRITICA
+Pontuação: 33.3/100
+
+🔄 VALIDAÇÃO DO PIPELINE
+--------------------------------------------------
+Status: ❌ FALHA
+Tempo de Execução: 0.2s
+Etapas Testadas: 0
+Etapas com Falha: 1
+Falhas: geracao
+
+📊 VALIDAÇÃO DO DASHBOARD
+--------------------------------------------------
+Status: ❌ FALHA
+Tempo de Validação: 0.5s
+Problemas Encontrados:
+  • Componente crítico com problemas: dados
+  • Componente crítico com problemas: dependencias
+  • Dados diários não encontrados
+  • Dados mensais não encontrados
+  • Dados críticos não puderam ser carregados
+
+⚡ VALIDAÇÃO DE PERFORMANCE
+--------------------------------------------------
+Status: ✅ SUCESSO
+
+Benchmarks:
+  • operacoes_memoria: 0.014s
+
+📋 RESUMO FINAL
+------------------------------
+Validações Executadas: pipeline, dashboard, performance
+Sucessos: performance
+Falhas: pipeline, dashboard
+
+====================================================================================================

@@ -1,0 +1,20 @@
+{
+  "inicio_pipeline": "2026-01-11T15:51:41.563631",
+  "etapas_executadas": [],
+  "etapas_puladas": [],
+  "etapas_falharam": [
+    "geracao"
+  ],
+  "resultados_por_etapa": {
+    "geracao": {
+      "sucesso": false,
+      "erro": "[WinError 5] Acesso negado: 'C:\\\\Users\\\\NextPage dev 08\\\\Desktop\\\\Study\\\\poc\\\\cake2.0\\\\dados\\\\bronze\\\\vendas_diarias.csv'",
+      "tempo_execucao": 5.125957,
+      "inicio": "2026-01-11T15:51:41.564279",
+      "fim": "2026-01-11T15:51:46.690236"
+    }
+  },
+  "fim_pipeline": "2026-01-11T15:51:46.690798",
+  "tempo_total": 5.127167,
+  "sucesso_geral": false
+}

@@ -1,0 +1,2 @@
+2026-01-09 22:18:45,258 - exemplo_operacoes - INFO - log_inicio_operacao:157 - Iniciando processamento_dados com parâmetros: arquivo_entrada=dados/bronze/vendas_diarias.csv, registros_esperados=1000, modo=completo
+2026-01-09 22:18:45,359 - exemplo_operacoes - INFO - log_fim_operacao:190 - Operação processamento_dados concluída com sucesso - Dados processados com sucesso (registros_processados=1000, tempo_execucao=0.1)

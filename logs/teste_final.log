@@ -1,0 +1,4 @@
+2026-01-09 22:19:36,291 - teste_final - DEBUG - <module>:4 - Teste DEBUG
+2026-01-09 22:19:36,291 - teste_final - INFO - <module>:5 - Teste INFO
+2026-01-09 22:19:36,292 - teste_final - WARNING - <module>:6 - Teste WARNING
+2026-01-09 22:19:36,292 - teste_final - ERROR - <module>:7 - Teste ERROR

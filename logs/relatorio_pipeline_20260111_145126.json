@@ -1,0 +1,20 @@
+{
+  "inicio_pipeline": "2026-01-11T14:51:26.600447",
+  "etapas_executadas": [],
+  "etapas_puladas": [],
+  "etapas_falharam": [
+    "geracao"
+  ],
+  "resultados_por_etapa": {
+    "geracao": {
+      "sucesso": false,
+      "erro": "[WinError 183] Não é possível criar um arquivo já existente: 'C:\\\\Users\\\\NextPage dev 08\\\\Desktop\\\\Study\\\\poc\\\\cake2.0\\\\config.py'",
+      "tempo_execucao": 0.003528,
+      "inicio": "2026-01-11T14:51:26.601095",
+      "fim": "2026-01-11T14:51:26.604623"
+    }
+  },
+  "fim_pipeline": "2026-01-11T14:51:26.605024",
+  "tempo_total": 0.004577,
+  "sucesso_geral": false
+}

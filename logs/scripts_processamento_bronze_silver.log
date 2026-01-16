@@ -1,0 +1,175 @@
+2026-01-11 15:43:10,815 - scripts.processamento_bronze_silver - INFO - __init__:61 - ProcessadorBronzeSilver inicializado
+2026-01-11 15:43:10,816 - scripts.processamento_bronze_silver - INFO - executar_processamento_completo:549 - === INICIANDO PROCESSAMENTO BRONZE → SILVER ===
+2026-01-11 15:43:10,816 - scripts.processamento_bronze_silver - INFO - validar_arquivos_entrada:70 - Validando arquivos de entrada da camada Bronze...
+2026-01-11 15:43:10,816 - scripts.processamento_bronze_silver - INFO - validar_arquivos_entrada:83 - Todos os arquivos de entrada foram encontrados
+2026-01-11 15:43:10,817 - scripts.processamento_bronze_silver - INFO - carregar_dados_bronze:93 - Carregando dados da camada Bronze...
+2026-01-11 15:43:10,820 - scripts.processamento_bronze_silver - INFO - carregar_dados_bronze:99 - Dados carregados - Vendas: 90 registros, Custos: 30 registros
+2026-01-11 15:43:10,820 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:122 - Validando integridade dos dados: vendas_bronze
+2026-01-11 15:43:10,833 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:159 - Integridade validada para vendas_bronze
+2026-01-11 15:43:10,834 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:160 -   - Registros: 90
+2026-01-11 15:43:10,834 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:161 -   - Colunas: 4
+2026-01-11 15:43:10,834 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:162 -   - Valores ausentes: 0
+2026-01-11 15:43:10,834 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:165 -   - Duplicados: 0
+2026-01-11 15:43:10,835 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:122 - Validando integridade dos dados: custos_bronze
+2026-01-11 15:43:10,837 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:159 - Integridade validada para custos_bronze
+2026-01-11 15:43:10,837 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:160 -   - Registros: 30
+2026-01-11 15:43:10,838 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:161 -   - Colunas: 5
+2026-01-11 15:43:10,838 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:162 -   - Valores ausentes: 0
+2026-01-11 15:43:10,838 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:165 -   - Duplicados: 0
+2026-01-11 15:43:10,838 - scripts.processamento_bronze_silver - INFO - processar_limpeza:186 - Iniciando processo de limpeza dos dados...
+2026-01-11 15:43:10,838 - scripts.processamento_bronze_silver - INFO - processar_limpeza:189 - Limpando dados de vendas...
+2026-01-11 15:43:10,853 - scripts.processamento_bronze_silver - INFO - processar_limpeza:196 - Limpando dados de custos...
+2026-01-11 15:43:10,861 - scripts.processamento_bronze_silver - INFO - processar_limpeza:202 - Processo de limpeza concluído
+2026-01-11 15:43:10,861 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:219 - Iniciando processo de enriquecimento dos dados...
+2026-01-11 15:43:10,861 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:222 - Enriquecendo dados de vendas...
+2026-01-11 15:43:10,877 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:231 - Enriquecendo dados de custos...
+2026-01-11 15:43:10,885 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:239 - Processo de enriquecimento concluído
+2026-01-11 15:43:10,886 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:261 - Validando qualidade dos dados processados...
+2026-01-11 15:43:10,886 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:273 - Validando qualidade dos dados de vendas...
+2026-01-11 15:43:10,888 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:345 - Validando qualidade dos dados de custos...
+2026-01-11 15:43:10,890 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:426 - Validação de qualidade passou com sucesso
+2026-01-11 15:43:10,890 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:455 - Salvando dados processados na camada Silver...
+2026-01-11 15:43:10,901 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:477 - Dados salvos com sucesso na camada Silver
+2026-01-11 15:43:10,901 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:478 -   - Vendas limpas: 90 registros
+2026-01-11 15:43:10,901 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:479 -   - Custos limpos: 30 registros
+2026-01-11 15:43:10,901 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:480 -   - Vendas enriquecidas: 90 registros
+2026-01-11 15:43:10,901 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:483 -   - Custos enriquecidos: 30 registros
+2026-01-11 15:43:10,901 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:530 - Relatório de processamento gerado
+2026-01-11 15:43:10,902 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:531 -   - Processamento bem-sucedido: True
+2026-01-11 15:43:10,902 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:534 -   - Registros processados - Vendas: 90, Custos: 30
+2026-01-11 15:43:10,902 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:537 -   - Erros críticos: 0
+2026-01-11 15:43:10,902 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:538 -   - Avisos: 0
+2026-01-11 15:43:10,903 - scripts.processamento_bronze_silver - INFO - executar_processamento_completo:622 - === PROCESSAMENTO BRONZE → SILVER CONCLUÍDO COM SUCESSO ===
+2026-01-11 15:51:56,085 - scripts.processamento_bronze_silver - INFO - __init__:61 - ProcessadorBronzeSilver inicializado
+2026-01-11 15:51:56,085 - scripts.processamento_bronze_silver - INFO - executar_processamento_completo:549 - === INICIANDO PROCESSAMENTO BRONZE → SILVER ===
+2026-01-11 15:51:56,085 - scripts.processamento_bronze_silver - INFO - validar_arquivos_entrada:70 - Validando arquivos de entrada da camada Bronze...
+2026-01-11 15:51:56,086 - scripts.processamento_bronze_silver - INFO - validar_arquivos_entrada:83 - Todos os arquivos de entrada foram encontrados
+2026-01-11 15:51:56,086 - scripts.processamento_bronze_silver - INFO - carregar_dados_bronze:93 - Carregando dados da camada Bronze...
+2026-01-11 15:51:56,087 - scripts.processamento_bronze_silver - ERROR - carregar_dados_bronze:106 - Erro ao carregar dados da camada Bronze: [Errno 13] Permission denied: 'dados/bronze/vendas_diarias.csv'
+2026-01-11 15:51:56,087 - scripts.processamento_bronze_silver - ERROR - executar_processamento_completo:634 - Erro durante processamento Bronze → Silver: [Errno 13] Permission denied: 'dados/bronze/vendas_diarias.csv'
+2026-01-11 15:54:55,320 - scripts.processamento_bronze_silver - INFO - __init__:61 - ProcessadorBronzeSilver inicializado
+2026-01-11 15:54:55,320 - scripts.processamento_bronze_silver - INFO - executar_processamento_completo:549 - === INICIANDO PROCESSAMENTO BRONZE → SILVER ===
+2026-01-11 15:54:55,320 - scripts.processamento_bronze_silver - INFO - validar_arquivos_entrada:70 - Validando arquivos de entrada da camada Bronze...
+2026-01-11 15:54:55,321 - scripts.processamento_bronze_silver - INFO - validar_arquivos_entrada:83 - Todos os arquivos de entrada foram encontrados
+2026-01-11 15:54:55,321 - scripts.processamento_bronze_silver - INFO - carregar_dados_bronze:93 - Carregando dados da camada Bronze...
+2026-01-11 15:54:55,327 - scripts.processamento_bronze_silver - INFO - carregar_dados_bronze:99 - Dados carregados - Vendas: 6389 registros, Custos: 60 registros
+2026-01-11 15:54:55,327 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:122 - Validando integridade dos dados: vendas_bronze
+2026-01-11 15:54:55,338 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:159 - Integridade validada para vendas_bronze
+2026-01-11 15:54:55,338 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:160 -   - Registros: 6389
+2026-01-11 15:54:55,339 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:161 -   - Colunas: 4
+2026-01-11 15:54:55,339 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:162 -   - Valores ausentes: 0
+2026-01-11 15:54:55,339 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:165 -   - Duplicados: 0
+2026-01-11 15:54:55,339 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:122 - Validando integridade dos dados: custos_bronze
+2026-01-11 15:54:55,342 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:159 - Integridade validada para custos_bronze
+2026-01-11 15:54:55,342 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:160 -   - Registros: 60
+2026-01-11 15:54:55,342 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:161 -   - Colunas: 5
+2026-01-11 15:54:55,343 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:162 -   - Valores ausentes: 0
+2026-01-11 15:54:55,343 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:165 -   - Duplicados: 0
+2026-01-11 15:54:55,343 - scripts.processamento_bronze_silver - INFO - processar_limpeza:186 - Iniciando processo de limpeza dos dados...
+2026-01-11 15:54:55,343 - scripts.processamento_bronze_silver - INFO - processar_limpeza:189 - Limpando dados de vendas...
+2026-01-11 15:54:55,356 - scripts.processamento_bronze_silver - INFO - processar_limpeza:196 - Limpando dados de custos...
+2026-01-11 15:54:55,367 - scripts.processamento_bronze_silver - INFO - processar_limpeza:202 - Processo de limpeza concluído
+2026-01-11 15:54:55,367 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:219 - Iniciando processo de enriquecimento dos dados...
+2026-01-11 15:54:55,368 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:222 - Enriquecendo dados de vendas...
+2026-01-11 15:54:55,445 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:231 - Enriquecendo dados de custos...
+2026-01-11 15:54:55,453 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:239 - Processo de enriquecimento concluído
+2026-01-11 15:54:55,453 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:261 - Validando qualidade dos dados processados...
+2026-01-11 15:54:55,454 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:273 - Validando qualidade dos dados de vendas...
+2026-01-11 15:54:55,459 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:345 - Validando qualidade dos dados de custos...
+2026-01-11 15:54:55,462 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:426 - Validação de qualidade passou com sucesso
+2026-01-11 15:54:55,462 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:455 - Salvando dados processados na camada Silver...
+2026-01-11 15:54:55,501 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:477 - Dados salvos com sucesso na camada Silver
+2026-01-11 15:54:55,501 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:478 -   - Vendas limpas: 6389 registros
+2026-01-11 15:54:55,501 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:479 -   - Custos limpos: 60 registros
+2026-01-11 15:54:55,501 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:480 -   - Vendas enriquecidas: 6389 registros
+2026-01-11 15:54:55,502 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:483 -   - Custos enriquecidos: 60 registros
+2026-01-11 15:54:55,502 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:530 - Relatório de processamento gerado
+2026-01-11 15:54:55,502 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:531 -   - Processamento bem-sucedido: True
+2026-01-11 15:54:55,502 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:534 -   - Registros processados - Vendas: 6389, Custos: 60
+2026-01-11 15:54:55,503 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:537 -   - Erros críticos: 0
+2026-01-11 15:54:55,503 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:538 -   - Avisos: 0
+2026-01-11 15:54:55,503 - scripts.processamento_bronze_silver - INFO - executar_processamento_completo:622 - === PROCESSAMENTO BRONZE → SILVER CONCLUÍDO COM SUCESSO ===
+2026-01-11 16:05:57,592 - scripts.processamento_bronze_silver - INFO - __init__:61 - ProcessadorBronzeSilver inicializado
+2026-01-11 16:05:57,592 - scripts.processamento_bronze_silver - INFO - executar_processamento_completo:549 - === INICIANDO PROCESSAMENTO BRONZE → SILVER ===
+2026-01-11 16:05:57,592 - scripts.processamento_bronze_silver - INFO - validar_arquivos_entrada:70 - Validando arquivos de entrada da camada Bronze...
+2026-01-11 16:05:57,592 - scripts.processamento_bronze_silver - INFO - validar_arquivos_entrada:83 - Todos os arquivos de entrada foram encontrados
+2026-01-11 16:05:57,592 - scripts.processamento_bronze_silver - INFO - carregar_dados_bronze:93 - Carregando dados da camada Bronze...
+2026-01-11 16:05:57,598 - scripts.processamento_bronze_silver - INFO - carregar_dados_bronze:99 - Dados carregados - Vendas: 6389 registros, Custos: 60 registros
+2026-01-11 16:05:57,598 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:122 - Validando integridade dos dados: vendas_bronze
+2026-01-11 16:05:57,606 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:159 - Integridade validada para vendas_bronze
+2026-01-11 16:05:57,606 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:160 -   - Registros: 6389
+2026-01-11 16:05:57,606 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:161 -   - Colunas: 4
+2026-01-11 16:05:57,606 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:162 -   - Valores ausentes: 0
+2026-01-11 16:05:57,607 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:165 -   - Duplicados: 0
+2026-01-11 16:05:57,607 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:122 - Validando integridade dos dados: custos_bronze
+2026-01-11 16:05:57,609 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:159 - Integridade validada para custos_bronze
+2026-01-11 16:05:57,609 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:160 -   - Registros: 60
+2026-01-11 16:05:57,609 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:161 -   - Colunas: 5
+2026-01-11 16:05:57,610 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:162 -   - Valores ausentes: 0
+2026-01-11 16:05:57,610 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:165 -   - Duplicados: 0
+2026-01-11 16:05:57,610 - scripts.processamento_bronze_silver - INFO - processar_limpeza:186 - Iniciando processo de limpeza dos dados...
+2026-01-11 16:05:57,610 - scripts.processamento_bronze_silver - INFO - processar_limpeza:189 - Limpando dados de vendas...
+2026-01-11 16:05:57,623 - scripts.processamento_bronze_silver - INFO - processar_limpeza:196 - Limpando dados de custos...
+2026-01-11 16:05:57,635 - scripts.processamento_bronze_silver - INFO - processar_limpeza:202 - Processo de limpeza concluído
+2026-01-11 16:05:57,635 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:219 - Iniciando processo de enriquecimento dos dados...
+2026-01-11 16:05:57,635 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:222 - Enriquecendo dados de vendas...
+2026-01-11 16:05:57,717 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:231 - Enriquecendo dados de custos...
+2026-01-11 16:05:57,725 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:239 - Processo de enriquecimento concluído
+2026-01-11 16:05:57,725 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:261 - Validando qualidade dos dados processados...
+2026-01-11 16:05:57,725 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:273 - Validando qualidade dos dados de vendas...
+2026-01-11 16:05:57,731 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:345 - Validando qualidade dos dados de custos...
+2026-01-11 16:05:57,733 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:426 - Validação de qualidade passou com sucesso
+2026-01-11 16:05:57,733 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:455 - Salvando dados processados na camada Silver...
+2026-01-11 16:05:57,775 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:477 - Dados salvos com sucesso na camada Silver
+2026-01-11 16:05:57,775 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:478 -   - Vendas limpas: 6389 registros
+2026-01-11 16:05:57,776 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:479 -   - Custos limpos: 60 registros
+2026-01-11 16:05:57,776 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:480 -   - Vendas enriquecidas: 6389 registros
+2026-01-11 16:05:57,776 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:483 -   - Custos enriquecidos: 60 registros
+2026-01-11 16:05:57,776 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:530 - Relatório de processamento gerado
+2026-01-11 16:05:57,776 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:531 -   - Processamento bem-sucedido: True
+2026-01-11 16:05:57,777 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:534 -   - Registros processados - Vendas: 6389, Custos: 60
+2026-01-11 16:05:57,777 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:537 -   - Erros críticos: 0
+2026-01-11 16:05:57,777 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:538 -   - Avisos: 0
+2026-01-11 16:05:57,777 - scripts.processamento_bronze_silver - INFO - executar_processamento_completo:622 - === PROCESSAMENTO BRONZE → SILVER CONCLUÍDO COM SUCESSO ===
+2026-01-11 16:06:47,859 - scripts.processamento_bronze_silver - INFO - __init__:61 - ProcessadorBronzeSilver inicializado
+2026-01-11 16:06:47,859 - scripts.processamento_bronze_silver - INFO - executar_processamento_completo:549 - === INICIANDO PROCESSAMENTO BRONZE → SILVER ===
+2026-01-11 16:06:47,859 - scripts.processamento_bronze_silver - INFO - validar_arquivos_entrada:70 - Validando arquivos de entrada da camada Bronze...
+2026-01-11 16:06:47,860 - scripts.processamento_bronze_silver - INFO - validar_arquivos_entrada:83 - Todos os arquivos de entrada foram encontrados
+2026-01-11 16:06:47,860 - scripts.processamento_bronze_silver - INFO - carregar_dados_bronze:93 - Carregando dados da camada Bronze...
+2026-01-11 16:06:47,866 - scripts.processamento_bronze_silver - INFO - carregar_dados_bronze:99 - Dados carregados - Vendas: 6389 registros, Custos: 60 registros
+2026-01-11 16:06:47,866 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:122 - Validando integridade dos dados: vendas_bronze
+2026-01-11 16:06:47,874 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:159 - Integridade validada para vendas_bronze
+2026-01-11 16:06:47,874 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:160 -   - Registros: 6389
+2026-01-11 16:06:47,874 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:161 -   - Colunas: 4
+2026-01-11 16:06:47,875 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:162 -   - Valores ausentes: 0
+2026-01-11 16:06:47,875 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:165 -   - Duplicados: 0
+2026-01-11 16:06:47,875 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:122 - Validando integridade dos dados: custos_bronze
+2026-01-11 16:06:47,877 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:159 - Integridade validada para custos_bronze
+2026-01-11 16:06:47,877 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:160 -   - Registros: 60
+2026-01-11 16:06:47,878 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:161 -   - Colunas: 5
+2026-01-11 16:06:47,878 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:162 -   - Valores ausentes: 0
+2026-01-11 16:06:47,878 - scripts.processamento_bronze_silver - INFO - validar_integridade_dados:165 -   - Duplicados: 0
+2026-01-11 16:06:47,878 - scripts.processamento_bronze_silver - INFO - processar_limpeza:186 - Iniciando processo de limpeza dos dados...
+2026-01-11 16:06:47,879 - scripts.processamento_bronze_silver - INFO - processar_limpeza:189 - Limpando dados de vendas...
+2026-01-11 16:06:47,892 - scripts.processamento_bronze_silver - INFO - processar_limpeza:196 - Limpando dados de custos...
+2026-01-11 16:06:47,902 - scripts.processamento_bronze_silver - INFO - processar_limpeza:202 - Processo de limpeza concluído
+2026-01-11 16:06:47,902 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:219 - Iniciando processo de enriquecimento dos dados...
+2026-01-11 16:06:47,903 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:222 - Enriquecendo dados de vendas...
+2026-01-11 16:06:47,987 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:231 - Enriquecendo dados de custos...
+2026-01-11 16:06:47,995 - scripts.processamento_bronze_silver - INFO - processar_enriquecimento:239 - Processo de enriquecimento concluído
+2026-01-11 16:06:47,996 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:261 - Validando qualidade dos dados processados...
+2026-01-11 16:06:47,996 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:273 - Validando qualidade dos dados de vendas...
+2026-01-11 16:06:48,001 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:345 - Validando qualidade dos dados de custos...
+2026-01-11 16:06:48,003 - scripts.processamento_bronze_silver - INFO - validar_qualidade_dados_processados:426 - Validação de qualidade passou com sucesso
+2026-01-11 16:06:48,004 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:455 - Salvando dados processados na camada Silver...
+2026-01-11 16:06:48,049 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:477 - Dados salvos com sucesso na camada Silver
+2026-01-11 16:06:48,049 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:478 -   - Vendas limpas: 6389 registros
+2026-01-11 16:06:48,049 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:479 -   - Custos limpos: 60 registros
+2026-01-11 16:06:48,049 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:480 -   - Vendas enriquecidas: 6389 registros
+2026-01-11 16:06:48,050 - scripts.processamento_bronze_silver - INFO - salvar_dados_silver:483 -   - Custos enriquecidos: 60 registros
+2026-01-11 16:06:48,050 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:530 - Relatório de processamento gerado
+2026-01-11 16:06:48,050 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:531 -   - Processamento bem-sucedido: True
+2026-01-11 16:06:48,050 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:534 -   - Registros processados - Vendas: 6389, Custos: 60
+2026-01-11 16:06:48,051 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:537 -   - Erros críticos: 0
+2026-01-11 16:06:48,051 - scripts.processamento_bronze_silver - INFO - gerar_relatorio_processamento:538 -   - Avisos: 0
+2026-01-11 16:06:48,051 - scripts.processamento_bronze_silver - INFO - executar_processamento_completo:622 - === PROCESSAMENTO BRONZE → SILVER CONCLUÍDO COM SUCESSO ===

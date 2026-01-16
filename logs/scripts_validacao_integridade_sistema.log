@@ -1,0 +1,10 @@
+2026-01-11 14:10:56,014 - scripts.validacao_integridade_sistema - INFO - log_inicio_operacao:157 - Iniciando validação de integridade do sistema com parâmetros: validacao_rapida=True
+2026-01-11 14:10:56,014 - scripts.validacao_integridade_sistema - INFO - executar_validacao_completa:445 - === Validando estrutura de pastas ===
+2026-01-11 14:10:56,014 - scripts.validacao_integridade_sistema - INFO - validar_estrutura_pastas:61 - Validando estrutura de pastas
+2026-01-11 14:10:56,015 - scripts.validacao_integridade_sistema - INFO - executar_validacao_completa:451 - === Validando arquivos essenciais ===
+2026-01-11 14:10:56,016 - scripts.validacao_integridade_sistema - INFO - validar_arquivos_essenciais:125 - Validando arquivos essenciais
+2026-01-11 14:10:56,016 - scripts.validacao_integridade_sistema - INFO - executar_validacao_completa:464 - === Validando módulos do sistema ===
+2026-01-11 14:10:56,016 - scripts.validacao_integridade_sistema - INFO - validar_modulos_sistema:254 - Validando módulos do sistema
+2026-01-11 14:10:57,373 - scripts.validacao_integridade_sistema - INFO - executar_validacao_completa:477 - === Validando configurações ===
+2026-01-11 14:10:57,373 - scripts.validacao_integridade_sistema - INFO - validar_configuracoes:383 - Validando configurações do sistema
+2026-01-11 14:10:57,373 - scripts.validacao_integridade_sistema - INFO - log_fim_operacao:190 - Operação validação de integridade do sistema concluída com sucesso - Status: aprovado, 4/4 aprovadas (duracao_segundos=1.359208)

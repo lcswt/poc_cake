@@ -1,0 +1,4 @@
+# file: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\scripts\analise_sazonal.py
+# hypothesis_version: 6.148.7
+
+[-0.1, 0.1, 0.8, 1.2, 100, '%Y%m%d_%H%M%S', '%Y-%m-%d %H:%M:%S', '_', '__main__', 'ano', 'comparacao_historica', 'correlacao_tempo', 'crescente', 'custo', 'custo_dezembro', 'custo_total', 'data', 'decrescente', 'demanda', 'demanda_dezembro', 'demanda_total', 'dezembro_por_ano', 'estatisticas_mensais', 'estável', 'index', 'margem', 'max', 'mean', 'media_geral_demanda', 'medias_anuais', 'medias_historicas', 'medias_mensais', 'mes', 'mes_maior_demanda', 'meses_alta_demanda', 'meses_baixa_demanda', 'min', 'padroes_mensais', 'padroes_trimestrais', 'receita', 'receita_dezembro', 'receita_total', 'resumo_executivo', 'std', 'sum', 'tendencia', 'tendencia_geral', 'tendencia_temporal', 'timestamp_analise', 'trimestre', 'trimestre_pico', 'utf-8', 'volatilidade', 'w']

@@ -1,0 +1,52 @@
+{
+  "configuracao_manutencao": {
+    "limpeza_dados": {
+      "dias_retencao": 7,
+      "manter_recentes": 3,
+      "dry_run": false,
+      "diretorios": ["dados/gold", "dados/silver", "logs", "modelos"]
+    },
+    "backup_modelos": {
+      "diretorio_modelos": "modelos",
+      "diretorio_backup": null,
+      "usar_compressao": true,
+      "verificar_integridade": true,
+      "dias_retencao": 30,
+      "manter_minimo": 5
+    },
+    "validacao_integridade": {
+      "validacao_rapida": false,
+      "modulos_especificos": null
+    },
+    "manutencao_logs": {
+      "dias_retencao": 30,
+      "executar_compressao": true,
+      "gerar_relatorio": true
+    }
+  },
+  "agendamento": {
+    "frequencia_diaria": {
+      "operacoes": ["limpeza_dados", "validacao_integridade"],
+      "validacao_rapida": true
+    },
+    "frequencia_semanal": {
+      "operacoes": ["backup_modelos", "manutencao_logs"],
+      "validacao_rapida": false
+    },
+    "frequencia_mensal": {
+      "operacoes": [
+        "limpeza_dados",
+        "backup_modelos",
+        "validacao_integridade",
+        "manutencao_logs"
+      ],
+      "validacao_rapida": false,
+      "relatorio_completo": true
+    }
+  },
+  "notificacoes": {
+    "email_admin": null,
+    "webhook_url": null,
+    "nivel_minimo_notificacao": "falhou"
+  }
+}

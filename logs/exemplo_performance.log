@@ -1,0 +1,1 @@
+2026-01-09 22:18:45,417 - exemplo_performance - INFO - log_metricas_performance:233 - Performance treinamento_modelo: 0.05s (registros_treinamento=5000, acuracia=0.95, memoria_mb=128.5, iteracoes=100)

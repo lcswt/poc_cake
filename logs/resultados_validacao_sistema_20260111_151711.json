@@ -1,0 +1,350 @@
+{
+  "timestamp_inicio": "2026-01-11T15:17:09.014879",
+  "validacoes": {
+    "dados_existentes": {
+      "sucesso": true,
+      "dados_bronze": {
+        "status_ok": true,
+        "arquivos_encontrados": [
+          "vendas_diarias.csv",
+          "custos_producao.csv"
+        ],
+        "arquivos_faltando": [],
+        "detalhes": {
+          "vendas_diarias.csv": {
+            "registros": 90,
+            "colunas": 4,
+            "tamanho_mb": 0.0037689208984375
+          },
+          "custos_producao.csv": {
+            "registros": 30,
+            "colunas": 5,
+            "tamanho_mb": 0.0025043487548828125
+          }
+        }
+      },
+      "dados_silver": {
+        "status_ok": true,
+        "arquivos_encontrados": [
+          "vendas_enriquecidas.csv",
+          "custos_enriquecidos.csv"
+        ],
+        "arquivos_faltando": [],
+        "detalhes": {
+          "vendas_enriquecidas.csv": {
+            "registros": 90,
+            "colunas": 10,
+            "tamanho_mb": 0.007172584533691406
+          },
+          "custos_enriquecidos.csv": {
+            "registros": 30,
+            "colunas": 9,
+            "tamanho_mb": 0.0033292770385742188
+          }
+        }
+      },
+      "dados_gold": {
+        "status_ok": true,
+        "arquivos_encontrados": [
+          "diario_agregado.csv",
+          "mensal_agregado.csv",
+          "ml_features_completo_agregado.csv",
+          "custos_mensais_agregados.csv"
+        ],
+        "arquivos_faltando": [],
+        "detalhes": {
+          "diario_agregado.csv": {
+            "registros": 30,
+            "colunas": 5,
+            "tamanho_mb": 0.0020704269409179688,
+            "periodo_dias": 29
+          },
+          "mensal_agregado.csv": {
+            "registros": 1,
+            "colunas": 5,
+            "tamanho_mb": 0.0001201629638671875
+          },
+          "ml_features_completo_agregado.csv": {
+            "registros": 30,
+            "colunas": 10,
+            "tamanho_mb": 0.002696990966796875
+          },
+          "custos_mensais_agregados.csv": {
+            "registros": 1,
+            "colunas": 6,
+            "tamanho_mb": 0.000179290771484375
+          }
+        }
+      },
+      "modelos": {
+        "status_ok": true,
+        "modelos_encontrados": [
+          "xgboost_demanda_20260108_144156.pkl",
+          "xgboost_demanda_20260108_145049.pkl"
+        ],
+        "detalhes": {
+          "xgboost_demanda_20260108_144156.pkl": {
+            "tamanho_mb": 0.35204601287841797,
+            "data_criacao": "2026-01-08T14:41:56.703295"
+          },
+          "xgboost_demanda_20260108_145049.pkl": {
+            "tamanho_mb": 0.35204601287841797,
+            "data_criacao": "2026-01-08T14:50:49.060712"
+          },
+          "performance": {
+            "arquivo": "relatorio_performance_20260108_145049.json",
+            "metricas": {
+              "rmse": 163.44511215542667,
+              "mae": 123.50606536865234,
+              "r2": 0.9875228404998779,
+              "mse": 26714.3046875,
+              "mape": 5.546059798108878,
+              "media_residuos": -0.011961887307363014,
+              "std_residuos": 163.44511358139334
+            }
+          }
+        }
+      },
+      "problemas": []
+    },
+    "dashboard": {
+      "sucesso": true,
+      "integridade_sistema": {
+        "timestamp": "2026-01-11T15:17:09.073698",
+        "sistema_ok": false,
+        "componentes": {
+          "diretorios": {
+            "status_ok": true,
+            "diretorios_ok": 7,
+            "diretorios_faltando": [],
+            "total_verificados": 7
+          },
+          "dados": {
+            "status_ok": true,
+            "arquivos_ok": 7,
+            "total_arquivos": 7,
+            "problemas": [],
+            "previsoes_disponiveis": false,
+            "detalhes": {
+              "vendas_bronze": {
+                "existe": true,
+                "legivel": true,
+                "vazio": false,
+                "tamanho_mb": 0.0037689208984375
+              },
+              "custos_bronze": {
+                "existe": true,
+                "legivel": true,
+                "vazio": false,
+                "tamanho_mb": 0.0025043487548828125
+              },
+              "vendas_silver": {
+                "existe": true,
+                "legivel": true,
+                "vazio": false,
+                "tamanho_mb": 0.007172584533691406
+              },
+              "custos_silver": {
+                "existe": true,
+                "legivel": true,
+                "vazio": false,
+                "tamanho_mb": 0.0033292770385742188
+              },
+              "diario_gold": {
+                "existe": true,
+                "legivel": true,
+                "vazio": false,
+                "tamanho_mb": 0.0020704269409179688
+              },
+              "mensal_gold": {
+                "existe": true,
+                "legivel": true,
+                "vazio": false,
+                "tamanho_mb": 0.0001201629638671875
+              },
+              "ml_features": {
+                "existe": true,
+                "legivel": true,
+                "vazio": false,
+                "tamanho_mb": 0.002696990966796875
+              }
+            }
+          },
+          "modelos": {
+            "status_ok": true,
+            "modelos_encontrados": 2,
+            "modelo_principal_disponivel": true,
+            "detalhes": {
+              "modelo_principal": {
+                "existe": true,
+                "caminho": "C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\modelos\\xgboost_demanda_20260108_145049.pkl",
+                "data_criacao": "2026-01-08T14:50:49.060712",
+                "tamanho_mb": 0.35204601287841797
+              },
+              "metricas_performance": {
+                "existe": true,
+                "caminho": "C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\modelos\\relatorio_performance_20260108_145049.json",
+                "metricas": {
+                  "rmse": 163.44511215542667,
+                  "mae": 123.50606536865234,
+                  "r2": 0.9875228404998779,
+                  "mse": 26714.3046875,
+                  "mape": 5.546059798108878,
+                  "media_residuos": -0.011961887307363014,
+                  "std_residuos": 163.44511358139334
+                }
+              }
+            }
+          },
+          "dependencias": {
+            "status_ok": false,
+            "dependencias_ok": [
+              "streamlit",
+              "pandas",
+              "plotly",
+              "numpy",
+              "xgboost"
+            ],
+            "dependencias_faltando": [
+              "scikit-learn"
+            ],
+            "versoes": {
+              "streamlit": "1.50.0",
+              "pandas": "2.3.2",
+              "plotly": "6.5.0",
+              "numpy": "2.3.3",
+              "xgboost": "3.1.2"
+            }
+          },
+          "configuracoes": {
+            "status_ok": true,
+            "problemas": [],
+            "config_carregada": false
+          }
+        },
+        "alertas": [
+          "Componente crítico com problemas: dependencias"
+        ],
+        "recomendacoes": [
+          "Instale dependências faltando: pip install scikit-learn",
+          "Gere previsões futuras: python main.py --etapa previsao"
+        ]
+      },
+      "carregamento_dados": {
+        "sucesso": true,
+        "dados_carregados": {
+          "diario": {
+            "registros": 30,
+            "periodo": "2023-01-01 - 2023-01-30",
+            "colunas": [
+              "data",
+              "demanda_total",
+              "receita_total",
+              "custo_total",
+              "margem"
+            ]
+          },
+          "mensal": {
+            "registros": 1,
+            "periodo": "2023-01-01 - 2023-01-01",
+            "colunas": [
+              "demanda_total",
+              "receita_total",
+              "custo_total",
+              "margem",
+              "data"
+            ]
+          },
+          "custos": {
+            "registros": 1,
+            "periodo": "2023-01-01 - 2023-01-01",
+            "colunas": [
+              "custo_ingredientes",
+              "custo_mao_obra",
+              "custo_energia",
+              "custo_logistica",
+              "custo_total",
+              "data"
+            ]
+          }
+        },
+        "erros": [],
+        "avisos": [
+          "Previsões não encontradas"
+        ]
+      },
+      "estrutura_arquivo": {
+        "validacao_passou": true,
+        "verificacoes": [
+          "✅ Arquivo do dashboard encontrado",
+          "✅ Elemento encontrado: import streamlit",
+          "✅ Elemento encontrado: st.title",
+          "✅ Elemento encontrado: st.sidebar",
+          "✅ Elemento encontrado: plotly"
+        ],
+        "problemas": []
+      },
+      "imports_dashboard": {
+        "validacao_passou": true,
+        "verificacoes": [
+          "✅ Import OK: streamlit",
+          "✅ Import OK: pandas",
+          "✅ Import OK: plotly.express",
+          "✅ Import OK: plotly.graph_objects",
+          "✅ Import OK: numpy"
+        ],
+        "problemas": []
+      },
+      "problemas": []
+    },
+    "performance": {
+      "sucesso": true,
+      "metricas_sistema": {
+        "timestamp": "2026-01-11T15:17:10.545673",
+        "cpu_percent": 7.0,
+        "memoria_sistema": {
+          "total_gb": 15.351802825927734,
+          "disponivel_gb": 4.880176544189453,
+          "usado_percent": 68.2
+        },
+        "memoria_processo": {
+          "rss_mb": 185.328125,
+          "vms_mb": 1106.8046875
+        },
+        "disco": {
+          "uso_percent": 71.5
+        }
+      },
+      "benchmarks": {
+        "carregamento_dados": {
+          "tempo_segundos": 0.001237630844116211,
+          "registros": 30,
+          "velocidade_registros_por_segundo": 24239.86129840108
+        },
+        "operacoes_memoria": {
+          "tempo_segundos": 0.003197193145751953,
+          "dados_processados_mb": 1.9073486328125
+        }
+      },
+      "alertas": [],
+      "recomendacoes": []
+    }
+  },
+  "resumo": {
+    "tempo_total_segundos": 2.535505771636963,
+    "validacoes_executadas": [
+      "dados_existentes",
+      "dashboard",
+      "performance"
+    ],
+    "sucessos": [
+      "dados_existentes",
+      "dashboard",
+      "performance"
+    ],
+    "falhas": [],
+    "status_geral": "SUCESSO_COMPLETO",
+    "pontuacao": 100.0
+  },
+  "timestamp_fim": "2026-01-11T15:17:11.551116"
+}

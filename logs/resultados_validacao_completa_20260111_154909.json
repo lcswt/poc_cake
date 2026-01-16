@@ -1,0 +1,332 @@
+{
+  "timestamp_inicio": "2026-01-11T15:49:06.334483",
+  "pipeline": {
+    "sucesso": false,
+    "etapas_testadas": [],
+    "etapas_falharam": [
+      "geracao"
+    ],
+    "tempo_total": 0.1546611785888672,
+    "dados_gerados": {},
+    "modelos_treinados": {},
+    "previsoes_geradas": {},
+    "validacoes_especificas": {
+      "integridade_dados": {
+        "validacao_passou": false,
+        "verificacoes": [],
+        "problemas": [
+          "❌ Dados diários não encontrados"
+        ]
+      },
+      "modelos": {
+        "validacao_passou": true,
+        "verificacoes": [
+          "✅ Modelo encontrado: xgboost_demanda_20260108_145049.pkl",
+          "✅ Tamanho do modelo: 0.35 MB",
+          "✅ Modelo pode ser carregado"
+        ],
+        "problemas": []
+      },
+      "previsoes": {
+        "validacao_passou": false,
+        "verificacoes": [],
+        "problemas": [
+          "❌ Nenhuma previsão encontrada"
+        ]
+      }
+    }
+  },
+  "dashboard": {
+    "sucesso": false,
+    "integridade_sistema": {
+      "timestamp": "2026-01-11T15:49:06.493695",
+      "sistema_ok": false,
+      "componentes": {
+        "diretorios": {
+          "status_ok": true,
+          "diretorios_ok": 7,
+          "diretorios_faltando": [],
+          "total_verificados": 7
+        },
+        "dados": {
+          "status_ok": false,
+          "arquivos_ok": 0,
+          "total_arquivos": 7,
+          "problemas": [
+            "vendas_bronze: erro de leitura",
+            "custos_bronze: erro de leitura",
+            "vendas_silver: não encontrado",
+            "custos_silver: não encontrado",
+            "diario_gold: não encontrado",
+            "mensal_gold: não encontrado",
+            "ml_features: não encontrado"
+          ],
+          "previsoes_disponiveis": false,
+          "detalhes": {
+            "vendas_bronze": {
+              "existe": true,
+              "legivel": false,
+              "problema": "Erro ao ler: [Errno 13] Permission denied: 'C:\\\\Users\\\\NextPage dev 08\\\\Desktop\\\\Study\\\\poc\\\\cake2.0\\\\dados\\\\bronze\\\\vendas_diarias.csv'"
+            },
+            "custos_bronze": {
+              "existe": true,
+              "legivel": false,
+              "problema": "Erro ao ler: [Errno 13] Permission denied: 'C:\\\\Users\\\\NextPage dev 08\\\\Desktop\\\\Study\\\\poc\\\\cake2.0\\\\dados\\\\bronze\\\\custos_producao.csv'"
+            },
+            "vendas_silver": {
+              "existe": false,
+              "problema": "Arquivo não encontrado"
+            },
+            "custos_silver": {
+              "existe": false,
+              "problema": "Arquivo não encontrado"
+            },
+            "diario_gold": {
+              "existe": false,
+              "problema": "Arquivo não encontrado"
+            },
+            "mensal_gold": {
+              "existe": false,
+              "problema": "Arquivo não encontrado"
+            },
+            "ml_features": {
+              "existe": false,
+              "problema": "Arquivo não encontrado"
+            }
+          }
+        },
+        "modelos": {
+          "status_ok": true,
+          "modelos_encontrados": 2,
+          "modelo_principal_disponivel": true,
+          "detalhes": {
+            "modelo_principal": {
+              "existe": true,
+              "caminho": "C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\modelos\\xgboost_demanda_20260108_145049.pkl",
+              "data_criacao": "2026-01-08T14:50:49.060712",
+              "tamanho_mb": 0.35204601287841797
+            },
+            "metricas_performance": {
+              "existe": true,
+              "caminho": "C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\modelos\\relatorio_performance_20260108_145049.json",
+              "metricas": {
+                "rmse": 163.44511215542667,
+                "mae": 123.50606536865234,
+                "r2": 0.9875228404998779,
+                "mse": 26714.3046875,
+                "mape": 5.546059798108878,
+                "media_residuos": -0.011961887307363014,
+                "std_residuos": 163.44511358139334
+              }
+            }
+          }
+        },
+        "dependencias": {
+          "status_ok": false,
+          "dependencias_ok": [
+            "streamlit",
+            "pandas",
+            "plotly",
+            "numpy",
+            "xgboost"
+          ],
+          "dependencias_faltando": [
+            "scikit-learn"
+          ],
+          "versoes": {
+            "streamlit": "1.50.0",
+            "pandas": "2.3.2",
+            "plotly": "6.5.0",
+            "numpy": "2.3.3",
+            "xgboost": "3.1.2"
+          }
+        },
+        "configuracoes": {
+          "status_ok": true,
+          "problemas": [],
+          "config_carregada": false
+        }
+      },
+      "alertas": [
+        "Componente crítico com problemas: dados",
+        "Componente crítico com problemas: dependencias"
+      ],
+      "recomendacoes": [
+        "Execute o pipeline completo: python main.py",
+        "Instale dependências faltando: pip install scikit-learn",
+        "Gere previsões futuras: python main.py --etapa previsao"
+      ]
+    },
+    "carregamento_dados": {
+      "sucesso": false,
+      "dados_carregados": {},
+      "erros": [
+        "Dados diários não encontrados",
+        "Dados mensais não encontrados",
+        "Dados críticos não puderam ser carregados"
+      ],
+      "avisos": [
+        "Custos mensais não encontrados",
+        "Previsões não encontradas"
+      ]
+    },
+    "funcionalidades_testadas": [],
+    "problemas_encontrados": [
+      "Componente crítico com problemas: dados",
+      "Componente crítico com problemas: dependencias",
+      "Dados diários não encontrados",
+      "Dados mensais não encontrados",
+      "Dados críticos não puderam ser carregados"
+    ],
+    "tempo_validacao": 0.5037074089050293,
+    "estrutura_dashboard": {
+      "validacao_passou": true,
+      "verificacoes": [
+        "✅ Arquivo do dashboard encontrado",
+        "✅ Elemento encontrado: import streamlit",
+        "✅ Elemento encontrado: st.title",
+        "✅ Elemento encontrado: st.sidebar",
+        "✅ Elemento encontrado: plotly"
+      ],
+      "problemas": []
+    },
+    "imports_dashboard": {
+      "validacao_passou": true,
+      "verificacoes": [
+        "✅ Import OK: streamlit",
+        "✅ Import OK: pandas",
+        "✅ Import OK: plotly.express",
+        "✅ Import OK: plotly.graph_objects",
+        "✅ Import OK: numpy"
+      ],
+      "problemas": []
+    }
+  },
+  "performance": {
+    "sucesso": true,
+    "metricas_sistema": {
+      "inicial": {
+        "timestamp": "2026-01-11T15:49:07.998150",
+        "cpu_percent": 19.5,
+        "memoria_sistema": {
+          "total_gb": 15.351802825927734,
+          "disponivel_gb": 2.5575790405273438,
+          "usado_percent": 83.3
+        },
+        "memoria_processo": {
+          "rss_mb": 280.42578125,
+          "vms_mb": 1313.765625
+        },
+        "disco": {
+          "uso_percent": 71.5
+        }
+      },
+      "final": {
+        "timestamp": "2026-01-11T15:49:09.014308",
+        "cpu_percent": 10.2,
+        "memoria_sistema": {
+          "total_gb": 15.351802825927734,
+          "disponivel_gb": 2.522197723388672,
+          "usado_percent": 83.6
+        },
+        "memoria_processo": {
+          "rss_mb": 281.55078125,
+          "vms_mb": 1314.7265625
+        },
+        "disco": {
+          "uso_percent": 71.5
+        }
+      }
+    },
+    "benchmarks": {
+      "carregamento_dados": {
+        "erro": "Arquivo de teste não encontrado"
+      },
+      "operacoes_memoria": {
+        "tempo_segundos": 0.013501405715942383,
+        "dados_processados_mb": 7.62939453125
+      }
+    },
+    "alertas_performance": [],
+    "recomendacoes": [],
+    "analise_recursos": {
+      "diferenca_memoria_mb": 1.125,
+      "diferenca_cpu_percent": -9.3,
+      "uso_memoria_aceitavel": true,
+      "uso_cpu_aceitavel": true,
+      "memoria_sistema_final_percent": 83.6,
+      "disco_uso_percent": 71.5
+    },
+    "monitoramento_continuo": {
+      "periodo_monitoramento": {
+        "inicio": "2026-01-11T15:49:07.337883",
+        "fim": "2026-01-11T15:49:07.337883",
+        "total_amostras": 1
+      },
+      "cpu": {
+        "media_percent": 25.2,
+        "max_percent": 25.2,
+        "min_percent": 25.2
+      },
+      "memoria_processo": {
+        "media_mb": 280.42578125,
+        "max_mb": 280.42578125,
+        "min_mb": 280.42578125
+      },
+      "memoria_sistema": {
+        "media_percent": 82.6,
+        "max_percent": 82.6
+      },
+      "metricas_iniciais": {
+        "timestamp": "2026-01-11T15:49:06.334339",
+        "cpu_percent": 7.8,
+        "memoria_sistema": {
+          "total_gb": 15.351802825927734,
+          "disponivel_gb": 2.678302764892578,
+          "usado_percent": 82.6
+        },
+        "memoria_processo": {
+          "rss_mb": 150.9765625,
+          "vms_mb": 1073.2734375
+        },
+        "disco": {
+          "uso_percent": 71.5
+        }
+      },
+      "metricas_finais": {
+        "timestamp": "2026-01-11T15:49:07.337883",
+        "cpu_percent": 25.2,
+        "memoria_sistema": {
+          "total_gb": 15.351802825927734,
+          "disponivel_gb": 2.676525115966797,
+          "usado_percent": 82.6
+        },
+        "memoria_processo": {
+          "rss_mb": 280.42578125,
+          "vms_mb": 1313.765625
+        },
+        "disco": {
+          "uso_percent": 71.5
+        }
+      }
+    }
+  },
+  "resumo_geral": {
+    "tempo_total_segundos": 3.0030391216278076,
+    "validacoes_executadas": [
+      "pipeline",
+      "dashboard",
+      "performance"
+    ],
+    "sucessos": [
+      "performance"
+    ],
+    "falhas": [
+      "pipeline",
+      "dashboard"
+    ],
+    "status_geral": "FALHA_CRITICA",
+    "pontuacao_geral": 33.33333333333333
+  },
+  "timestamp_fim": "2026-01-11T15:49:09.339258"
+}

@@ -1,0 +1,1027 @@
+=== RELATÓRIO DE VALIDAÇÃO DE NOMENCLATURA ===
+
+Total de arquivos analisados: 7
+Total de violações encontradas: 166
+
+=== VIOLAÇÕES POR TIPO ===
+formato_incorreto: 35
+inconsistencia_padrao: 70
+nome_muito_curto: 15
+termo_ingles: 46
+
+=== configuracao.py ===
+Violações encontradas: 35
+
+  Linha 89, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'ConfiguracaoModelo'
+    Descrição: Classe 'ConfiguracaoModelo' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos/sufixos como: Gerador, Validador
+
+  Linha 131, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'ConfiguracaoDashboard'
+    Descrição: Classe 'ConfiguracaoDashboard' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos/sufixos como: Gerador, Validador
+
+  Linha 162, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'ConfiguracaoCaminhos'
+    Descrição: Classe 'ConfiguracaoCaminhos' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos/sufixos como: Gerador, Validador
+
+  Linha 214, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'ConfiguracaoTestes'
+    Descrição: Classe 'ConfiguracaoTestes' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos/sufixos como: Gerador, Validador
+
+  Linha 234, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'ConfiguracaoCompleta'
+    Descrição: Classe 'ConfiguracaoCompleta' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos/sufixos como: Gerador, Validador
+
+  Linha 747, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'listar_configuracoes_sistema'
+    Descrição: Função 'listar_configuracoes_sistema' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 261, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '__init__'
+    Descrição: Variável '__init__' não segue padrão snake_case
+    Sugestão: Use: __init__
+
+  Linha 261, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '__init__'
+    Descrição: Função '__init__' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 276, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_configurar_logger'
+    Descrição: Variável '_configurar_logger' não segue padrão snake_case
+    Sugestão: Use: _configurar_logger
+
+  Linha 276, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_configurar_logger'
+    Descrição: Função '_configurar_logger' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 320, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'carregar_configuracao_personalizada'
+    Descrição: Função 'carregar_configuracao_personalizada' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 354, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_aplicar_configuracao_personalizada'
+    Descrição: Variável '_aplicar_configuracao_personalizada' não segue padrão snake_case
+    Sugestão: Use: _aplicar_configuracao_personalizada
+
+  Linha 354, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_aplicar_configuracao_personalizada'
+    Descrição: Função '_aplicar_configuracao_personalizada' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 395, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_validar_configuracao_dados'
+    Descrição: Variável '_validar_configuracao_dados' não segue padrão snake_case
+    Sugestão: Use: _validar_configuracao_dados
+
+  Linha 395, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_validar_configuracao_dados'
+    Descrição: Função '_validar_configuracao_dados' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 442, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_validar_configuracao_custos'
+    Descrição: Variável '_validar_configuracao_custos' não segue padrão snake_case
+    Sugestão: Use: _validar_configuracao_custos
+
+  Linha 442, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_validar_configuracao_custos'
+    Descrição: Função '_validar_configuracao_custos' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 465, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_validar_configuracao_modelo'
+    Descrição: Variável '_validar_configuracao_modelo' não segue padrão snake_case
+    Sugestão: Use: _validar_configuracao_modelo
+
+  Linha 465, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_validar_configuracao_modelo'
+    Descrição: Função '_validar_configuracao_modelo' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 500, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_validar_configuracao_dashboard'
+    Descrição: Variável '_validar_configuracao_dashboard' não segue padrão snake_case
+    Sugestão: Use: _validar_configuracao_dashboard
+
+  Linha 500, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_validar_configuracao_dashboard'
+    Descrição: Função '_validar_configuracao_dashboard' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 522, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_validar_configuracao_caminhos'
+    Descrição: Variável '_validar_configuracao_caminhos' não segue padrão snake_case
+    Sugestão: Use: _validar_configuracao_caminhos
+
+  Linha 522, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_validar_configuracao_caminhos'
+    Descrição: Função '_validar_configuracao_caminhos' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 542, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_validar_configuracao_testes'
+    Descrição: Variável '_validar_configuracao_testes' não segue padrão snake_case
+    Sugestão: Use: _validar_configuracao_testes
+
+  Linha 542, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_validar_configuracao_testes'
+    Descrição: Função '_validar_configuracao_testes' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 560, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'salvar_configuracao_atual'
+    Descrição: Função 'salvar_configuracao_atual' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 660, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'listar_configuracoes'
+    Descrição: Função 'listar_configuracoes' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 354, Coluna 50:
+    Tipo: termo_ingles
+    Nome: 'config_dict'
+    Descrição: Termo em inglês detectado: 'dict' em 'config_dict'
+    Sugestão: Use: dicionario
+
+  Linha 482, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'params'
+    Descrição: Termo em inglês detectado: 'params' em 'params'
+    Sugestão: Use: parametros
+
+  Linha 720, Coluna 8:
+    Tipo: formato_incorreto
+    Nome: '_gerenciador_config'
+    Descrição: Variável '_gerenciador_config' não segue padrão snake_case
+    Sugestão: Use: _gerenciador_config
+
+  Linha 738, Coluna 8:
+    Tipo: formato_incorreto
+    Nome: '_gerenciador_config'
+    Descrição: Variável '_gerenciador_config' não segue padrão snake_case
+    Sugestão: Use: _gerenciador_config
+
+  Linha 757, Coluna 8:
+    Tipo: formato_incorreto
+    Nome: '_gerenciador_config'
+    Descrição: Variável '_gerenciador_config' não segue padrão snake_case
+    Sugestão: Use: _gerenciador_config
+
+  Linha 568, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'config_dict'
+    Descrição: Termo em inglês detectado: 'dict' em 'config_dict'
+    Sugestão: Use: dicionario
+
+  Linha 307, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'handler'
+    Descrição: Termo em inglês detectado: 'handler' em 'handler'
+    Sugestão: Use: manipulador
+
+  Linha 308, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'formatter'
+    Descrição: Termo em inglês detectado: 'formatter' em 'formatter'
+    Sugestão: Use: formatador
+
+=== configuracao_nomenclatura.py ===
+Violações encontradas: 5
+
+  Linha 15, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'ConfiguracaoNomenclatura'
+    Descrição: Classe 'ConfiguracaoNomenclatura' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos/sufixos como: Gerador, Validador
+
+  Linha 189, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'carregar_configuracao_nomenclatura'
+    Descrição: Função 'carregar_configuracao_nomenclatura' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 227, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'salvar_configuracao_nomenclatura'
+    Descrição: Função 'salvar_configuracao_nomenclatura' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 238, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'config_dict'
+    Descrição: Termo em inglês detectado: 'dict' em 'config_dict'
+    Sugestão: Use: dicionario
+
+  Linha 206, Coluna 16:
+    Tipo: termo_ingles
+    Nome: 'config_dict'
+    Descrição: Termo em inglês detectado: 'dict' em 'config_dict'
+    Sugestão: Use: dicionario
+
+=== correcao_nomenclatura.py ===
+Violações encontradas: 9
+
+  Linha 19, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'CorretorNomenclatura'
+    Descrição: Classe 'CorretorNomenclatura' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos/sufixos como: Gerador, Validador
+
+  Linha 354, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'corrigir_nome_automatico'
+    Descrição: Função 'corrigir_nome_automatico' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 27, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '__init__'
+    Descrição: Variável '__init__' não segue padrão snake_case
+    Sugestão: Use: __init__
+
+  Linha 27, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '__init__'
+    Descrição: Função '__init__' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 125, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'traduzir_termo'
+    Descrição: Função 'traduzir_termo' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 137, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'corrigir_nome_variavel'
+    Descrição: Função 'corrigir_nome_variavel' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 170, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'corrigir_nome_funcao'
+    Descrição: Função 'corrigir_nome_funcao' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 221, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'corrigir_nome_classe'
+    Descrição: Função 'corrigir_nome_classe' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 277, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'sugerir_correcoes_arquivo'
+    Descrição: Função 'sugerir_correcoes_arquivo' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+=== feriados_brasileiros.py ===
+Violações encontradas: 29
+
+  Linha 218, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'identificar_feriados_brasileiros'
+    Descrição: Função 'identificar_feriados_brasileiros' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 22, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '__init__'
+    Descrição: Variável '__init__' não segue padrão snake_case
+    Sugestão: Use: __init__
+
+  Linha 22, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '__init__'
+    Descrição: Função '__init__' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 112, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'eh_feriado'
+    Descrição: Função 'eh_feriado' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 125, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'eh_fim_de_semana'
+    Descrição: Função 'eh_fim_de_semana' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 137, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'eh_dezembro'
+    Descrição: Função 'eh_dezembro' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 211, Coluna 4:
+    Tipo: termo_ingles
+    Nome: 'data_inicio'
+    Descrição: Termo em inglês detectado: 'data' em 'data_inicio'
+    Sugestão: Use: dados
+
+  Linha 212, Coluna 4:
+    Tipo: termo_ingles
+    Nome: 'data_fim'
+    Descrição: Termo em inglês detectado: 'data' em 'data_fim'
+    Sugestão: Use: dados
+
+  Linha 46, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'a'
+    Descrição: Nome muito curto: 'a' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 47, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'b'
+    Descrição: Nome muito curto: 'b' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 48, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'c'
+    Descrição: Nome muito curto: 'c' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 49, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'd'
+    Descrição: Nome muito curto: 'd' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 50, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'e'
+    Descrição: Nome muito curto: 'e' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 51, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'f'
+    Descrição: Nome muito curto: 'f' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 52, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'g'
+    Descrição: Nome muito curto: 'g' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 53, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'h'
+    Descrição: Nome muito curto: 'h' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 54, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'i'
+    Descrição: Nome muito curto: 'i' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 55, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'k'
+    Descrição: Nome muito curto: 'k' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 56, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'l'
+    Descrição: Nome muito curto: 'l' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 57, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'm'
+    Descrição: Nome muito curto: 'm' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 58, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'n'
+    Descrição: Nome muito curto: 'n' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 59, Coluna 8:
+    Tipo: nome_muito_curto
+    Nome: 'p'
+    Descrição: Nome muito curto: 'p' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+  Linha 112, Coluna 25:
+    Tipo: termo_ingles
+    Nome: 'data'
+    Descrição: Termo em inglês detectado: 'data' em 'data'
+    Sugestão: Use: dados
+
+  Linha 125, Coluna 31:
+    Tipo: termo_ingles
+    Nome: 'data'
+    Descrição: Termo em inglês detectado: 'data' em 'data'
+    Sugestão: Use: dados
+
+  Linha 137, Coluna 26:
+    Tipo: termo_ingles
+    Nome: 'data'
+    Descrição: Termo em inglês detectado: 'data' em 'data'
+    Sugestão: Use: dados
+
+  Linha 150, Coluna 14:
+    Tipo: termo_ingles
+    Nome: 'data_inicio'
+    Descrição: Termo em inglês detectado: 'data' em 'data_inicio'
+    Sugestão: Use: dados
+
+  Linha 150, Coluna 33:
+    Tipo: termo_ingles
+    Nome: 'data_fim'
+    Descrição: Termo em inglês detectado: 'data' em 'data_fim'
+    Sugestão: Use: dados
+
+  Linha 103, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'data_feriado'
+    Descrição: Termo em inglês detectado: 'data' em 'data_feriado'
+    Sugestão: Use: dados
+
+  Linha 169, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'data_obj'
+    Descrição: Termo em inglês detectado: 'data' em 'data_obj'
+    Sugestão: Use: dados
+
+=== logging_utils.py ===
+Violações encontradas: 23
+
+  Linha 15, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'configurar_logger_modulo'
+    Descrição: Função 'configurar_logger_modulo' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 62, Coluna 0:
+    Tipo: formato_incorreto
+    Nome: '_configurar_logger_basico'
+    Descrição: Variável '_configurar_logger_basico' não segue padrão snake_case
+    Sugestão: Use: _configurar_logger_basico
+
+  Linha 62, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: '_configurar_logger_basico'
+    Descrição: Função '_configurar_logger_basico' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 125, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'configurar_logging_script'
+    Descrição: Função 'configurar_logging_script' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 146, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'log_inicio_operacao'
+    Descrição: Função 'log_inicio_operacao' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 162, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'log_fim_operacao'
+    Descrição: Função 'log_fim_operacao' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 195, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'log_erro_com_contexto'
+    Descrição: Função 'log_erro_com_contexto' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 219, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'log_metricas_performance'
+    Descrição: Função 'log_metricas_performance' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 238, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'configurar_logging_bibliotecas_externas'
+    Descrição: Função 'configurar_logging_bibliotecas_externas' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 264, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'log_funcao'
+    Descrição: Função 'log_funcao' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 18, Coluna 4:
+    Tipo: termo_ingles
+    Nome: 'console_output'
+    Descrição: Termo em inglês detectado: 'output' em 'console_output'
+    Sugestão: Use: saida
+
+  Linha 65, Coluna 4:
+    Tipo: termo_ingles
+    Nome: 'console_output'
+    Descrição: Termo em inglês detectado: 'output' em 'console_output'
+    Sugestão: Use: saida
+
+  Linha 94, Coluna 4:
+    Tipo: termo_ingles
+    Nome: 'formatter'
+    Descrição: Termo em inglês detectado: 'formatter' em 'formatter'
+    Sugestão: Use: formatador
+
+  Linha 110, Coluna 4:
+    Tipo: termo_ingles
+    Nome: 'file_handler'
+    Descrição: Termo em inglês detectado: 'file' em 'file_handler'
+    Sugestão: Use: arquivo
+
+  Linha 110, Coluna 4:
+    Tipo: termo_ingles
+    Nome: 'file_handler'
+    Descrição: Termo em inglês detectado: 'handler' em 'file_handler'
+    Sugestão: Use: manipulador
+
+  Linha 126, Coluna 43:
+    Tipo: termo_ingles
+    Nome: 'console_output'
+    Descrição: Termo em inglês detectado: 'output' em 'console_output'
+    Sugestão: Use: saida
+
+  Linha 207, Coluna 4:
+    Tipo: termo_ingles
+    Nome: 'contexto_info'
+    Descrição: Termo em inglês detectado: 'info' em 'contexto_info'
+    Sugestão: Use: informacao
+
+  Linha 280, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'decorator'
+    Descrição: Função 'decorator' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 117, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'console_handler'
+    Descrição: Termo em inglês detectado: 'handler' em 'console_handler'
+    Sugestão: Use: manipulador
+
+  Linha 291, Coluna 8:
+    Tipo: inconsistencia_padrao
+    Nome: 'wrapper'
+    Descrição: Função 'wrapper' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 306, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'args_str'
+    Descrição: Termo em inglês detectado: 'args' em 'args_str'
+    Sugestão: Use: argumentos
+
+  Linha 307, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'kwargs_str'
+    Descrição: Termo em inglês detectado: 'kwargs' em 'kwargs_str'
+    Sugestão: Traduza para português
+
+  Linha 308, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'params'
+    Descrição: Termo em inglês detectado: 'params' em 'params'
+    Sugestão: Use: parametros
+
+=== sistema_logging.py ===
+Violações encontradas: 36
+
+  Linha 476, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'inicializar_logging'
+    Descrição: Função 'inicializar_logging' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 539, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'executar_manutencao_logs'
+    Descrição: Função 'executar_manutencao_logs' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 37, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '__init__'
+    Descrição: Variável '__init__' não segue padrão snake_case
+    Sugestão: Use: __init__
+
+  Linha 37, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '__init__'
+    Descrição: Função '__init__' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 87, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_criar_diretorio_logs'
+    Descrição: Variável '_criar_diretorio_logs' não segue padrão snake_case
+    Sugestão: Use: _criar_diretorio_logs
+
+  Linha 87, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_criar_diretorio_logs'
+    Descrição: Função '_criar_diretorio_logs' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 95, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_configurar_logger_sistema'
+    Descrição: Variável '_configurar_logger_sistema' não segue padrão snake_case
+    Sugestão: Use: _configurar_logger_sistema
+
+  Linha 95, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_configurar_logger_sistema'
+    Descrição: Função '_configurar_logger_sistema' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 212, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'configurar_logger_modulo'
+    Descrição: Função 'configurar_logger_modulo' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 237, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'listar_arquivos_log'
+    Descrição: Função 'listar_arquivos_log' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 269, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'limpar_logs_antigos'
+    Descrição: Função 'limpar_logs_antigos' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 321, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'comprimir_logs_antigos'
+    Descrição: Função 'comprimir_logs_antigos' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 378, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'executar_manutencao_logs'
+    Descrição: Função 'executar_manutencao_logs' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 445, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'configurar_logging_global'
+    Descrição: Função 'configurar_logging_global' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 480, Coluna 4:
+    Tipo: termo_ingles
+    Nome: 'backup_count'
+    Descrição: Termo em inglês detectado: 'count' em 'backup_count'
+    Sugestão: Use: contador
+
+  Linha 515, Coluna 4:
+    Tipo: termo_ingles
+    Nome: 'console_output'
+    Descrição: Termo em inglês detectado: 'output' em 'console_output'
+    Sugestão: Use: saida
+
+  Linha 43, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'backup_count'
+    Descrição: Termo em inglês detectado: 'count' em 'backup_count'
+    Sugestão: Use: contador
+
+  Linha 114, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'handler'
+    Descrição: Termo em inglês detectado: 'handler' em 'handler'
+    Sugestão: Use: manipulador
+
+  Linha 122, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'formatter'
+    Descrição: Termo em inglês detectado: 'formatter' em 'formatter'
+    Sugestão: Use: formatador
+
+  Linha 142, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'console_output'
+    Descrição: Termo em inglês detectado: 'output' em 'console_output'
+    Sugestão: Use: saida
+
+  Linha 183, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'handler'
+    Descrição: Termo em inglês detectado: 'handler' em 'handler'
+    Sugestão: Use: manipulador
+
+  Linha 192, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'formatter'
+    Descrição: Termo em inglês detectado: 'formatter' em 'formatter'
+    Sugestão: Use: formatador
+
+  Linha 216, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'console_output'
+    Descrição: Termo em inglês detectado: 'output' em 'console_output'
+    Sugestão: Use: saida
+
+  Linha 280, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'data_limite'
+    Descrição: Termo em inglês detectado: 'data' em 'data_limite'
+    Sugestão: Use: dados
+
+  Linha 334, Coluna 8:
+    Tipo: termo_ingles
+    Nome: 'data_limite'
+    Descrição: Termo em inglês detectado: 'data' em 'data_limite'
+    Sugestão: Use: dados
+
+  Linha 499, Coluna 8:
+    Tipo: formato_incorreto
+    Nome: '_gerenciador_logging'
+    Descrição: Variável '_gerenciador_logging' não segue padrão snake_case
+    Sugestão: Use: _gerenciador_logging
+
+  Linha 532, Coluna 8:
+    Tipo: formato_incorreto
+    Nome: '_gerenciador_logging'
+    Descrição: Variável '_gerenciador_logging' não segue padrão snake_case
+    Sugestão: Use: _gerenciador_logging
+
+  Linha 549, Coluna 8:
+    Tipo: formato_incorreto
+    Nome: '_gerenciador_logging'
+    Descrição: Variável '_gerenciador_logging' não segue padrão snake_case
+    Sugestão: Use: _gerenciador_logging
+
+  Linha 564, Coluna 8:
+    Tipo: formato_incorreto
+    Nome: '_gerenciador_logging'
+    Descrição: Variável '_gerenciador_logging' não segue padrão snake_case
+    Sugestão: Use: _gerenciador_logging
+
+  Linha 130, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'console_handler'
+    Descrição: Termo em inglês detectado: 'handler' em 'console_handler'
+    Sugestão: Use: manipulador
+
+  Linha 200, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'console_handler'
+    Descrição: Termo em inglês detectado: 'handler' em 'console_handler'
+    Sugestão: Use: manipulador
+
+  Linha 458, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'handler'
+    Descrição: Termo em inglês detectado: 'handler' em 'handler'
+    Sugestão: Use: manipulador
+
+  Linha 464, Coluna 12:
+    Tipo: termo_ingles
+    Nome: 'formatter'
+    Descrição: Termo em inglês detectado: 'formatter' em 'formatter'
+    Sugestão: Use: formatador
+
+  Linha 342, Coluna 20:
+    Tipo: termo_ingles
+    Nome: 'data_modificacao'
+    Descrição: Termo em inglês detectado: 'data' em 'data_modificacao'
+    Sugestão: Use: dados
+
+  Linha 291, Coluna 24:
+    Tipo: termo_ingles
+    Nome: 'data_modificacao'
+    Descrição: Termo em inglês detectado: 'data' em 'data_modificacao'
+    Sugestão: Use: dados
+
+  Linha 262, Coluna 41:
+    Tipo: nome_muito_curto
+    Nome: 'x'
+    Descrição: Nome muito curto: 'x' (mínimo 2 caracteres)
+    Sugestão: Use nomes mais descritivos
+
+=== validacao_nomenclatura.py ===
+Violações encontradas: 29
+
+  Linha 24, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'TipoViolacao'
+    Descrição: Classe 'TipoViolacao' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos/sufixos como: Gerador, Validador
+
+  Linha 37, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'ViolacaoNomenclatura'
+    Descrição: Classe 'ViolacaoNomenclatura' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos/sufixos como: Gerador, Validador
+
+  Linha 1020, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'verificar_nome_portugues'
+    Descrição: Função 'verificar_nome_portugues' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 1041, Coluna 0:
+    Tipo: inconsistencia_padrao
+    Nome: 'sugerir_nome_portugues'
+    Descrição: Função 'sugerir_nome_portugues' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 27, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: 'TERMO_INGLES'
+    Descrição: Variável 'TERMO_INGLES' não segue padrão snake_case
+    Sugestão: Use: termo_ingles
+
+  Linha 28, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: 'NOME_MUITO_CURTO'
+    Descrição: Variável 'NOME_MUITO_CURTO' não segue padrão snake_case
+    Sugestão: Use: nome_muito_curto
+
+  Linha 29, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: 'NOME_MUITO_LONGO'
+    Descrição: Variável 'NOME_MUITO_LONGO' não segue padrão snake_case
+    Sugestão: Use: nome_muito_longo
+
+  Linha 30, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: 'CARACTERES_INVALIDOS'
+    Descrição: Variável 'CARACTERES_INVALIDOS' não segue padrão snake_case
+    Sugestão: Use: caracteres_invalidos
+
+  Linha 31, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: 'FORMATO_INCORRETO'
+    Descrição: Variável 'FORMATO_INCORRETO' não segue padrão snake_case
+    Sugestão: Use: formato_incorreto
+
+  Linha 32, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: 'PALAVRA_RESERVADA'
+    Descrição: Variável 'PALAVRA_RESERVADA' não segue padrão snake_case
+    Sugestão: Use: palavra_reservada
+
+  Linha 33, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: 'INCONSISTENCIA_PADRAO'
+    Descrição: Variável 'INCONSISTENCIA_PADRAO' não segue padrão snake_case
+    Sugestão: Use: inconsistencia_padrao
+
+  Linha 60, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '__init__'
+    Descrição: Variável '__init__' não segue padrão snake_case
+    Sugestão: Use: __init__
+
+  Linha 60, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '__init__'
+    Descrição: Função '__init__' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 327, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_configurar_logger'
+    Descrição: Variável '_configurar_logger' não segue padrão snake_case
+    Sugestão: Use: _configurar_logger
+
+  Linha 327, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_configurar_logger'
+    Descrição: Função '_configurar_logger' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 344, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'eh_termo_ingles'
+    Descrição: Função 'eh_termo_ingles' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 363, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'eh_snake_case_valido'
+    Descrição: Função 'eh_snake_case_valido' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 377, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'eh_pascal_case_valido'
+    Descrição: Função 'eh_pascal_case_valido' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 626, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_converter_para_snake_case'
+    Descrição: Variável '_converter_para_snake_case' não segue padrão snake_case
+    Sugestão: Use: _converter_para_snake_case
+
+  Linha 626, Coluna 4:
+    Tipo: termo_ingles
+    Nome: '_converter_para_snake_case'
+    Descrição: Termo em inglês detectado: 'converter' em '_converter_para_snake_case'
+    Sugestão: Use: conversor
+
+  Linha 626, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_converter_para_snake_case'
+    Descrição: Função '_converter_para_snake_case' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 641, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_converter_para_pascal_case'
+    Descrição: Variável '_converter_para_pascal_case' não segue padrão snake_case
+    Sugestão: Use: _converter_para_pascal_case
+
+  Linha 641, Coluna 4:
+    Tipo: termo_ingles
+    Nome: '_converter_para_pascal_case'
+    Descrição: Termo em inglês detectado: 'converter' em '_converter_para_pascal_case'
+    Sugestão: Use: conversor
+
+  Linha 641, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_converter_para_pascal_case'
+    Descrição: Função '_converter_para_pascal_case' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 655, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_sugerir_equivalente_portugues'
+    Descrição: Variável '_sugerir_equivalente_portugues' não segue padrão snake_case
+    Sugestão: Use: _sugerir_equivalente_portugues
+
+  Linha 655, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_sugerir_equivalente_portugues'
+    Descrição: Função '_sugerir_equivalente_portugues' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 787, Coluna 4:
+    Tipo: formato_incorreto
+    Nome: '_analisar_no_ast'
+    Descrição: Variável '_analisar_no_ast' não segue padrão snake_case
+    Sugestão: Use: _analisar_no_ast
+
+  Linha 787, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: '_analisar_no_ast'
+    Descrição: Função '_analisar_no_ast' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar
+
+  Linha 977, Coluna 4:
+    Tipo: inconsistencia_padrao
+    Nome: 'salvar_relatorio'
+    Descrição: Função 'salvar_relatorio' não segue padrão de nomenclatura do projeto
+    Sugestão: Use prefixos como: gerar, validar, processar

@@ -1,0 +1,4 @@
+# file: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\utils\sistema_logging.py
+# hypothesis_version: 6.148.7
+
+[1024, '\nArquivos de log:', '%Y-%m-%d %H:%M:%S', '*.log*', '*.log.*', '*.log.bz2', '*.log.gz', '.', '.bz2', '.gz', '.log', '.log.', 'DEBUG', 'INFO', 'PIL', '_', '__', '__main__', 'arquivos_ativos', 'arquivos_backup', 'arquivos_comprimidos', 'arquivos_removidos', 'backup_count', 'caminho', 'compressao_ativa', 'configuracao', 'dias_retencao', 'diretorio_logs', 'eh_backup', 'global.log', 'log_mais_antigo', 'log_mais_recente', 'logs', 'matplotlib', 'modificado', 'nivel_padrao', 'nome', 'rb', 'requests', 'sistema_logging', 'sistema_logging.log', 'tamanho_max_mb', 'tamanho_mb', 'teste_logging', 'teste_modulo', 'total_arquivos', 'total_tamanho_mb', 'urllib3', 'utf-8', 'wb']

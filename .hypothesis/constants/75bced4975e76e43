@@ -1,0 +1,4 @@
+# file: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\scripts\gerador_dados_vendas.py
+# hypothesis_version: 6.148.7
+
+[0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 2.5, 100, 150, 200, 400, 500, 600, 800, 1200, 2000, '%Y-%m-%d', '__main__', 'baunilha', 'cenoura', 'chocolate', 'coco', 'correlacao_volume', 'custo_energia', 'custo_ingredientes', 'custo_logistica', 'custo_mao_obra', 'custo_total', 'custos_producao.csv', 'dados_bronze', 'data', 'data_fim', 'data_inicio', 'dia_semana', 'eh_dezembro', 'eh_feriado', 'eh_fim_semana', 'energia', 'ingredientes', 'limao', 'logistica', 'mao_obra', 'mean', 'mes', 'morango', 'preco_unitario', 'precos_unitarios', 'quantidade_max', 'quantidade_min', 'quantidade_vendida', 'sum', 'tipo_bolo', 'tipos_bolo', 'vendas_diarias.csv']

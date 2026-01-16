@@ -1,0 +1,36 @@
+{
+  "metadados": {
+    "data_geracao": "2026-01-11T15:56:09.058753",
+    "ultima_data_historica": "2023-12-31T00:00:00",
+    "num_meses_previstos": 12,
+    "modelo_utilizado": "XGBoost",
+    "features_utilizadas": 209,
+    "incluir_intervalos_confianca": true
+  },
+  "validacao": {
+    "num_previsoes": 12,
+    "todas_positivas": true,
+    "sem_valores_nulos": true,
+    "sem_valores_infinitos": true,
+    "cobertura_12_meses": true,
+    "datas_sequenciais": true,
+    "valores_razoaveis": false,
+    "sazonalidade_dezembro": true,
+    "validacao_passou": false
+  },
+  "resumo_estatistico": {
+    "demanda_total_12_meses": 8722.0625,
+    "demanda_media_mensal": 726.8385620117188,
+    "demanda_mediana_mensal": 701.8880615234375,
+    "demanda_min_mensal": 646.6974487304688,
+    "demanda_max_mensal": 1047.8983154296875,
+    "desvio_padrao_mensal": 102.88483428955078,
+    "coeficiente_variacao": 0.1415511518716812,
+    "mes_maior_demanda": 12,
+    "mes_menor_demanda": 1,
+    "comparacao_historica": {
+      "media_historica": 555.2305585980284,
+      "variacao_percentual_media": 30.90752134518766
+    }
+  }
+}

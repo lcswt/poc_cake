@@ -1,0 +1,42 @@
+================================================================================
+RELATÓRIO DE VALIDAÇÃO DO SISTEMA - POC FÁBRICA DE BOLOS ML
+================================================================================
+Data/Hora: 2026-01-11T15:09:31.326736
+Tempo Total: 2.5 segundos
+Status Geral: FALHA_CRITICA
+Pontuação: 33.3/100
+
+📊 VALIDAÇÃO DE DADOS EXISTENTES
+--------------------------------------------------
+Status: ❌ FALHA
+  ❌ Dados Bronze
+    Arquivos encontrados: 0
+  ❌ Dados Silver
+    Arquivos encontrados: 0
+  ❌ Dados Gold
+    Arquivos encontrados: 0
+  ✅ Modelos
+    Modelos encontrados: 2
+
+🖥️ VALIDAÇÃO DO DASHBOARD
+--------------------------------------------------
+Status: ❌ FALHA
+Problemas encontrados:
+  • Dados diários não encontrados
+  • Dados mensais não encontrados
+  • Dados críticos não puderam ser carregados
+
+⚡ VALIDAÇÃO DE PERFORMANCE
+--------------------------------------------------
+Status: ✅ SUCESSO
+Memória do sistema: 67.3%
+CPU: 14.8%
+
+📋 RESUMO FINAL
+------------------------------
+Validações executadas: 3
+Sucessos: 1
+Falhas: 2
+Componentes com falha: dados_existentes, dashboard
+
+================================================================================

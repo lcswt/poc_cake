@@ -1,0 +1,843 @@
+{
+  "data_geracao": "2026-01-11T16:19:19.116321",
+  "periodo_previsao": {
+    "inicio": "2024-01-01T00:00:00",
+    "fim": "2024-12-01T00:00:00",
+    "num_meses": 12
+  },
+  "analise_correlacao": {
+    "correlacao_pearson": {
+      "custo_ingredientes": {
+        "coeficiente": -0.018714614872720574,
+        "p_value": 0.42415701397958816,
+        "significativo": false
+      },
+      "custo_mao_obra": {
+        "coeficiente": -0.014088105684756491,
+        "p_value": 0.5474227045762213,
+        "significativo": false
+      },
+      "custo_energia": {
+        "coeficiente": -0.019238054486138547,
+        "p_value": 0.4113112635074101,
+        "significativo": false
+      },
+      "custo_logistica": {
+        "coeficiente": -0.009057305472564977,
+        "p_value": 0.6989211910039415,
+        "significativo": false
+      },
+      "custo_total": {
+        "coeficiente": -0.016765717191813412,
+        "p_value": 0.47399895370440515,
+        "significativo": false
+      }
+    },
+    "correlacao_spearman": {
+      "custo_ingredientes": {
+        "coeficiente": -0.02274647360564472,
+        "p_value": 0.3313212255353808,
+        "significativo": false
+      },
+      "custo_mao_obra": {
+        "coeficiente": -0.0216703959539951,
+        "p_value": 0.35471218291985995,
+        "significativo": false
+      },
+      "custo_energia": {
+        "coeficiente": -0.02247017921377168,
+        "p_value": 0.33722984433878156,
+        "significativo": false
+      },
+      "custo_logistica": {
+        "coeficiente": -0.021807395893781754,
+        "p_value": 0.35167761694317445,
+        "significativo": false
+      },
+      "custo_total": {
+        "coeficiente": -0.02253157900510297,
+        "p_value": 0.3359109817111494,
+        "significativo": false
+      }
+    },
+    "regressao_linear": {
+      "custo_ingredientes": {
+        "coeficiente_angular": -0.5459374029455817,
+        "intercepto": 1081.8620834686642,
+        "r2_score": 0.00035023680983459204,
+        "mae": 1505.6617606659802,
+        "rmse": 4280.472171330411,
+        "equacao": "custo = -0.5459 * demanda + 1081.86"
+      },
+      "custo_mao_obra": {
+        "coeficiente_angular": -0.23297590421996436,
+        "intercepto": 571.6413107718045,
+        "r2_score": 0.00019847472178491365,
+        "mae": 855.2315208695891,
+        "rmse": 2426.727946180452,
+        "equacao": "custo = -0.2330 * demanda + 571.64"
+      },
+      "custo_energia": {
+        "coeficiente_angular": -0.08537359470769335,
+        "intercepto": 165.45478881050911,
+        "r2_score": 0.0003701027404116042,
+        "mae": 228.24679804770656,
+        "rmse": 651.160165557949,
+        "equacao": "custo = -0.0854 * demanda + 165.45"
+      },
+      "custo_logistica": {
+        "coeficiente_angular": -0.034170106451342844,
+        "intercepto": 118.46296637228936,
+        "r2_score": 8.20347824231904e-05,
+        "mae": 192.40282355908107,
+        "rmse": 553.6499832076519,
+        "equacao": "custo = -0.0342 * demanda + 118.46"
+      },
+      "custo_total": {
+        "coeficiente_angular": -0.8984570083245864,
+        "intercepto": 1937.4211494232695,
+        "r2_score": 0.0002810892729556702,
+        "mae": 2781.542903142357,
+        "rmse": 7863.572717230439,
+        "equacao": "custo = -0.8985 * demanda + 1937.42"
+      }
+    },
+    "estatisticas_descritivas": {
+      "custo_ingredientes": {
+        "demanda_media": 555.2305585980284,
+        "demanda_std": 146.79955569868608,
+        "custo_medio": 778.740954271632,
+        "custo_std": 4282.394734637502,
+        "elasticidade": 20.798992623909932
+      },
+      "custo_mao_obra": {
+        "demanda_media": 555.2305585980284,
+        "demanda_std": 146.79955569868608,
+        "custo_medio": 442.28596933187293,
+        "custo_std": 2427.6336360108257,
+        "elasticidade": 20.760059948817208
+      },
+      "custo_energia": {
+        "demanda_media": 555.2305585980284,
+        "demanda_std": 146.79955569868608,
+        "custo_medio": 118.05276013143484,
+        "custo_std": 651.4591057281366,
+        "elasticidade": 20.87178693623474
+      },
+      "custo_logistica": {
+        "demanda_media": 555.2305585980284,
+        "demanda_std": 146.79955569868608,
+        "custo_medio": 99.49067907995618,
+        "custo_std": 553.8243642580065,
+        "elasticidade": 21.054177595865685
+      },
+      "custo_total": {
+        "demanda_media": 555.2305585980284,
+        "demanda_std": 146.79955569868608,
+        "custo_medio": 1438.5703628148958,
+        "custo_std": 7866.8325444987595,
+        "elasticidade": 20.683184998641053
+      }
+    },
+    "analise_temporal": {
+      "correlacao_por_mes": {
+        "mes_01": {
+          "custo_ingredientes": -0.09952478924670953,
+          "custo_mao_obra": -0.07777716219025534,
+          "custo_energia": -0.09293386700516032,
+          "custo_logistica": -0.07909250198307018,
+          "custo_total": -0.09164931289444259
+        },
+        "mes_02": {
+          "custo_ingredientes": -0.0061099271407094365,
+          "custo_mao_obra": 0.030944884993417937,
+          "custo_energia": -0.005436982518530415,
+          "custo_logistica": 0.017285848341348872,
+          "custo_total": 0.007423638817332858
+        },
+        "mes_03": {
+          "custo_ingredientes": 0.02703103019910727,
+          "custo_mao_obra": 0.030297388845590946,
+          "custo_energia": 0.03142044408224868,
+          "custo_logistica": 0.03874749936026266,
+          "custo_total": 0.02926833322277302
+        },
+        "mes_04": {
+          "custo_ingredientes": -0.14681318371993066,
+          "custo_mao_obra": -0.15775993685405149,
+          "custo_energia": -0.15024281789890048,
+          "custo_logistica": -0.15355643286204504,
+          "custo_total": -0.1515587817298314
+        },
+        "mes_05": {
+          "custo_ingredientes": -0.01698812904494981,
+          "custo_mao_obra": -0.03975041091970864,
+          "custo_energia": 0.00025810772379934537,
+          "custo_logistica": 0.020995123399712157,
+          "custo_total": -0.020318469573854445
+        },
+        "mes_06": {
+          "custo_ingredientes": -0.015595114773115662,
+          "custo_mao_obra": -0.00012735377549564114,
+          "custo_energia": -0.007434047826244029,
+          "custo_logistica": -0.028322748852337286,
+          "custo_total": -0.011433331553993675
+        },
+        "mes_07": {
+          "custo_ingredientes": -0.055604866172870374,
+          "custo_mao_obra": -0.02563703263012981,
+          "custo_energia": -0.050815643056536366,
+          "custo_logistica": -0.03764464446786645,
+          "custo_total": -0.045727800419366305
+        },
+        "mes_08": {
+          "custo_ingredientes": 0.06300498950191395,
+          "custo_mao_obra": 0.06265754387858884,
+          "custo_energia": 0.05206494292105176,
+          "custo_logistica": 0.0437166229847934,
+          "custo_total": 0.060950005969952516
+        },
+        "mes_09": {
+          "custo_ingredientes": -0.15185149788277036,
+          "custo_mao_obra": -0.15389668093950168,
+          "custo_energia": -0.1424463945146805,
+          "custo_logistica": -0.12548936904010288,
+          "custo_total": -0.1506050824872458
+        },
+        "mes_10": {
+          "custo_ingredientes": 0.025247615861416835,
+          "custo_mao_obra": 0.03957866875496415,
+          "custo_energia": 0.03287886569948772,
+          "custo_logistica": 0.020301493622957932,
+          "custo_total": 0.030295513455315178
+        },
+        "mes_11": {
+          "custo_ingredientes": 0.058621512934329593,
+          "custo_mao_obra": 0.06382677862484813,
+          "custo_energia": 0.056599678498228785,
+          "custo_logistica": 0.07956574733158217,
+          "custo_total": 0.061840952851755414
+        },
+        "mes_12": {
+          "custo_ingredientes": -0.067491450699127,
+          "custo_mao_obra": -0.07134602465365816,
+          "custo_energia": -0.07462467096465922,
+          "custo_logistica": -0.05660137421334323,
+          "custo_total": -0.06858260525875588
+        }
+      },
+      "correlacao_por_trimestre": {
+        "q1": {
+          "custo_ingredientes": -0.027416674860965592,
+          "custo_mao_obra": -0.002607598869417901,
+          "custo_energia": -0.020716455627616703,
+          "custo_logistica": -0.009026889869116676,
+          "custo_total": -0.018000986302716664
+        },
+        "q2": {
+          "custo_ingredientes": -0.05947246879601836,
+          "custo_mao_obra": -0.06676879713683771,
+          "custo_energia": -0.05313981056105129,
+          "custo_logistica": -0.04748525036805501,
+          "custo_total": -0.06076556630616193
+        },
+        "q3": {
+          "custo_ingredientes": -0.04429053542891326,
+          "custo_mao_obra": -0.03982201176420344,
+          "custo_energia": -0.045208897118326166,
+          "custo_logistica": -0.03942734797186563,
+          "custo_total": -0.04292560715221908
+        },
+        "q4": {
+          "custo_ingredientes": 0.014823613184264416,
+          "custo_mao_obra": 0.015345025005844205,
+          "custo_energia": 0.008447683843842986,
+          "custo_logistica": 0.027358753003227355,
+          "custo_total": 0.015402322551622428
+        }
+      },
+      "correlacao_por_ano": {
+        "2019": {
+          "custo_ingredientes": -0.1059327750162414,
+          "custo_mao_obra": -0.10390667142014083,
+          "custo_energia": -0.11013898498392613,
+          "custo_logistica": -0.09538489637326145,
+          "custo_total": -0.10551028454288973
+        },
+        "2020": {
+          "custo_ingredientes": 0.03803563326300697,
+          "custo_mao_obra": 0.05616858706293266,
+          "custo_energia": 0.04220261702771504,
+          "custo_logistica": 0.049436669405451585,
+          "custo_total": 0.04477901547405347
+        },
+        "2021": {
+          "custo_ingredientes": -0.003101694479320296,
+          "custo_mao_obra": -0.005791451301285264,
+          "custo_energia": -7.732643846470873e-05,
+          "custo_logistica": 0.03420251644242398,
+          "custo_total": -0.0010207669151090825
+        },
+        "2022": {
+          "custo_ingredientes": -0.04218163226698962,
+          "custo_mao_obra": -0.034932153495647066,
+          "custo_energia": -0.03270294968977081,
+          "custo_logistica": -0.04274903259427047,
+          "custo_total": -0.039334917566735544
+        },
+        "2023": {
+          "custo_ingredientes": 0.02079221048014794,
+          "custo_mao_obra": 0.01775478240440384,
+          "custo_energia": 0.009300370062921197,
+          "custo_logistica": 0.0030601393243099738,
+          "custo_total": 0.017751085674363207
+        }
+      },
+      "tendencia_correlacao": {}
+    }
+  },
+  "projecoes_custos": {
+    "metodo_utilizado": "regressao_linear",
+    "data_projecao": "2026-01-11T16:19:19.239180",
+    "custos_projetados": [
+      {
+        "data": "2024-01-01",
+        "mes": 1,
+        "ano": 2024,
+        "previsao_demanda": 646.69745,
+        "limite_inferior_95": 599.5243672161012,
+        "limite_superior_95": 693.8705302448363,
+        "limite_inferior_80": 615.8905383537389,
+        "limite_superior_80": 677.5043591071986,
+        "custo_ingredientes_projetado": 728.8057571241341,
+        "custo_mao_obra_projetado": 420.9763876013093,
+        "custo_energia_projetado": 110.24390281571033,
+        "custo_logistica_projetado": 96.36524566397739,
+        "custo_total_projetado": 1356.391293205131
+      },
+      {
+        "data": "2024-02-01",
+        "mes": 2,
+        "ano": 2024,
+        "previsao_demanda": 719.41345,
+        "limite_inferior_95": 672.2403706340699,
+        "limite_superior_95": 766.5865336628051,
+        "limite_inferior_80": 688.6065417717076,
+        "limite_superior_80": 750.2203625251674,
+        "custo_ingredientes_projetado": 689.1073729315431,
+        "custo_mao_obra_projetado": 404.03531175005037,
+        "custo_energia_projetado": 104.03587650294571,
+        "custo_logistica_projetado": 93.88053220326154,
+        "custo_total_projetado": 1291.0590933878007
+      },
+      {
+        "data": "2024-03-01",
+        "mes": 3,
+        "ano": 2024,
+        "previsao_demanda": 715.1187,
+        "limite_inferior_95": 667.9456318645387,
+        "limite_superior_95": 762.2917948932738,
+        "limite_inferior_80": 684.3118030021764,
+        "limite_superior_80": 745.9256237556361,
+        "custo_ingredientes_projetado": 691.4520375928437,
+        "custo_mao_obra_projetado": 405.03588501469903,
+        "custo_energia_projetado": 104.40253474881658,
+        "custo_logistica_projetado": 94.02728426794346,
+        "custo_total_projetado": 1294.9177416243028
+      },
+      {
+        "data": "2024-04-01",
+        "mes": 4,
+        "ano": 2024,
+        "previsao_demanda": 703.56696,
+        "limite_inferior_95": 656.3938740520387,
+        "limite_superior_95": 750.7400370807738,
+        "limite_inferior_80": 672.7600451896764,
+        "limite_superior_80": 734.3738659431361,
+        "custo_ingredientes_projetado": 697.7585645279462,
+        "custo_mao_obra_projetado": 407.727162086513,
+        "custo_energia_projetado": 105.38874831774521,
+        "custo_logistica_projetado": 94.42200845344169,
+        "custo_total_projetado": 1305.296483385646
+      },
+      {
+        "data": "2024-05-01",
+        "mes": 5,
+        "ano": 2024,
+        "previsao_demanda": 705.4047,
+        "limite_inferior_95": 658.2316426067262,
+        "limite_superior_95": 752.5778056354613,
+        "limite_inferior_80": 674.5978137443639,
+        "limite_superior_80": 736.2116344978236,
+        "custo_ingredientes_projetado": 696.755273525057,
+        "custo_mao_obra_projetado": 407.29901294829176,
+        "custo_energia_projetado": 105.2318538478071,
+        "custo_logistica_projetado": 94.35921268201179,
+        "custo_total_projetado": 1303.6453530031677
+      },
+      {
+        "data": "2024-06-01",
+        "mes": 6,
+        "ano": 2024,
+        "previsao_demanda": 715.3686,
+        "limite_inferior_95": 668.1955097942262,
+        "limite_superior_95": 762.5416728229613,
+        "limite_inferior_80": 684.5616809318639,
+        "limite_superior_80": 746.1755016853236,
+        "custo_ingredientes_projetado": 691.3156078358475,
+        "custo_mao_obra_projetado": 404.97766433623445,
+        "custo_energia_projetado": 104.38119988749912,
+        "custo_logistica_projetado": 94.01874515834126,
+        "custo_total_projetado": 1294.6932172179224
+      },
+      {
+        "data": "2024-07-01",
+        "mes": 7,
+        "ano": 2024,
+        "previsao_demanda": 700.2092,
+        "limite_inferior_95": 653.0361470012574,
+        "limite_superior_95": 747.3823100299926,
+        "limite_inferior_80": 669.4023181388951,
+        "limite_superior_80": 731.0161388923549,
+        "custo_ingredientes_projetado": 699.5916913020608,
+        "custo_mao_obra_projetado": 408.5094392586666,
+        "custo_energia_projetado": 105.67541235911092,
+        "custo_logistica_projetado": 94.53674347007974,
+        "custo_total_projetado": 1308.313286389918
+      },
+      {
+        "data": "2024-08-01",
+        "mes": 8,
+        "ano": 2024,
+        "previsao_demanda": 693.76715,
+        "limite_inferior_95": 646.5940693645387,
+        "limite_superior_95": 740.9402323932738,
+        "limite_inferior_80": 662.9602405021764,
+        "limite_superior_80": 724.5740612556361,
+        "custo_ingredientes_projetado": 703.1086473487064,
+        "custo_mao_obra_projetado": 410.0102816824468,
+        "custo_energia_projetado": 106.22539332489762,
+        "custo_logistica_projetado": 94.75686900434462,
+        "custo_total_projetado": 1314.1011913603954
+      },
+      {
+        "data": "2024-09-01",
+        "mes": 9,
+        "ano": 2024,
+        "previsao_demanda": 697.50055,
+        "limite_inferior_95": 650.3274678020387,
+        "limite_superior_95": 744.6736308307738,
+        "limite_inferior_80": 666.6936389396764,
+        "limite_superior_80": 728.3074596931361,
+        "custo_ingredientes_projetado": 701.0704446485494,
+        "custo_mao_obra_projetado": 409.140489441632,
+        "custo_energia_projetado": 105.90665954641591,
+        "custo_logistica_projetado": 94.62929832891918,
+        "custo_total_projetado": 1310.7468919655166
+      },
+      {
+        "data": "2024-10-01",
+        "mes": 10,
+        "ano": 2024,
+        "previsao_demanda": 685.648,
+        "limite_inferior_95": 638.4749287395387,
+        "limite_superior_95": 732.8210917682738,
+        "limite_inferior_80": 654.8410998771764,
+        "limite_superior_80": 716.4549206306361,
+        "custo_ingredientes_projetado": 707.5411950138321,
+        "custo_mao_obra_projetado": 411.9018479951943,
+        "custo_energia_projetado": 106.91855434636858,
+        "custo_logistica_projetado": 95.03430122413904,
+        "custo_total_projetado": 1321.395898579534
+      },
+      {
+        "data": "2024-11-01",
+        "mes": 11,
+        "ano": 2024,
+        "previsao_demanda": 691.4695,
+        "limite_inferior_95": 644.2964009075074,
+        "limite_superior_95": 738.6425639362426,
+        "limite_inferior_80": 660.6625720451451,
+        "limite_superior_80": 722.2763927986049,
+        "custo_ingredientes_projetado": 704.3630204225842,
+        "custo_mao_obra_projetado": 410.5455787687778,
+        "custo_energia_projetado": 106.42155196477775,
+        "custo_logistica_projetado": 94.83537994943255,
+        "custo_total_projetado": 1316.1655311055724
+      },
+      {
+        "data": "2024-12-01",
+        "mes": 12,
+        "ano": 2024,
+        "previsao_demanda": 1047.8983,
+        "limite_inferior_95": 1000.72523391532,
+        "limite_superior_95": 1095.071396944055,
+        "limite_inferior_80": 1017.0914050529576,
+        "limite_superior_80": 1078.7052258064173,
+        "custo_ingredientes_projetado": 509.7752070155741,
+        "custo_mao_obra_projetado": 327.506256798741,
+        "custo_energia_projetado": 75.99194405142826,
+        "custo_logistica_projetado": 82.65616991110815,
+        "custo_total_projetado": 995.9295777768515
+      }
+    ],
+    "estatisticas_projecao": {
+      "custo_ingredientes": {
+        "custo_total_projetado": 8220.64481928868,
+        "custo_medio_mensal": 685.0537349407233,
+        "custo_min_mensal": 509.7752070155741,
+        "custo_max_mensal": 728.8057571241341,
+        "desvio_padrao": 53.7774140944396,
+        "coeficiente_variacao": 0.07850101583504669
+      },
+      "custo_mao_obra": {
+        "custo_total_projetado": 4827.665317682556,
+        "custo_medio_mensal": 402.30544314021296,
+        "custo_min_mensal": 327.506256798741,
+        "custo_max_mensal": 420.9763876013093,
+        "desvio_padrao": 22.94922752620482,
+        "coeficiente_variacao": 0.057044287909886596
+      },
+      "custo_energia": {
+        "custo_total_projetado": 1240.823631713523,
+        "custo_medio_mensal": 103.40196930946024,
+        "custo_min_mensal": 75.99194405142826,
+        "custo_max_mensal": 110.24390281571033,
+        "desvio_padrao": 8.409702523686807,
+        "coeficiente_variacao": 0.08133019689903917
+      },
+      "custo_logistica": {
+        "custo_total_projetado": 1123.5217903170005,
+        "custo_medio_mensal": 93.62681585975004,
+        "custo_min_mensal": 82.65616991110815,
+        "custo_max_mensal": 96.36524566397739,
+        "desvio_padrao": 3.3659169611211164,
+        "coeficiente_variacao": 0.03595035172576147
+      },
+      "custo_total": {
+        "custo_total_projetado": 15412.655559001758,
+        "custo_medio_mensal": 1284.3879632501464,
+        "custo_min_mensal": 995.9295777768515,
+        "custo_max_mensal": 1356.391293205131,
+        "desvio_padrao": 92.43759696009764,
+        "coeficiente_variacao": 0.0719701520140255
+      }
+    },
+    "validacao_projecao": {
+      "todos_positivos": true,
+      "sem_valores_nulos": true,
+      "sem_valores_infinitos": true,
+      "valores_razoaveis": true,
+      "proporcoes_consistentes": true,
+      "detalhes_validacao": {
+        "custo_ingredientes": {
+          "todos_positivos": true,
+          "sem_valores_nulos": true,
+          "sem_valores_infinitos": true,
+          "valores_razoaveis": true
+        },
+        "custo_mao_obra": {
+          "todos_positivos": true,
+          "sem_valores_nulos": true,
+          "sem_valores_infinitos": true,
+          "valores_razoaveis": true
+        },
+        "custo_energia": {
+          "todos_positivos": true,
+          "sem_valores_nulos": true,
+          "sem_valores_infinitos": true,
+          "valores_razoaveis": true
+        },
+        "custo_logistica": {
+          "todos_positivos": true,
+          "sem_valores_nulos": true,
+          "sem_valores_infinitos": true,
+          "valores_razoaveis": true
+        }
+      },
+      "validacao_passou": true
+    }
+  },
+  "analise_sensibilidade": {
+    "cenarios_analisados": [
+      -0.2,
+      -0.1,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "data_analise": "2026-01-11T16:19:19.244475",
+    "resultados_por_cenario": {
+      "variacao_-20.0%": {
+        "custo_ingredientes": {
+          "custo_base": 8220.64481928868,
+          "custo_cenario": 9172.984855755738,
+          "variacao_absoluta": 952.3400364670579,
+          "variacao_percentual": 0.11584736445887008,
+          "elasticidade": -0.5792368222943504
+        },
+        "custo_mao_obra": {
+          "custo_base": 4827.665317682556,
+          "custo_cenario": 5234.071399998375,
+          "variacao_absoluta": 406.40608231581973,
+          "variacao_percentual": 0.08418273752889492,
+          "elasticidade": -0.42091368764447457
+        },
+        "custo_energia": {
+          "custo_base": 1240.823631713523,
+          "custo_cenario": 1389.7503985160404,
+          "variacao_absoluta": 148.92676680251748,
+          "variacao_percentual": 0.12002251004589279,
+          "elasticidade": -0.6001125502294639
+        },
+        "custo_logistica": {
+          "custo_base": 1123.5217903170005,
+          "custo_cenario": 1183.1285515470947,
+          "variacao_absoluta": 59.60676123009421,
+          "variacao_percentual": 0.05305349815536396,
+          "elasticidade": -0.26526749077681977
+        },
+        "custo_total": {
+          "custo_base": 15412.655559001758,
+          "custo_cenario": 16979.935205817248,
+          "variacao_absoluta": 1567.2796468154902,
+          "variacao_percentual": 0.10168783963384694,
+          "elasticidade": -0.5084391981692347
+        }
+      },
+      "variacao_-10.0%": {
+        "custo_ingredientes": {
+          "custo_base": 8220.64481928868,
+          "custo_cenario": 8696.814837522208,
+          "variacao_absoluta": 476.170018233528,
+          "variacao_percentual": 0.05792368222943493,
+          "elasticidade": -0.5792368222943493
+        },
+        "custo_mao_obra": {
+          "custo_base": 4827.665317682556,
+          "custo_cenario": 5030.868358840466,
+          "variacao_absoluta": 203.20304115790987,
+          "variacao_percentual": 0.04209136876444746,
+          "elasticidade": -0.42091368764447457
+        },
+        "custo_energia": {
+          "custo_base": 1240.823631713523,
+          "custo_cenario": 1315.2870151147818,
+          "variacao_absoluta": 74.46338340125885,
+          "variacao_percentual": 0.060011255022946484,
+          "elasticidade": -0.6001125502294649
+        },
+        "custo_logistica": {
+          "custo_base": 1123.5217903170005,
+          "custo_cenario": 1153.3251709320475,
+          "variacao_absoluta": 29.80338061504699,
+          "variacao_percentual": 0.02652674907768188,
+          "elasticidade": -0.26526749077681877
+        },
+        "custo_total": {
+          "custo_base": 15412.655559001758,
+          "custo_cenario": 16196.295382409502,
+          "variacao_absoluta": 783.6398234077442,
+          "variacao_percentual": 0.050843919816923405,
+          "elasticidade": -0.508439198169234
+        }
+      },
+      "variacao_+10.0%": {
+        "custo_ingredientes": {
+          "custo_base": 8220.64481928868,
+          "custo_cenario": 7744.474801055149,
+          "variacao_absoluta": -476.17001823353075,
+          "variacao_percentual": -0.05792368222943526,
+          "elasticidade": -0.5792368222943526
+        },
+        "custo_mao_obra": {
+          "custo_base": 4827.665317682556,
+          "custo_cenario": 4624.462276524646,
+          "variacao_absoluta": -203.20304115790987,
+          "variacao_percentual": -0.04209136876444746,
+          "elasticidade": -0.42091368764447457
+        },
+        "custo_energia": {
+          "custo_base": 1240.823631713523,
+          "custo_cenario": 1166.3602483122643,
+          "variacao_absoluta": -74.46338340125862,
+          "variacao_percentual": -0.060011255022946304,
+          "elasticidade": -0.600112550229463
+        },
+        "custo_logistica": {
+          "custo_base": 1123.5217903170005,
+          "custo_cenario": 1093.7184097019533,
+          "variacao_absoluta": -29.803380615047217,
+          "variacao_percentual": -0.026526749077682085,
+          "elasticidade": -0.2652674907768208
+        },
+        "custo_total": {
+          "custo_base": 15412.655559001758,
+          "custo_cenario": 14629.015735594012,
+          "variacao_absoluta": -783.639823407746,
+          "variacao_percentual": -0.05084391981692352,
+          "elasticidade": -0.5084391981692352
+        }
+      },
+      "variacao_+20.0%": {
+        "custo_ingredientes": {
+          "custo_base": 8220.64481928868,
+          "custo_cenario": 7268.30478282162,
+          "variacao_absoluta": -952.3400364670597,
+          "variacao_percentual": -0.1158473644588703,
+          "elasticidade": -0.5792368222943515
+        },
+        "custo_mao_obra": {
+          "custo_base": 4827.665317682556,
+          "custo_cenario": 4421.259235366736,
+          "variacao_absoluta": -406.40608231581973,
+          "variacao_percentual": -0.08418273752889492,
+          "elasticidade": -0.42091368764447457
+        },
+        "custo_energia": {
+          "custo_base": 1240.823631713523,
+          "custo_cenario": 1091.8968649110059,
+          "variacao_absoluta": -148.92676680251702,
+          "variacao_percentual": -0.12002251004589243,
+          "elasticidade": -0.6001125502294621
+        },
+        "custo_logistica": {
+          "custo_base": 1123.5217903170005,
+          "custo_cenario": 1063.915029086906,
+          "variacao_absoluta": -59.606761230094435,
+          "variacao_percentual": -0.05305349815536417,
+          "elasticidade": -0.2652674907768208
+        },
+        "custo_total": {
+          "custo_base": 15412.655559001758,
+          "custo_cenario": 13845.37591218627,
+          "variacao_absoluta": -1567.2796468154884,
+          "variacao_percentual": -0.10168783963384681,
+          "elasticidade": -0.508439198169234
+        }
+      },
+      "variacao_+30.0%": {
+        "custo_ingredientes": {
+          "custo_base": 8220.64481928868,
+          "custo_cenario": 6792.134764588091,
+          "variacao_absoluta": -1428.5100547005895,
+          "variacao_percentual": -0.17377104668830545,
+          "elasticidade": -0.5792368222943516
+        },
+        "custo_mao_obra": {
+          "custo_base": 4827.665317682556,
+          "custo_cenario": 4218.056194208827,
+          "variacao_absoluta": -609.6091234737287,
+          "variacao_percentual": -0.1262741062933422,
+          "elasticidade": -0.42091368764447407
+        },
+        "custo_energia": {
+          "custo_base": 1240.823631713523,
+          "custo_cenario": 1017.4334815097471,
+          "variacao_absoluta": -223.39015020377576,
+          "variacao_percentual": -0.1800337650688388,
+          "elasticidade": -0.6001125502294627
+        },
+        "custo_logistica": {
+          "custo_base": 1123.5217903170005,
+          "custo_cenario": 1034.1116484718589,
+          "variacao_absoluta": -89.41014184514165,
+          "variacao_percentual": -0.07958024723304626,
+          "elasticidade": -0.2652674907768209
+        },
+        "custo_total": {
+          "custo_base": 15412.655559001758,
+          "custo_cenario": 13061.736088778525,
+          "variacao_absoluta": -2350.9194702232326,
+          "variacao_percentual": -0.15253175945077022,
+          "elasticidade": -0.5084391981692341
+        }
+      }
+    },
+    "resumo_sensibilidade": {
+      "categoria_mais_sensivel": {
+        "categoria": "custo_energia",
+        "elasticidade_media": 0.6001125502294633
+      },
+      "categoria_menos_sensivel": {
+        "categoria": "custo_logistica",
+        "elasticidade_media": 0.2652674907768202
+      },
+      "sensibilidade_media": {
+        "custo_ingredientes": {
+          "elasticidade_media": 0.579236822294351,
+          "variacao_percentual_media": 0.10426262801298321,
+          "amplitude_elasticidade": 3.3306690738754696e-15,
+          "amplitude_variacao": 0.11584736445887053
+        },
+        "custo_mao_obra": {
+          "elasticidade_media": 0.42091368764447445,
+          "variacao_percentual_media": 0.07576446377600539,
+          "amplitude_elasticidade": 4.996003610813204e-16,
+          "amplitude_variacao": 0.08418273752889474
+        },
+        "custo_energia": {
+          "elasticidade_media": 0.6001125502294633,
+          "variacao_percentual_media": 0.10802025904130337,
+          "amplitude_elasticidade": 2.7755575615628914e-15,
+          "amplitude_variacao": 0.12002251004589251
+        },
+        "custo_logistica": {
+          "elasticidade_media": 0.2652674907768202,
+          "variacao_percentual_media": 0.04774814833982767,
+          "amplitude_elasticidade": 2.1094237467877974e-15,
+          "amplitude_variacao": 0.05305349815536438
+        },
+        "custo_total": {
+          "elasticidade_media": 0.5084391981692343,
+          "variacao_percentual_media": 0.09151905567046219,
+          "amplitude_elasticidade": 1.2212453270876722e-15,
+          "amplitude_variacao": 0.10168783963384681
+        }
+      },
+      "amplitude_variacao": {}
+    },
+    "elasticidades_calculadas": {
+      "custo_ingredientes": {
+        "elasticidade_media": -0.579236822294351,
+        "elasticidade_mediana": -0.5792368222943515,
+        "desvio_padrao": 1.1419657104937456e-15,
+        "min_elasticidade": -0.5792368222943526,
+        "max_elasticidade": -0.5792368222943493
+      },
+      "custo_mao_obra": {
+        "elasticidade_media": -0.42091368764447445,
+        "elasticidade_mediana": -0.42091368764447457,
+        "desvio_padrao": 2.0014830212433605e-16,
+        "min_elasticidade": -0.42091368764447457,
+        "max_elasticidade": -0.42091368764447407
+      },
+      "custo_energia": {
+        "elasticidade_media": -0.6001125502294633,
+        "elasticidade_mediana": -0.600112550229463,
+        "desvio_padrao": 9.627624648035926e-16,
+        "min_elasticidade": -0.6001125502294649,
+        "max_elasticidade": -0.6001125502294621
+      },
+      "custo_logistica": {
+        "elasticidade_media": -0.2652674907768202,
+        "elasticidade_mediana": -0.2652674907768208,
+        "desvio_padrao": 8.330372606081968e-16,
+        "min_elasticidade": -0.2652674907768209,
+        "max_elasticidade": -0.26526749077681877
+      },
+      "custo_total": {
+        "elasticidade_media": -0.5084391981692343,
+        "elasticidade_mediana": -0.5084391981692341,
+        "desvio_padrao": 4.839349969133127e-16,
+        "min_elasticidade": -0.5084391981692352,
+        "max_elasticidade": -0.508439198169234
+      }
+    }
+  },
+  "recomendacoes": [
+    "Categoria custo_energia é a mais sensível a variações de demanda (elasticidade média: 0.60). Priorizar controle de custos nesta categoria.",
+    "Categoria custo_logistica apresenta menor sensibilidade à demanda. Considerar estratégias de otimização de custos fixos.",
+    "Revisar projeções mensalmente e ajustar estratégias de custos baseadas em dados atualizados de demanda."
+  ]
+}

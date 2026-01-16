@@ -1,0 +1,313 @@
+2026-01-09 22:18:45,257 - __main__ - DEBUG - exemplo_logging_basico:44 - Mensagem de debug - informações técnicas detalhadas
+2026-01-09 22:18:45,257 - __main__ - INFO - exemplo_logging_basico:45 - Mensagem informativa - operação normal do sistema
+2026-01-09 22:18:45,258 - __main__ - WARNING - exemplo_logging_basico:46 - Mensagem de aviso - situação que requer atenção
+2026-01-09 22:18:45,258 - __main__ - ERROR - exemplo_logging_basico:47 - Mensagem de erro - falha na operação
+2026-01-09 22:18:45,417 - __main__ - INFO - wrapper:290 - Entrando em exemplo_funcao_com_logging(teste, 123)
+2026-01-09 22:18:45,438 - __main__ - INFO - wrapper:294 - Saindo de exemplo_funcao_com_logging com sucesso
+2026-01-09 22:19:19,723 - __main__ - INFO - log_inicio_operacao:157 - Iniciando manutenção de logs com parâmetros: dias_retencao=30, compressao=True, relatorio=True
+2026-01-09 22:19:19,724 - __main__ - INFO - executar_manutencao_completa:78 - Coletando estatísticas antes da manutenção
+2026-01-09 22:19:19,725 - __main__ - INFO - executar_manutencao_completa:82 - Executando manutenção de logs
+2026-01-09 22:19:19,727 - __main__ - INFO - executar_manutencao_completa:92 - Coletando estatísticas após a manutenção
+2026-01-09 22:19:19,729 - __main__ - INFO - log_fim_operacao:190 - Operação manutenção de logs concluída com sucesso - 0 comprimidos, 0 removidos (duracao_segundos=0.004962)
+2026-01-11 12:03:02,038 - __main__ - INFO - main:51 - Iniciando validação de nomenclatura...
+2026-01-11 12:03:02,039 - __main__ - INFO - main:52 - Diretório: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0
+2026-01-11 12:10:17,276 - __main__ - WARNING - validar_arquivos_modificados:94 - Git não disponível ou não é um repositório Git. Validando projeto completo.
+2026-01-11 13:03:30,052 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 13:04:11,463 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 13:04:11,464 - __main__ - INFO - validar_todas_dependencias:534 - Validando dependências de todas as etapas...
+2026-01-11 13:04:11,464 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: geracao
+2026-01-11 13:04:11,464 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'geracao' estão satisfeitas
+2026-01-11 13:04:11,464 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: bronze-silver
+2026-01-11 13:04:11,465 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'bronze-silver' estão satisfeitas
+2026-01-11 13:04:11,465 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: silver-gold
+2026-01-11 13:04:11,465 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'silver-gold' estão satisfeitas
+2026-01-11 13:04:11,465 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: treinamento
+2026-01-11 13:04:11,466 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'treinamento' estão satisfeitas
+2026-01-11 13:04:11,466 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: previsao
+2026-01-11 13:04:11,466 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'previsao' estão satisfeitas
+2026-01-11 13:04:24,692 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 13:04:24,693 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: geracao
+2026-01-11 13:04:24,693 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'geracao' estão satisfeitas
+2026-01-11 13:04:24,693 - __main__ - INFO - executar_etapa_geracao:153 - === EXECUTANDO ETAPA: GERAÇÃO DE DADOS ===
+2026-01-11 13:04:24,695 - __main__ - INFO - executar_etapa_geracao:162 - Dados existentes encontrados
+2026-01-11 13:19:15,809 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 13:19:15,809 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 13:19:17,619 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 13:38:43,786 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 13:38:43,787 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 13:38:45,108 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 13:38:45,109 - __main__ - INFO - gerar_relatorio_integridade:711 - Relatório de integridade salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_integridade_dashboard_20260111_133845.txt
+2026-01-11 13:39:52,388 - __main__ - INFO - _carregar_configuracao:83 - Configuração personalizada carregada: exemplo_configuracao_dashboard.json
+2026-01-11 13:39:52,389 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 13:39:52,389 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 13:39:53,714 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 13:49:31,018 - __main__ - INFO - log_inicio_operacao:157 - Iniciando limpeza de dados temporários com parâmetros: dias_retencao=7, manter_recentes=3, dry_run=True
+2026-01-11 13:49:31,018 - __main__ - INFO - executar_limpeza_dados_temporarios:204 - Analisando diretório: dados\gold
+2026-01-11 13:49:31,025 - __main__ - INFO - executar_limpeza_dados_temporarios:204 - Analisando diretório: dados\silver
+2026-01-11 13:49:31,026 - __main__ - INFO - executar_limpeza_dados_temporarios:204 - Analisando diretório: logs
+2026-01-11 13:49:31,027 - __main__ - INFO - executar_limpeza_dados_temporarios:204 - Analisando diretório: modelos
+2026-01-11 13:49:31,028 - __main__ - INFO - log_fim_operacao:190 - Operação limpeza de dados temporários concluída com sucesso - 0 arquivos removidos, 0.00 MB liberados (duracao_segundos=0.010345)
+2026-01-11 13:49:40,988 - __main__ - INFO - log_inicio_operacao:157 - Iniciando backup automático de modelos com parâmetros: diretorio_modelos=modelos, compressao=True, verificar_integridade=False
+2026-01-11 13:49:40,990 - __main__ - INFO - executar_backup_automatico_modelos:398 - Encontrados 2 modelos para backup
+2026-01-11 13:49:40,990 - __main__ - INFO - executar_backup_automatico_modelos:403 - Criando backup do modelo: modelos\xgboost_demanda_20260108_145049.pkl
+2026-01-11 13:49:41,473 - __main__ - INFO - criar_backup_modelo:213 - Backup criado: modelos\backups\xgboost_demanda_20260108_145049_backup_20260111_134940.zip
+2026-01-11 13:49:41,474 - __main__ - INFO - executar_backup_automatico_modelos:403 - Criando backup do modelo: modelos\xgboost_demanda_20260108_144156.pkl
+2026-01-11 13:49:41,864 - __main__ - INFO - criar_backup_modelo:213 - Backup criado: modelos\backups\xgboost_demanda_20260108_144156_backup_20260111_134941.zip
+2026-01-11 13:49:41,865 - __main__ - INFO - executar_backup_automatico_modelos:451 - Limpando backups antigos
+2026-01-11 13:49:41,865 - __main__ - INFO - log_fim_operacao:190 - Operação backup automático de modelos concluída com sucesso - 2 backups criados, 0 antigos removidos (duracao_segundos=0.876307)
+2026-01-11 14:00:07,587 - __main__ - INFO - log_inicio_operacao:157 - Iniciando validação de integridade do sistema com parâmetros: validacao_rapida=True
+2026-01-11 14:00:07,587 - __main__ - INFO - executar_validacao_completa:445 - === Validando estrutura de pastas ===
+2026-01-11 14:00:07,587 - __main__ - INFO - validar_estrutura_pastas:61 - Validando estrutura de pastas
+2026-01-11 14:00:07,588 - __main__ - INFO - executar_validacao_completa:451 - === Validando arquivos essenciais ===
+2026-01-11 14:00:07,588 - __main__ - INFO - validar_arquivos_essenciais:125 - Validando arquivos essenciais
+2026-01-11 14:00:07,589 - __main__ - INFO - executar_validacao_completa:464 - === Validando módulos do sistema ===
+2026-01-11 14:00:07,589 - __main__ - INFO - validar_modulos_sistema:254 - Validando módulos do sistema
+2026-01-11 14:00:08,974 - __main__ - INFO - executar_validacao_completa:477 - === Validando configurações ===
+2026-01-11 14:00:08,975 - __main__ - INFO - validar_configuracoes:383 - Validando configurações do sistema
+2026-01-11 14:00:08,975 - __main__ - INFO - log_fim_operacao:190 - Operação validação de integridade do sistema concluída com sucesso - Status: aprovado, 4/4 aprovadas (duracao_segundos=1.38815)
+2026-01-11 14:10:56,013 - __main__ - INFO - log_inicio_operacao:157 - Iniciando manutenção completa do sistema com parâmetros: operacoes=['validacao_integridade'], modo_agendado=True
+2026-01-11 14:10:56,013 - __main__ - INFO - executar_manutencao_completa_sistema:125 - Executando 1 operações de manutenção
+2026-01-11 14:10:56,013 - __main__ - INFO - executar_manutencao_completa_sistema:129 - === Executando validação de integridade ===
+2026-01-11 14:10:57,373 - __main__ - INFO - executar_manutencao_completa_sistema:148 - Validação de integridade concluída com sucesso
+2026-01-11 14:10:57,374 - __main__ - INFO - log_fim_operacao:190 - Operação manutenção completa do sistema concluída com sucesso - 1/1 operações bem-sucedidas (duracao_segundos=1.360499)
+2026-01-11 14:51:26,588 - main - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 14:51:26,589 - __main__ - INFO - __init__:203 - ValidadorSistemaCompleto inicializado
+2026-01-11 14:51:26,590 - __main__ - INFO - executar_validacao_completa:996 - === INICIANDO VALIDAÇÃO COMPLETA DO SISTEMA ===
+2026-01-11 14:51:26,591 - __main__ - INFO - iniciar_monitoramento:109 - Monitoramento de performance iniciado (intervalo: 2.0s)
+2026-01-11 14:51:26,591 - __main__ - INFO - executar_validacao_completa:1007 - Executando validação do pipeline...
+2026-01-11 14:51:26,591 - __main__ - INFO - validar_pipeline_completo:212 - === INICIANDO VALIDAÇÃO DO PIPELINE COMPLETO ===
+2026-01-11 14:51:26,591 - __main__ - INFO - validar_pipeline_completo:229 - Limpando dados existentes para teste limpo...
+2026-01-11 14:51:26,599 - __main__ - INFO - validar_pipeline_completo:233 - Executando pipeline completo...
+2026-01-11 14:51:26,600 - main - INFO - executar_pipeline_completo:339 - === INICIANDO EXECUÇÃO DO PIPELINE COMPLETO ===
+2026-01-11 14:51:26,600 - main - INFO - executar_pipeline_completo:360 - 
+--- Processando etapa: geracao ---
+2026-01-11 14:51:26,600 - main - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: geracao
+2026-01-11 14:51:26,600 - main - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'geracao' estão satisfeitas
+2026-01-11 14:51:26,601 - main - INFO - executar_etapa_geracao:153 - === EXECUTANDO ETAPA: GERAÇÃO DE DADOS ===
+2026-01-11 14:51:26,604 - main - ERROR - executar_etapa_geracao:188 - Erro na etapa de geração: [WinError 183] Não é possível criar um arquivo já existente: 'C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\config.py'
+2026-01-11 14:51:26,604 - main - ERROR - executar_pipeline_completo:381 - ✗ Etapa 'geracao' falhou: [WinError 183] Não é possível criar um arquivo já existente: 'C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\config.py'
+2026-01-11 14:51:26,604 - main - ERROR - executar_pipeline_completo:386 - Etapa crítica falhou - interrompendo pipeline
+2026-01-11 14:51:26,605 - main - INFO - _salvar_relatorio_pipeline:464 - Relatório do pipeline salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_pipeline_20260111_145126.json
+2026-01-11 14:51:26,605 - main - INFO - executar_pipeline_completo:404 - === PIPELINE COMPLETO FINALIZADO ===
+2026-01-11 14:51:26,751 - __main__ - INFO - validar_pipeline_completo:282 - === VALIDAÇÃO DO PIPELINE COMPLETA ===
+2026-01-11 14:51:26,751 - __main__ - INFO - executar_validacao_completa:1012 - Executando validação do dashboard...
+2026-01-11 14:51:26,752 - __main__ - INFO - validar_dashboard_completo:605 - === INICIANDO VALIDAÇÃO DO DASHBOARD ===
+2026-01-11 14:51:26,752 - __main__ - INFO - validar_dashboard_completo:620 - Verificando integridade do sistema...
+2026-01-11 14:51:27,197 - __main__ - INFO - validar_dashboard_completo:631 - Testando carregamento automático de dados...
+2026-01-11 14:51:27,198 - __main__ - INFO - validar_dashboard_completo:642 - Validando estrutura do dashboard...
+2026-01-11 14:51:27,199 - __main__ - INFO - validar_dashboard_completo:653 - Testando importações do dashboard...
+2026-01-11 14:51:27,270 - __main__ - INFO - validar_dashboard_completo:671 - === VALIDAÇÃO DO DASHBOARD COMPLETA ===
+2026-01-11 14:51:27,270 - __main__ - INFO - executar_validacao_completa:1017 - Executando validação de performance...
+2026-01-11 14:51:27,270 - __main__ - INFO - validar_performance_memoria:768 - === INICIANDO VALIDAÇÃO DE PERFORMANCE E MEMÓRIA ===
+2026-01-11 14:51:28,271 - __main__ - INFO - validar_performance_memoria:784 - Executando benchmarks de operações críticas...
+2026-01-11 14:51:28,272 - __main__ - INFO - _executar_benchmarks:825 - Benchmark: Carregamento de dados...
+2026-01-11 14:51:28,272 - __main__ - INFO - _executar_benchmarks:846 - Benchmark: Agregações de dados...
+2026-01-11 14:51:28,273 - __main__ - INFO - _executar_benchmarks:863 - Benchmark: Operações de memória...
+2026-01-11 14:51:29,286 - __main__ - INFO - validar_performance_memoria:815 - === VALIDAÇÃO DE PERFORMANCE COMPLETA ===
+2026-01-11 14:51:29,592 - __main__ - INFO - parar_monitoramento:116 - Monitoramento de performance parado
+2026-01-11 14:51:29,593 - __main__ - INFO - executar_validacao_completa:1042 - === VALIDAÇÃO COMPLETA DO SISTEMA FINALIZADA ===
+2026-01-11 14:51:29,595 - __main__ - INFO - gerar_relatorio_detalhado:1239 - Relatório salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_validacao_completa_20260111_145129.txt
+2026-01-11 14:51:29,596 - __main__ - INFO - gerar_relatorio_detalhado:1240 - Resultados JSON salvos em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\resultados_validacao_completa_20260111_145129.json
+2026-01-11 14:51:49,805 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 14:51:49,806 - __main__ - INFO - executar_pipeline_completo:339 - === INICIANDO EXECUÇÃO DO PIPELINE COMPLETO ===
+2026-01-11 14:51:49,806 - __main__ - INFO - executar_pipeline_completo:360 - 
+--- Processando etapa: geracao ---
+2026-01-11 14:51:49,806 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: geracao
+2026-01-11 14:51:49,806 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'geracao' estão satisfeitas
+2026-01-11 14:51:49,807 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: geracao
+2026-01-11 14:51:49,807 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'geracao' estão satisfeitas
+2026-01-11 14:51:49,807 - __main__ - INFO - executar_etapa_geracao:153 - === EXECUTANDO ETAPA: GERAÇÃO DE DADOS ===
+2026-01-11 14:51:49,807 - __main__ - INFO - executar_etapa_geracao:162 - Dados existentes encontrados
+2026-01-11 15:09:31,327 - __main__ - INFO - __init__:48 - ValidadorSistemaExistente inicializado
+2026-01-11 15:09:31,327 - __main__ - INFO - executar_validacao_completa:567 - === INICIANDO VALIDAÇÃO COMPLETA DO SISTEMA ===
+2026-01-11 15:09:31,327 - __main__ - INFO - validar_dados_existentes:57 - === VALIDANDO DADOS EXISTENTES ===
+2026-01-11 15:09:31,329 - __main__ - INFO - validar_dashboard_funcional:283 - === VALIDANDO DASHBOARD FUNCIONAL ===
+2026-01-11 15:09:31,329 - __main__ - INFO - validar_dashboard_funcional:296 - Verificando integridade do sistema...
+2026-01-11 15:09:32,738 - __main__ - INFO - validar_dashboard_funcional:301 - Testando carregamento de dados...
+2026-01-11 15:09:32,739 - __main__ - INFO - validar_dashboard_funcional:310 - Validando estrutura do dashboard...
+2026-01-11 15:09:32,740 - __main__ - INFO - validar_dashboard_funcional:319 - Testando imports do dashboard...
+2026-01-11 15:09:32,811 - __main__ - INFO - validar_performance_sistema:428 - === VALIDANDO PERFORMANCE DO SISTEMA ===
+2026-01-11 15:09:33,817 - __main__ - INFO - executar_validacao_completa:591 - === VALIDAÇÃO COMPLETA FINALIZADA ===
+2026-01-11 15:09:33,820 - __main__ - INFO - gerar_relatorio_final:753 - Relatório salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_validacao_sistema_20260111_150933.txt
+2026-01-11 15:09:33,820 - __main__ - INFO - gerar_relatorio_final:754 - Resultados JSON salvos em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\resultados_validacao_sistema_20260111_150933.json
+2026-01-11 15:11:35,095 - __main__ - INFO - __init__:61 - ProcessadorBronzeSilver inicializado
+2026-01-11 15:11:35,095 - __main__ - INFO - executar_processamento_completo:549 - === INICIANDO PROCESSAMENTO BRONZE → SILVER ===
+2026-01-11 15:11:35,096 - __main__ - INFO - validar_arquivos_entrada:70 - Validando arquivos de entrada da camada Bronze...
+2026-01-11 15:11:35,096 - __main__ - INFO - validar_arquivos_entrada:83 - Todos os arquivos de entrada foram encontrados
+2026-01-11 15:11:35,096 - __main__ - INFO - carregar_dados_bronze:93 - Carregando dados da camada Bronze...
+2026-01-11 15:11:35,097 - __main__ - ERROR - carregar_dados_bronze:106 - Erro ao carregar dados da camada Bronze: [Errno 13] Permission denied: 'dados/bronze/vendas_diarias.csv'
+2026-01-11 15:11:35,097 - __main__ - ERROR - executar_processamento_completo:634 - Erro durante processamento Bronze → Silver: [Errno 13] Permission denied: 'dados/bronze/vendas_diarias.csv'
+2026-01-11 15:17:09,015 - __main__ - INFO - __init__:48 - ValidadorSistemaExistente inicializado
+2026-01-11 15:17:09,015 - __main__ - INFO - executar_validacao_completa:567 - === INICIANDO VALIDAÇÃO COMPLETA DO SISTEMA ===
+2026-01-11 15:17:09,015 - __main__ - INFO - validar_dados_existentes:57 - === VALIDANDO DADOS EXISTENTES ===
+2026-01-11 15:17:09,072 - __main__ - INFO - validar_dashboard_funcional:283 - === VALIDANDO DASHBOARD FUNCIONAL ===
+2026-01-11 15:17:09,073 - __main__ - INFO - validar_dashboard_funcional:296 - Verificando integridade do sistema...
+2026-01-11 15:17:10,468 - __main__ - INFO - validar_dashboard_funcional:301 - Testando carregamento de dados...
+2026-01-11 15:17:10,473 - __main__ - INFO - validar_dashboard_funcional:310 - Validando estrutura do dashboard...
+2026-01-11 15:17:10,474 - __main__ - INFO - validar_dashboard_funcional:319 - Testando imports do dashboard...
+2026-01-11 15:17:10,545 - __main__ - INFO - validar_performance_sistema:428 - === VALIDANDO PERFORMANCE DO SISTEMA ===
+2026-01-11 15:17:11,551 - __main__ - INFO - executar_validacao_completa:591 - === VALIDAÇÃO COMPLETA FINALIZADA ===
+2026-01-11 15:17:11,553 - __main__ - INFO - gerar_relatorio_final:753 - Relatório salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_validacao_sistema_20260111_151711.txt
+2026-01-11 15:17:11,554 - __main__ - INFO - gerar_relatorio_final:754 - Resultados JSON salvos em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\resultados_validacao_sistema_20260111_151711.json
+2026-01-11 15:17:22,223 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 15:17:22,224 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 15:17:23,555 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 15:25:31,921 - __main__ - INFO - __init__:57 - ValidadorFinalTask141 inicializado
+2026-01-11 15:25:31,921 - __main__ - INFO - executar_validacao_completa_task_14_1:624 - === INICIANDO VALIDAÇÃO COMPLETA TASK 14.1 ===
+2026-01-11 15:25:31,921 - __main__ - INFO - executar_validacao_completa_task_14_1:630 - Executando validação 1/3: Pipeline com dados sintéticos...
+2026-01-11 15:25:31,921 - __main__ - INFO - validar_pipeline_completo_com_dados_sinteticos:66 - === VALIDANDO PIPELINE COMPLETO COM DADOS SINTÉTICOS ===
+2026-01-11 15:25:31,922 - __main__ - INFO - validar_pipeline_completo_com_dados_sinteticos:81 - Verificando dados sintéticos existentes...
+2026-01-11 15:25:31,942 - __main__ - INFO - validar_pipeline_completo_com_dados_sinteticos:91 - Validando etapas do pipeline...
+2026-01-11 15:25:31,942 - __main__ - INFO - executar_validacao_completa_task_14_1:634 - Executando validação 2/3: Visualizações do dashboard...
+2026-01-11 15:25:31,943 - __main__ - INFO - validar_todas_visualizacoes_dashboard:141 - === VALIDANDO TODAS AS VISUALIZAÇÕES DO DASHBOARD ===
+2026-01-11 15:25:31,943 - __main__ - INFO - validar_todas_visualizacoes_dashboard:155 - Verificando integridade do sistema...
+2026-01-11 15:25:33,798 - __main__ - INFO - validar_todas_visualizacoes_dashboard:160 - Testando carregamento de dados...
+2026-01-11 15:25:33,809 - __main__ - INFO - validar_todas_visualizacoes_dashboard:169 - Validando estrutura do dashboard...
+2026-01-11 15:25:33,811 - __main__ - INFO - validar_todas_visualizacoes_dashboard:178 - Validando componentes Streamlit...
+2026-01-11 15:25:33,812 - __main__ - INFO - validar_todas_visualizacoes_dashboard:187 - Validando bibliotecas de visualização...
+2026-01-11 15:25:33,912 - __main__ - INFO - executar_validacao_completa_task_14_1:638 - Executando validação 3/3: Performance e memória...
+2026-01-11 15:25:33,912 - __main__ - INFO - verificar_performance_e_uso_memoria:210 - === VERIFICANDO PERFORMANCE E USO DE MEMÓRIA ===
+2026-01-11 15:25:33,913 - __main__ - INFO - verificar_performance_e_uso_memoria:223 - Capturando métricas do sistema...
+2026-01-11 15:25:34,914 - __main__ - INFO - verificar_performance_e_uso_memoria:228 - Executando benchmarks de performance...
+2026-01-11 15:25:34,939 - __main__ - INFO - verificar_performance_e_uso_memoria:233 - Analisando uso de memória...
+2026-01-11 15:25:34,939 - __main__ - INFO - executar_validacao_completa_task_14_1:651 - === VALIDAÇÃO COMPLETA TASK 14.1 FINALIZADA ===
+2026-01-11 15:25:34,942 - __main__ - INFO - gerar_relatorio_final_task_14_1:874 - Relatório da Task 14.1 salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_task_14_1_20260111_152534.txt
+2026-01-11 15:25:34,942 - __main__ - INFO - gerar_relatorio_final_task_14_1:875 - Resultados JSON salvos em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\resultados_task_14_1_20260111_152534.json
+2026-01-11 15:42:11,882 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 15:42:11,883 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 15:42:13,222 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 15:42:42,933 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:42:42,933 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: previsao
+2026-01-11 15:42:42,934 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'previsao' estão satisfeitas
+2026-01-11 15:42:42,934 - __main__ - INFO - executar_etapa_previsao:261 - === EXECUTANDO ETAPA: GERAÇÃO DE PREVISÕES ===
+2026-01-11 15:42:43,238 - __main__ - ERROR - executar_etapa_previsao:277 - Erro na etapa de previsão: Arquivo não encontrado: dados/gold\ml_features_completo.csv
+2026-01-11 15:43:02,607 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:43:02,607 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: silver-gold
+2026-01-11 15:43:02,607 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'silver-gold' estão satisfeitas
+2026-01-11 15:43:02,608 - __main__ - INFO - executar_etapa_silver_gold:217 - === EXECUTANDO ETAPA: PROCESSAMENTO SILVER → GOLD ===
+2026-01-11 15:43:10,814 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:43:10,815 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: bronze-silver
+2026-01-11 15:43:10,815 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'bronze-silver' estão satisfeitas
+2026-01-11 15:43:10,815 - __main__ - INFO - executar_etapa_bronze_silver:198 - === EXECUTANDO ETAPA: PROCESSAMENTO BRONZE → SILVER ===
+2026-01-11 15:43:19,400 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:43:19,400 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: silver-gold
+2026-01-11 15:43:19,401 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'silver-gold' estão satisfeitas
+2026-01-11 15:43:19,401 - __main__ - INFO - executar_etapa_silver_gold:217 - === EXECUTANDO ETAPA: PROCESSAMENTO SILVER → GOLD ===
+2026-01-11 15:43:28,276 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:43:28,276 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: previsao
+2026-01-11 15:43:28,276 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'previsao' estão satisfeitas
+2026-01-11 15:43:28,277 - __main__ - INFO - executar_etapa_previsao:261 - === EXECUTANDO ETAPA: GERAÇÃO DE PREVISÕES ===
+2026-01-11 15:43:28,426 - __main__ - ERROR - executar_etapa_previsao:277 - Erro na etapa de previsão: Arquivo não encontrado: dados/gold\ml_features_completo.csv
+2026-01-11 15:43:55,640 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:43:55,641 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: previsao
+2026-01-11 15:43:55,641 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'previsao' estão satisfeitas
+2026-01-11 15:43:55,641 - __main__ - INFO - executar_etapa_previsao:261 - === EXECUTANDO ETAPA: GERAÇÃO DE PREVISÕES ===
+2026-01-11 15:44:03,604 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 15:44:03,604 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 15:44:04,952 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 15:49:06,334 - main - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:49:06,335 - __main__ - INFO - __init__:203 - ValidadorSistemaCompleto inicializado
+2026-01-11 15:49:06,336 - __main__ - INFO - executar_validacao_completa:996 - === INICIANDO VALIDAÇÃO COMPLETA DO SISTEMA ===
+2026-01-11 15:49:06,337 - __main__ - INFO - iniciar_monitoramento:109 - Monitoramento de performance iniciado (intervalo: 2.0s)
+2026-01-11 15:49:06,337 - __main__ - INFO - executar_validacao_completa:1007 - Executando validação do pipeline...
+2026-01-11 15:49:06,337 - __main__ - INFO - validar_pipeline_completo:212 - === INICIANDO VALIDAÇÃO DO PIPELINE COMPLETO ===
+2026-01-11 15:49:06,337 - __main__ - INFO - validar_pipeline_completo:229 - Limpando dados existentes para teste limpo...
+2026-01-11 15:49:06,341 - __main__ - INFO - validar_pipeline_completo:233 - Executando pipeline completo...
+2026-01-11 15:49:06,341 - main - INFO - executar_pipeline_completo:339 - === INICIANDO EXECUÇÃO DO PIPELINE COMPLETO ===
+2026-01-11 15:49:06,341 - main - INFO - executar_pipeline_completo:360 - 
+--- Processando etapa: geracao ---
+2026-01-11 15:49:06,341 - main - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: geracao
+2026-01-11 15:49:06,342 - main - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'geracao' estão satisfeitas
+2026-01-11 15:49:06,342 - main - INFO - executar_etapa_geracao:153 - === EXECUTANDO ETAPA: GERAÇÃO DE DADOS ===
+2026-01-11 15:49:06,346 - main - ERROR - executar_etapa_geracao:188 - Erro na etapa de geração: [WinError 183] Não é possível criar um arquivo já existente: 'C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\config.py'
+2026-01-11 15:49:06,346 - main - ERROR - executar_pipeline_completo:381 - ✗ Etapa 'geracao' falhou: [WinError 183] Não é possível criar um arquivo já existente: 'C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\config.py'
+2026-01-11 15:49:06,346 - main - ERROR - executar_pipeline_completo:386 - Etapa crítica falhou - interrompendo pipeline
+2026-01-11 15:49:06,347 - main - INFO - _salvar_relatorio_pipeline:464 - Relatório do pipeline salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_pipeline_20260111_154906.json
+2026-01-11 15:49:06,347 - main - INFO - executar_pipeline_completo:404 - === PIPELINE COMPLETO FINALIZADO ===
+2026-01-11 15:49:06,492 - __main__ - INFO - validar_pipeline_completo:282 - === VALIDAÇÃO DO PIPELINE COMPLETA ===
+2026-01-11 15:49:06,492 - __main__ - INFO - executar_validacao_completa:1012 - Executando validação do dashboard...
+2026-01-11 15:49:06,492 - __main__ - INFO - validar_dashboard_completo:605 - === INICIANDO VALIDAÇÃO DO DASHBOARD ===
+2026-01-11 15:49:06,493 - __main__ - INFO - validar_dashboard_completo:620 - Verificando integridade do sistema...
+2026-01-11 15:49:06,924 - __main__ - INFO - validar_dashboard_completo:631 - Testando carregamento automático de dados...
+2026-01-11 15:49:06,924 - __main__ - INFO - validar_dashboard_completo:642 - Validando estrutura do dashboard...
+2026-01-11 15:49:06,925 - __main__ - INFO - validar_dashboard_completo:653 - Testando importações do dashboard...
+2026-01-11 15:49:06,996 - __main__ - INFO - validar_dashboard_completo:671 - === VALIDAÇÃO DO DASHBOARD COMPLETA ===
+2026-01-11 15:49:06,997 - __main__ - INFO - executar_validacao_completa:1017 - Executando validação de performance...
+2026-01-11 15:49:06,997 - __main__ - INFO - validar_performance_memoria:768 - === INICIANDO VALIDAÇÃO DE PERFORMANCE E MEMÓRIA ===
+2026-01-11 15:49:07,998 - __main__ - INFO - validar_performance_memoria:784 - Executando benchmarks de operações críticas...
+2026-01-11 15:49:07,998 - __main__ - INFO - _executar_benchmarks:825 - Benchmark: Carregamento de dados...
+2026-01-11 15:49:07,998 - __main__ - INFO - _executar_benchmarks:846 - Benchmark: Agregações de dados...
+2026-01-11 15:49:07,999 - __main__ - INFO - _executar_benchmarks:863 - Benchmark: Operações de memória...
+2026-01-11 15:49:09,014 - __main__ - INFO - validar_performance_memoria:815 - === VALIDAÇÃO DE PERFORMANCE COMPLETA ===
+2026-01-11 15:49:09,338 - __main__ - INFO - parar_monitoramento:116 - Monitoramento de performance parado
+2026-01-11 15:49:09,339 - __main__ - INFO - executar_validacao_completa:1042 - === VALIDAÇÃO COMPLETA DO SISTEMA FINALIZADA ===
+2026-01-11 15:49:09,341 - __main__ - INFO - gerar_relatorio_detalhado:1239 - Relatório salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_validacao_completa_20260111_154909.txt
+2026-01-11 15:49:09,342 - __main__ - INFO - gerar_relatorio_detalhado:1240 - Resultados JSON salvos em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\resultados_validacao_completa_20260111_154909.json
+2026-01-11 15:50:14,151 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:50:14,152 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: geracao
+2026-01-11 15:50:14,152 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'geracao' estão satisfeitas
+2026-01-11 15:50:14,152 - __main__ - INFO - executar_etapa_geracao:153 - === EXECUTANDO ETAPA: GERAÇÃO DE DADOS ===
+2026-01-11 15:50:14,153 - __main__ - INFO - executar_etapa_geracao:162 - Dados existentes encontrados
+2026-01-11 15:50:21,396 - __main__ - ERROR - executar_etapa_geracao:188 - Erro na etapa de geração: [WinError 5] Acesso negado: 'C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\dados\\bronze\\vendas_diarias.csv'
+2026-01-11 15:51:41,562 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:51:41,563 - __main__ - INFO - executar_pipeline_completo:339 - === INICIANDO EXECUÇÃO DO PIPELINE COMPLETO ===
+2026-01-11 15:51:41,563 - __main__ - INFO - executar_pipeline_completo:360 - 
+--- Processando etapa: geracao ---
+2026-01-11 15:51:41,563 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: geracao
+2026-01-11 15:51:41,564 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'geracao' estão satisfeitas
+2026-01-11 15:51:41,564 - __main__ - INFO - executar_etapa_geracao:153 - === EXECUTANDO ETAPA: GERAÇÃO DE DADOS ===
+2026-01-11 15:51:41,564 - __main__ - INFO - executar_etapa_geracao:162 - Dados existentes encontrados
+2026-01-11 15:51:46,689 - __main__ - ERROR - executar_etapa_geracao:188 - Erro na etapa de geração: [WinError 5] Acesso negado: 'C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\dados\\bronze\\vendas_diarias.csv'
+2026-01-11 15:51:46,690 - __main__ - ERROR - executar_pipeline_completo:381 - ✗ Etapa 'geracao' falhou: [WinError 5] Acesso negado: 'C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\dados\\bronze\\vendas_diarias.csv'
+2026-01-11 15:51:46,690 - __main__ - ERROR - executar_pipeline_completo:386 - Etapa crítica falhou - interrompendo pipeline
+2026-01-11 15:51:46,691 - __main__ - INFO - _salvar_relatorio_pipeline:464 - Relatório do pipeline salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_pipeline_20260111_155146.json
+2026-01-11 15:51:46,691 - __main__ - INFO - executar_pipeline_completo:404 - === PIPELINE COMPLETO FINALIZADO ===
+2026-01-11 15:51:56,084 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:51:56,084 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: bronze-silver
+2026-01-11 15:51:56,084 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'bronze-silver' estão satisfeitas
+2026-01-11 15:51:56,085 - __main__ - INFO - executar_etapa_bronze_silver:198 - === EXECUTANDO ETAPA: PROCESSAMENTO BRONZE → SILVER ===
+2026-01-11 15:54:55,319 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:54:55,319 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: bronze-silver
+2026-01-11 15:54:55,319 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'bronze-silver' estão satisfeitas
+2026-01-11 15:54:55,320 - __main__ - INFO - executar_etapa_bronze_silver:198 - === EXECUTANDO ETAPA: PROCESSAMENTO BRONZE → SILVER ===
+2026-01-11 15:55:14,301 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:55:14,302 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: silver-gold
+2026-01-11 15:55:14,302 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'silver-gold' estão satisfeitas
+2026-01-11 15:55:14,302 - __main__ - INFO - executar_etapa_silver_gold:217 - === EXECUTANDO ETAPA: PROCESSAMENTO SILVER → GOLD ===
+2026-01-11 15:55:30,331 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:55:30,331 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: treinamento
+2026-01-11 15:55:30,332 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'treinamento' estão satisfeitas
+2026-01-11 15:55:30,332 - __main__ - INFO - executar_etapa_treinamento:236 - === EXECUTANDO ETAPA: TREINAMENTO DO MODELO ===
+2026-01-11 15:55:30,333 - __main__ - ERROR - executar_etapa_treinamento:251 - Erro na etapa de treinamento: Arquivo não encontrado: dados/gold\ml_features_completo.csv
+2026-01-11 15:55:54,459 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:55:54,460 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: treinamento
+2026-01-11 15:55:54,460 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'treinamento' estão satisfeitas
+2026-01-11 15:55:54,460 - __main__ - INFO - executar_etapa_treinamento:236 - === EXECUTANDO ETAPA: TREINAMENTO DO MODELO ===
+2026-01-11 15:56:08,135 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 15:56:08,135 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: previsao
+2026-01-11 15:56:08,135 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'previsao' estão satisfeitas
+2026-01-11 15:56:08,136 - __main__ - INFO - executar_etapa_previsao:261 - === EXECUTANDO ETAPA: GERAÇÃO DE PREVISÕES ===
+2026-01-11 16:04:03,314 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 16:04:03,315 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: silver-gold
+2026-01-11 16:04:03,315 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'silver-gold' estão satisfeitas
+2026-01-11 16:04:03,315 - __main__ - INFO - executar_etapa_silver_gold:217 - === EXECUTANDO ETAPA: PROCESSAMENTO SILVER → GOLD ===
+2026-01-11 16:05:25,235 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 16:05:25,235 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: silver-gold
+2026-01-11 16:05:25,235 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'silver-gold' estão satisfeitas
+2026-01-11 16:05:25,236 - __main__ - INFO - executar_etapa_silver_gold:217 - === EXECUTANDO ETAPA: PROCESSAMENTO SILVER → GOLD ===
+2026-01-11 16:05:57,590 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 16:05:57,591 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: bronze-silver
+2026-01-11 16:05:57,591 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'bronze-silver' estão satisfeitas
+2026-01-11 16:05:57,591 - __main__ - INFO - executar_etapa_bronze_silver:198 - === EXECUTANDO ETAPA: PROCESSAMENTO BRONZE → SILVER ===
+2026-01-11 16:06:06,862 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 16:06:06,862 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: silver-gold
+2026-01-11 16:06:06,863 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'silver-gold' estão satisfeitas
+2026-01-11 16:06:06,863 - __main__ - INFO - executar_etapa_silver_gold:217 - === EXECUTANDO ETAPA: PROCESSAMENTO SILVER → GOLD ===
+2026-01-11 16:06:47,858 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 16:06:47,858 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: bronze-silver
+2026-01-11 16:06:47,858 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'bronze-silver' estão satisfeitas
+2026-01-11 16:06:47,859 - __main__ - INFO - executar_etapa_bronze_silver:198 - === EXECUTANDO ETAPA: PROCESSAMENTO BRONZE → SILVER ===
+2026-01-11 16:06:57,325 - __main__ - INFO - __init__:77 - PipelineExecutor inicializado
+2026-01-11 16:06:57,325 - __main__ - INFO - validar_dependencias_etapa:92 - Validando dependências para etapa: silver-gold
+2026-01-11 16:06:57,326 - __main__ - INFO - validar_dependencias_etapa:104 - ✓ Todas as dependências para 'silver-gold' estão satisfeitas
+2026-01-11 16:06:57,326 - __main__ - INFO - executar_etapa_silver_gold:217 - === EXECUTANDO ETAPA: PROCESSAMENTO SILVER → GOLD ===

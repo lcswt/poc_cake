@@ -1,0 +1,661 @@
+{
+  "analise_sazonalidade": {
+    "periodo_analise": {
+      "inicio": "2019-01-01T00:00:00",
+      "fim": "2023-12-01T00:00:00",
+      "total_meses": 60,
+      "anos_completos": 5
+    },
+    "padroes_mensais": {
+      "mes_01": {
+        "nome_mes": "Janeiro",
+        "custo_medio": 43046.572,
+        "variacao_vs_media_geral": -1.6763616669206578,
+        "desvio_padrao": 3712.577418757757,
+        "coeficiente_variacao": 0.08624559973690256,
+        "ocorrencias": 5,
+        "minimo": 40040.81,
+        "maximo": 49299.62,
+        "eh_periodo_alto_custo": false,
+        "eh_periodo_baixo_custo": false
+      },
+      "mes_02": {
+        "nome_mes": "Fevereiro",
+        "custo_medio": 42042.592,
+        "variacao_vs_media_geral": -3.96957485039193,
+        "desvio_padrao": 2696.0042729324446,
+        "coeficiente_variacao": 0.0641255485135751,
+        "ocorrencias": 5,
+        "minimo": 39376.5,
+        "maximo": 45883.15,
+        "eh_periodo_alto_custo": false,
+        "eh_periodo_baixo_custo": false
+      },
+      "mes_03": {
+        "nome_mes": "Março",
+        "custo_medio": 41716.106,
+        "variacao_vs_media_geral": -4.715308828577544,
+        "desvio_padrao": 4588.0770175128955,
+        "coeficiente_variacao": 0.10998334833823885,
+        "ocorrencias": 5,
+        "minimo": 38345.99,
+        "maximo": 49778.170000000006,
+        "eh_periodo_alto_custo": false,
+        "eh_periodo_baixo_custo": false
+      },
+      "mes_04": {
+        "nome_mes": "Abril",
+        "custo_medio": 41994.928,
+        "variacao_vs_media_geral": -4.078445259341279,
+        "desvio_padrao": 4876.674577944485,
+        "coeficiente_variacao": 0.11612532299006405,
+        "ocorrencias": 5,
+        "minimo": 36348.03999999999,
+        "maximo": 48718.36,
+        "eh_periodo_alto_custo": false,
+        "eh_periodo_baixo_custo": false
+      },
+      "mes_05": {
+        "nome_mes": "Maio",
+        "custo_medio": 42337.63,
+        "variacao_vs_media_geral": -3.2956719526997484,
+        "desvio_padrao": 2898.9257769991295,
+        "coeficiente_variacao": 0.06847161206234571,
+        "ocorrencias": 5,
+        "minimo": 39265.27,
+        "maximo": 46106.82,
+        "eh_periodo_alto_custo": false,
+        "eh_periodo_baixo_custo": false
+      },
+      "mes_06": {
+        "nome_mes": "Junho",
+        "custo_medio": 42595.619999999995,
+        "variacao_vs_media_geral": -2.706391220808927,
+        "desvio_padrao": 2422.2505984930635,
+        "coeficiente_variacao": 0.056866189493029184,
+        "ocorrencias": 5,
+        "minimo": 39568.77,
+        "maximo": 45738.49,
+        "eh_periodo_alto_custo": false,
+        "eh_periodo_baixo_custo": false
+      },
+      "mes_07": {
+        "nome_mes": "Julho",
+        "custo_medio": 43484.87000000001,
+        "variacao_vs_media_geral": -0.675235397583509,
+        "desvio_padrao": 2988.5429926972765,
+        "coeficiente_variacao": 0.06872604178642538,
+        "ocorrencias": 5,
+        "minimo": 38449.36,
+        "maximo": 45979.34,
+        "eh_periodo_alto_custo": false,
+        "eh_periodo_baixo_custo": false
+      },
+      "mes_08": {
+        "nome_mes": "Agosto",
+        "custo_medio": 44322.638,
+        "variacao_vs_media_geral": 1.2383292374593498,
+        "desvio_padrao": 4783.7395359457,
+        "coeficiente_variacao": 0.1079299372015199,
+        "ocorrencias": 5,
+        "minimo": 36347.810000000005,
+        "maximo": 48242.51,
+        "eh_periodo_alto_custo": false,
+        "eh_periodo_baixo_custo": false
+      },
+      "mes_09": {
+        "nome_mes": "Setembro",
+        "custo_medio": 42469.969999999994,
+        "variacao_vs_media_geral": -2.9933911974052414,
+        "desvio_padrao": 3930.0748297265272,
+        "coeficiente_variacao": 0.0925377350096204,
+        "ocorrencias": 5,
+        "minimo": 37836.83,
+        "maximo": 47008.09,
+        "eh_periodo_alto_custo": false,
+        "eh_periodo_baixo_custo": false
+      },
+      "mes_10": {
+        "nome_mes": "Outubro",
+        "custo_medio": 44535.884,
+        "variacao_vs_media_geral": 1.7254091977399446,
+        "desvio_padrao": 3677.7766263776784,
+        "coeficiente_variacao": 0.08258007467366492,
+        "ocorrencias": 5,
+        "minimo": 40370.87,
+        "maximo": 48105.09,
+        "eh_periodo_alto_custo": false,
+        "eh_periodo_baixo_custo": false
+      },
+      "mes_11": {
+        "nome_mes": "Novembro",
+        "custo_medio": 39911.984000000004,
+        "variacao_vs_media_geral": -8.836144258556761,
+        "desvio_padrao": 2966.3343418232507,
+        "coeficiente_variacao": 0.07432189644652219,
+        "ocorrencias": 5,
+        "minimo": 35165.98,
+        "maximo": 43211.80999999999,
+        "eh_periodo_alto_custo": false,
+        "eh_periodo_baixo_custo": false
+      },
+      "mes_12": {
+        "nome_mes": "Dezembro",
+        "custo_medio": 56907.10249999999,
+        "variacao_vs_media_geral": 29.982786197086135,
+        "desvio_padrao": 4942.562044790049,
+        "coeficiente_variacao": 0.08685316643542078,
+        "ocorrencias": 5,
+        "minimo": 49633.66,
+        "maximo": 60863.34625,
+        "eh_periodo_alto_custo": true,
+        "eh_periodo_baixo_custo": false
+      }
+    },
+    "padroes_trimestrais": {
+      "trimestre_1": {
+        "nome_trimestre": "Q1 (Jan-Mar)",
+        "custo_medio": 42268.42333333334,
+        "variacao_vs_media_geral": -3.453748448630027,
+        "desvio_padrao": 3517.469984342779,
+        "ocorrencias": 15,
+        "meses_inclusos": [
+          1,
+          2,
+          3
+        ]
+      },
+      "trimestre_2": {
+        "nome_trimestre": "Q2 (Abr-Jun)",
+        "custo_medio": 42309.392666666674,
+        "variacao_vs_media_geral": -3.3601694776166293,
+        "desvio_padrao": 3307.136780035537,
+        "ocorrencias": 15,
+        "meses_inclusos": [
+          4,
+          5,
+          6
+        ]
+      },
+      "trimestre_3": {
+        "nome_trimestre": "Q3 (Jul-Set)",
+        "custo_medio": 43425.825999999994,
+        "variacao_vs_media_geral": -0.8100991191764835,
+        "desvio_padrao": 3757.3856658487566,
+        "ocorrencias": 15,
+        "meses_inclusos": [
+          7,
+          8,
+          9
+        ]
+      },
+      "trimestre_4": {
+        "nome_trimestre": "Q4 (Out-Dez)",
+        "custo_medio": 47118.323500000006,
+        "variacao_vs_media_geral": 7.624017045423123,
+        "desvio_padrao": 8276.986101693332,
+        "ocorrencias": 15,
+        "meses_inclusos": [
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    "padroes_anuais": {
+      "2019": {
+        "custo_total_ano": 521804.29000000004,
+        "custo_medio_mensal": 43483.690833333334,
+        "meses_com_dados": 12,
+        "desvio_padrao_mensal": 4219.209284049364,
+        "mes_mais_caro": {
+          "mes": 12,
+          "custo": 49633.66
+        },
+        "mes_mais_barato": {
+          "mes": 4,
+          "custo": 36348.03999999999
+        }
+      },
+      "2020": {
+        "custo_total_ano": 529084.30625,
+        "custo_medio_mensal": 44090.35885416667,
+        "meses_com_dados": 12,
+        "desvio_padrao_mensal": 6210.569649129861,
+        "mes_mais_caro": {
+          "mes": 12,
+          "custo": 60188.76624999999
+        },
+        "mes_mais_barato": {
+          "mes": 11,
+          "custo": 35165.98
+        }
+      },
+      "2021": {
+        "custo_total_ano": 533749.0299999999,
+        "custo_medio_mensal": 44479.08583333332,
+        "meses_com_dados": 12,
+        "desvio_padrao_mensal": 6318.998349566685,
+        "mes_mais_caro": {
+          "mes": 12,
+          "custo": 59957.27
+        },
+        "mes_mais_barato": {
+          "mes": 8,
+          "custo": 36347.810000000005
+        }
+      },
+      "2022": {
+        "custo_total_ano": 504690.16000000003,
+        "custo_medio_mensal": 42057.513333333336,
+        "meses_com_dados": 12,
+        "desvio_padrao_mensal": 4409.891048207495,
+        "mes_mais_caro": {
+          "mes": 12,
+          "custo": 53892.47
+        },
+        "mes_mais_barato": {
+          "mes": 9,
+          "custo": 37836.83
+        }
+      },
+      "2023": {
+        "custo_total_ano": 537501.69625,
+        "custo_medio_mensal": 44791.808020833334,
+        "meses_com_dados": 12,
+        "desvio_padrao_mensal": 5951.755443144616,
+        "mes_mais_caro": {
+          "mes": 12,
+          "custo": 60863.34625
+        },
+        "mes_mais_barato": {
+          "mes": 9,
+          "custo": 39287.86
+        }
+      }
+    },
+    "deteccao_sazonalidade": {
+      "coeficiente_variacao_sazonal": 0.09427766245132967,
+      "eh_sazonal": false,
+      "intensidade_sazonalidade": "Baixa",
+      "amplitude_sazonal": {
+        "custo_mes_mais_alto": 56907.10249999999,
+        "custo_mes_mais_baixo": 39911.984000000004,
+        "diferenca_absoluta": 16995.11849999999,
+        "diferenca_percentual": 42.58149256624273
+      }
+    },
+    "periodos_alto_custo": {
+      "threshold_utilizado": 50347.56508125,
+      "total_periodos": 4,
+      "percentual_do_tempo": 6.666666666666667,
+      "meses_mais_frequentes": {
+        "12": 4
+      },
+      "anos_mais_frequentes": {
+        "2020": 1,
+        "2021": 1,
+        "2022": 1,
+        "2023": 1
+      },
+      "custo_medio_periodos_altos": 58725.463124999995,
+      "detalhes_periodos": [
+        {
+          "data": "2020-12-01T00:00:00",
+          "mes": 12,
+          "ano": 2020,
+          "custo_total": 60188.76624999999,
+          "excesso_vs_media": 16408.27487499999,
+          "excesso_percentual": 37.478507800325
+        },
+        {
+          "data": "2021-12-01T00:00:00",
+          "mes": 12,
+          "ano": 2021,
+          "custo_total": 59957.27,
+          "excesso_vs_media": 16176.778624999992,
+          "excesso_percentual": 36.94974203564427
+        },
+        {
+          "data": "2022-12-01T00:00:00",
+          "mes": 12,
+          "ano": 2022,
+          "custo_total": 53892.47,
+          "excesso_vs_media": 10111.978624999996,
+          "excesso_percentual": 23.09699664717387
+        },
+        {
+          "data": "2023-12-01T00:00:00",
+          "mes": 12,
+          "ano": 2023,
+          "custo_total": 60863.34625,
+          "excesso_vs_media": 17082.854874999997,
+          "excesso_percentual": 39.019331073005795
+        }
+      ]
+    },
+    "comparacao_historica": {
+      "periodo_historico": {
+        "inicio": "2019-01-01T00:00:00",
+        "fim": "2022-12-01T00:00:00",
+        "meses": 48,
+        "custo_medio_mensal": 43527.66221354166
+      },
+      "periodo_recente": {
+        "inicio": "2023-01-01T00:00:00",
+        "fim": "2023-12-01T00:00:00",
+        "meses": 12,
+        "custo_medio_mensal": 44791.808020833334
+      },
+      "comparacao": {
+        "diferenca_absoluta": 1264.145807291672,
+        "diferenca_percentual": 2.9042354746503944,
+        "tendencia": "Estável"
+      }
+    }
+  },
+  "periodos_alto_custo": {
+    "criterios_identificacao": {
+      "percentil_usado": 75.0,
+      "threshold_percentil": 45983.534999999996,
+      "threshold_desvio_padrao": 51876.7890371522,
+      "threshold_final": 51876.7890371522,
+      "media_geral": 43780.491375000005,
+      "desvio_padrao": 5397.53177476813
+    },
+    "estatisticas_gerais": {
+      "total_meses_analisados": 60,
+      "meses_alto_custo": 4,
+      "percentual_tempo_alto_custo": 6.666666666666667,
+      "custo_medio_geral": 43780.491375000005,
+      "custo_medio_periodos_altos": 58725.463124999995
+    },
+    "padroes_identificados": {
+      "meses_mais_frequentes": {
+        "12": 4
+      },
+      "trimestres_mais_frequentes": {
+        "4": 4
+      },
+      "anos_afetados": {
+        "2020": 1,
+        "2021": 1,
+        "2022": 1,
+        "2023": 1
+      },
+      "mes_mais_problematico": {
+        "mes": 12,
+        "ocorrencias": 4,
+        "nome_mes": "Dezembro"
+      },
+      "trimestre_mais_problematico": {
+        "trimestre": 4,
+        "ocorrencias": 4
+      }
+    },
+    "periodos_detalhados": [
+      {
+        "data": "2023-12-01T00:00:00",
+        "mes": 12,
+        "ano": 2023,
+        "trimestre": 4,
+        "custo_total": 60863.34625,
+        "excesso_absoluto": 17082.854874999997,
+        "excesso_percentual": 39.019331073005795,
+        "ranking_custo": 1,
+        "analise_por_categoria": {
+          "custo_ingredientes": {
+            "valor": 35096.21625,
+            "media_historica": 23699.683041666667,
+            "excesso_absoluto": 11396.53320833333,
+            "excesso_percentual": 48.08728111805108,
+            "contribuicao_excesso_total": 66.71328236249113
+          },
+          "custo_mao_obra": {
+            "valor": 16068.21,
+            "media_historica": 13460.236333333334,
+            "excesso_absoluto": 2607.973666666665,
+            "excesso_percentual": 19.375392839189608,
+            "contribuicao_excesso_total": 15.266614893997133
+          },
+          "custo_energia": {
+            "valor": 5164.65,
+            "media_historica": 3592.739,
+            "excesso_absoluto": 1571.9109999999996,
+            "excesso_percentual": 43.75244068661819,
+            "contribuicao_excesso_total": 9.2016879584947
+          },
+          "custo_logistica": {
+            "valor": 4534.27,
+            "media_historica": 3027.8329999999996,
+            "excesso_absoluto": 1506.4370000000008,
+            "excesso_percentual": 49.75297514757257,
+            "contribuicao_excesso_total": 8.818414785017021
+          }
+        }
+      },
+      {
+        "data": "2020-12-01T00:00:00",
+        "mes": 12,
+        "ano": 2020,
+        "trimestre": 4,
+        "custo_total": 60188.76624999999,
+        "excesso_absoluto": 16408.27487499999,
+        "excesso_percentual": 37.478507800325,
+        "ranking_custo": 2,
+        "analise_por_categoria": {
+          "custo_ingredientes": {
+            "valor": 35096.21625,
+            "media_historica": 23699.683041666667,
+            "excesso_absoluto": 11396.53320833333,
+            "excesso_percentual": 48.08728111805108,
+            "contribuicao_excesso_total": 69.4560110380485
+          },
+          "custo_mao_obra": {
+            "valor": 17546.14,
+            "media_historica": 13460.236333333334,
+            "excesso_absoluto": 4085.9036666666652,
+            "excesso_percentual": 30.355363497951448,
+            "contribuicao_excesso_total": 24.901482317876322
+          },
+          "custo_energia": {
+            "valor": 3677.88,
+            "media_historica": 3592.739,
+            "excesso_absoluto": 85.14100000000008,
+            "excesso_percentual": 2.369807547946012,
+            "contribuicao_excesso_total": 0.5188906246915865
+          },
+          "custo_logistica": {
+            "valor": 3868.53,
+            "media_historica": 3027.8329999999996,
+            "excesso_absoluto": 840.6970000000006,
+            "excesso_percentual": 27.765633045151457,
+            "contribuicao_excesso_total": 5.1236160193836415
+          }
+        }
+      },
+      {
+        "data": "2021-12-01T00:00:00",
+        "mes": 12,
+        "ano": 2021,
+        "trimestre": 4,
+        "custo_total": 59957.27,
+        "excesso_absoluto": 16176.778624999992,
+        "excesso_percentual": 36.94974203564427,
+        "ranking_custo": 3,
+        "analise_por_categoria": {
+          "custo_ingredientes": {
+            "valor": 31853.95,
+            "media_historica": 23699.683041666667,
+            "excesso_absoluto": 8154.266958333334,
+            "excesso_percentual": 34.40664984420774,
+            "contribuicao_excesso_total": 50.40723587409133
+          },
+          "custo_mao_obra": {
+            "valor": 18618.35,
+            "media_historica": 13460.236333333334,
+            "excesso_absoluto": 5158.113666666664,
+            "excesso_percentual": 38.3211225934641,
+            "contribuicao_excesso_total": 31.885913668220624
+          },
+          "custo_energia": {
+            "valor": 4242.16,
+            "media_historica": 3592.739,
+            "excesso_absoluto": 649.4209999999998,
+            "excesso_percentual": 18.075930369559266,
+            "contribuicao_excesso_total": 4.014526099753684
+          },
+          "custo_logistica": {
+            "valor": 5242.81,
+            "media_historica": 3027.8329999999996,
+            "excesso_absoluto": 2214.9770000000008,
+            "excesso_percentual": 73.15386945052785,
+            "contribuicao_excesso_total": 13.692324357934407
+          }
+        }
+      },
+      {
+        "data": "2022-12-01T00:00:00",
+        "mes": 12,
+        "ano": 2022,
+        "trimestre": 4,
+        "custo_total": 53892.47,
+        "excesso_absoluto": 10111.978624999996,
+        "excesso_percentual": 23.09699664717387,
+        "ranking_custo": 4,
+        "analise_por_categoria": {
+          "custo_ingredientes": {
+            "valor": 27862.92,
+            "media_historica": 23699.683041666667,
+            "excesso_absoluto": 4163.236958333331,
+            "excesso_percentual": 17.566635600205704,
+            "contribuicao_excesso_total": 41.17133859480773
+          },
+          "custo_mao_obra": {
+            "valor": 17768.35,
+            "media_historica": 13460.236333333334,
+            "excesso_absoluto": 4308.113666666664,
+            "excesso_percentual": 32.00622604224208,
+            "contribuicao_excesso_total": 42.604062235808634
+          },
+          "custo_energia": {
+            "valor": 4681.27,
+            "media_historica": 3592.739,
+            "excesso_absoluto": 1088.5310000000004,
+            "excesso_percentual": 30.298081769925407,
+            "contribuicao_excesso_total": 10.764767612431546
+          },
+          "custo_logistica": {
+            "valor": 3579.93,
+            "media_historica": 3027.8329999999996,
+            "excesso_absoluto": 552.0970000000002,
+            "excesso_percentual": 18.234063767717714,
+            "contribuicao_excesso_total": 5.459831556952094
+          }
+        }
+      }
+    ]
+  },
+  "comparacao_historica": {
+    "parametros_analise": {
+      "janela_comparacao_meses": 12,
+      "total_meses_disponiveis": 60,
+      "meses_periodo_historico": 48,
+      "meses_periodo_recente": 12
+    },
+    "periodo_historico": {
+      "inicio": "2019-01-01T00:00:00",
+      "fim": "2022-12-01T00:00:00",
+      "custo_total_medio": 43527.66221354166,
+      "desvio_padrao": 5287.216346279483,
+      "custo_minimo": 35165.98,
+      "custo_maximo": 60188.76624999999,
+      "coeficiente_variacao": 0.12146796031316852,
+      "custo_ingredientes_medio": 23638.670338541666,
+      "custo_mao_obra_medio": 13318.869375,
+      "custo_energia_medio": 3584.1674999999996,
+      "custo_logistica_medio": 2985.955
+    },
+    "periodo_recente": {
+      "inicio": "2023-01-01T00:00:00",
+      "fim": "2023-12-01T00:00:00",
+      "custo_total_medio": 44791.808020833334,
+      "desvio_padrao": 5951.755443144616,
+      "custo_minimo": 39287.86,
+      "custo_maximo": 60863.34625,
+      "coeficiente_variacao": 0.13287598125925987,
+      "custo_ingredientes_medio": 23943.73385416667,
+      "custo_mao_obra_medio": 14025.704166666668,
+      "custo_energia_medio": 3627.0249999999996,
+      "custo_logistica_medio": 3195.345
+    },
+    "comparacao_geral": {
+      "diferenca_absoluta": 1264.145807291672,
+      "diferenca_percentual": 2.9042354746503944,
+      "tendencia": "Crescimento Leve",
+      "significancia_estatistica": false,
+      "volatilidade_comparacao": {
+        "historica": 5287.216346279483,
+        "recente": 5951.755443144616,
+        "mudanca_volatilidade": 664.5390968651327
+      }
+    },
+    "comparacao_por_categoria": {
+      "custo_ingredientes": {
+        "media_historica": 23638.670338541666,
+        "media_recente": 23943.73385416667,
+        "diferenca_absoluta": 305.06351562500276,
+        "diferenca_percentual": 1.290527391160458,
+        "tendencia": "Estável",
+        "contribuicao_mudanca_total": 24.13198808755899
+      },
+      "custo_mao_obra": {
+        "media_historica": 13318.869375,
+        "media_recente": 14025.704166666668,
+        "diferenca_absoluta": 706.834791666668,
+        "diferenca_percentual": 5.307017974013789,
+        "tendencia": "Crescimento",
+        "contribuicao_mudanca_total": 55.91402412519194
+      },
+      "custo_energia": {
+        "media_historica": 3584.1674999999996,
+        "media_recente": 3627.0249999999996,
+        "diferenca_absoluta": 42.85750000000007,
+        "diferenca_percentual": 1.1957448975250202,
+        "tendencia": "Estável",
+        "contribuicao_mudanca_total": 3.390233923396758
+      },
+      "custo_logistica": {
+        "media_historica": 2985.955,
+        "media_recente": 3195.345,
+        "diferenca_absoluta": 209.38999999999987,
+        "diferenca_percentual": 7.0124968393696445,
+        "tendencia": "Crescimento",
+        "contribuicao_mudanca_total": 16.563753863852195
+      }
+    },
+    "tendencias_identificadas": {
+      "correlacao_temporal": 0.08803791587683957,
+      "direcao_tendencia": "Sem tendência clara",
+      "intensidade_tendencia": "Fraca",
+      "taxa_crescimento_mensal": {
+        "media": 2.2331702134287696,
+        "mediana": -0.9009569333293295,
+        "desvio_padrao": 18.443053330887597,
+        "minima": -32.38414624281592,
+        "maxima": 71.15623181836533
+      }
+    }
+  },
+  "resumo_executivo": {
+    "periodo_analisado": {
+      "inicio": "2019-01-01T00:00:00",
+      "fim": "2023-12-01T00:00:00",
+      "total_meses": 60
+    },
+    "sazonalidade_detectada": false,
+    "intensidade_sazonalidade": "Baixa",
+    "periodos_alto_custo_identificados": 4,
+    "tendencia_geral": "Sem tendência clara"
+  }
+}

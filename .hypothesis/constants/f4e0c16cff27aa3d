@@ -1,0 +1,4 @@
+# file: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\scripts\gerador_dados_principal.py
+# hypothesis_version: 6.148.7
+
+[100, 365, 366, 400, '=', '__main__', 'arquivo_custos', 'arquivo_vendas', 'categorias_custo', 'custo_', 'custo_energia', 'custo_ingredientes', 'custo_logistica', 'custo_mao_obra', 'custo_total_periodo', 'custos', 'custos_producao.csv', 'dados_bronze', 'data', 'data_fim', 'data_inicio', 'dias_unicos', 'periodo_fim', 'periodo_inicio', 'preco_unitario', 'quantidade_total', 'quantidade_vendida', 'receita_total', 'registros_nulos', 's', 'sim', 'tipo_bolo', 'tipos_bolo', 'total_registros', 'vendas', 'vendas_diarias.csv', 'y', 'yes']

@@ -1,0 +1,68 @@
+{
+  "validacao": {
+    "valido": true,
+    "categorias_faltantes": [],
+    "categorias_com_nulos": [],
+    "categorias_com_negativos": [],
+    "total_registros": 60,
+    "registros_completos": 60
+  },
+  "por_categoria": {
+    "custo_ingredientes": {
+      "media": 23699.683041666667,
+      "mediana": 23184.07,
+      "desvio_padrao": 3851.8260278344515,
+      "minimo": 18005.72,
+      "maximo": 35096.21625,
+      "soma_total": 1421980.9825,
+      "percentil_25": 20669.3975,
+      "percentil_75": 26440.125
+    },
+    "custo_mao_obra": {
+      "media": 13460.236333333334,
+      "mediana": 13578.975,
+      "desvio_padrao": 2025.1927947879192,
+      "minimo": 10150.06,
+      "maximo": 18618.35,
+      "soma_total": 807614.18,
+      "percentil_25": 11883.627499999999,
+      "percentil_75": 14668.93
+    },
+    "custo_energia": {
+      "media": 3592.739,
+      "mediana": 3599.145,
+      "desvio_padrao": 657.5463860874078,
+      "minimo": 2538.95,
+      "maximo": 5164.65,
+      "soma_total": 215564.34,
+      "percentil_25": 2967.865,
+      "percentil_75": 4203.88
+    },
+    "custo_logistica": {
+      "media": 3027.8329999999996,
+      "mediana": 3039.88,
+      "desvio_padrao": 686.1179469299153,
+      "minimo": 2013.0,
+      "maximo": 5242.81,
+      "soma_total": 181669.97999999998,
+      "percentil_25": 2435.075,
+      "percentil_75": 3570.6875
+    }
+  },
+  "custo_total": {
+    "media": 43780.49137499999,
+    "mediana": 43179.20999999999,
+    "desvio_padrao": 5397.53177476813,
+    "minimo": 35165.98,
+    "maximo": 60863.34625,
+    "soma_total": 2626829.4824999995,
+    "percentil_25": 39998.572499999995,
+    "percentil_75": 45983.535
+  },
+  "participacao_percentual": {
+    "custo_ingredientes": 54.13297634936989,
+    "custo_mao_obra": 30.74482700077584,
+    "custo_energia": 8.20625554251217,
+    "custo_logistica": 6.915941107342129
+  }
+}

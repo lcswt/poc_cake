@@ -1,0 +1,26 @@
+{
+  "modelo_original": {
+    "caminho": "modelos\\xgboost_demanda_20260108_144156.pkl",
+    "metadados": {
+      "nome_arquivo": "xgboost_demanda_20260108_144156.pkl",
+      "tamanho_bytes": 369147,
+      "tamanho_mb": 0.35204601287841797,
+      "data_criacao": "2026-01-08T14:41:56.703295",
+      "data_modificacao": "2026-01-08T14:41:56.707563",
+      "checksum_sha256": "4b8316428d18574547bce82792a2e67537f941fc267b6becc33efa0ae421fb28",
+      "extensao": ".pkl",
+      "tipo_modelo": "xgboost",
+      "aplicacao": "demanda"
+    }
+  },
+  "backup": {
+    "caminho": "modelos\\backups\\xgboost_demanda_20260108_144156_backup_20260111_134941.zip",
+    "timestamp": "20260111_134941",
+    "data_backup": "2026-01-11T13:49:41.835183",
+    "comprimido": true,
+    "arquivos_relacionados": [],
+    "checksum_sha256": "3d5b4bff135bd86d4a4d2aef8d7fb1a3364a012ecc5758654d75b2e5d7ef39b8",
+    "tamanho_bytes": 110317,
+    "tamanho_mb": 0.10520648956298828
+  }
+}

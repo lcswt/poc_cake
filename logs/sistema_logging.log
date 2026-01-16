@@ -1,0 +1,309 @@
+2026-01-09 22:18:45,256 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-09 22:18:45,256 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-09 22:18:45,256 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-09 22:18:45,256 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-09 22:18:45,256 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-09 22:18:45,441 - sistema_logging - INFO - executar_manutencao_logs:385 - Iniciando manutenção de logs
+2026-01-09 22:18:45,443 - sistema_logging - INFO - executar_manutencao_logs:398 - Manutenção de logs concluída: 0 comprimidos, 0 removidos
+2026-01-09 22:19:19,722 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-09 22:19:19,723 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-09 22:19:19,723 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-09 22:19:19,723 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-09 22:19:19,723 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-09 22:19:19,726 - sistema_logging - INFO - executar_manutencao_logs:385 - Iniciando manutenção de logs
+2026-01-09 22:19:19,727 - sistema_logging - INFO - executar_manutencao_logs:398 - Manutenção de logs concluída: 0 comprimidos, 0 removidos
+2026-01-09 22:19:36,289 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-09 22:19:36,290 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-09 22:19:36,290 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-09 22:19:36,290 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-09 22:19:36,290 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:01:24,888 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:01:24,889 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:01:24,889 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:01:24,889 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:01:24,889 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:03:02,037 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:03:02,037 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:03:02,038 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:03:02,038 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:03:02,038 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:08:54,524 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:08:54,525 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:08:54,525 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:08:54,525 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:08:54,525 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:10:10,302 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:10:10,303 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:10:10,303 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:10:10,303 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:10:10,303 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:10:17,236 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:10:17,237 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:10:17,237 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:10:17,237 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:10:17,237 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:20:48,370 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:20:48,370 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:20:48,370 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:20:48,370 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:20:48,370 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:25:09,768 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:25:09,768 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:25:09,768 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:25:09,768 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:25:09,768 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:29:29,834 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:29:29,835 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:29:29,835 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:29:29,835 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:29:29,835 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:37:46,765 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:37:46,765 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:37:46,765 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:37:46,765 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:37:46,765 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:37:59,225 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:37:59,225 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:37:59,225 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:37:59,225 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:37:59,225 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:39:51,038 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:39:51,038 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:39:51,038 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:39:51,038 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:39:51,038 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:40:01,807 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:40:01,807 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:40:01,807 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:40:01,807 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:40:01,807 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:40:21,861 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:40:21,861 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:40:21,861 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:40:21,861 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:40:21,861 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 12:53:48,548 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 12:53:48,548 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 12:53:48,549 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 12:53:48,549 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 12:53:48,549 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 13:03:10,744 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 13:03:10,744 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 13:03:10,744 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 13:03:10,744 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 13:03:10,745 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 13:03:29,061 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 13:03:29,062 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 13:03:29,062 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 13:03:29,062 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 13:03:29,062 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 13:04:10,497 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 13:04:10,497 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 13:04:10,498 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 13:04:10,498 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 13:04:10,498 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 13:04:23,747 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 13:04:23,747 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 13:04:23,747 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 13:04:23,747 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 13:04:23,747 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 13:09:56,720 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 13:09:56,720 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 13:09:56,721 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 13:09:56,721 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 13:09:56,721 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 13:19:15,807 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 13:19:15,807 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 13:19:15,807 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 13:19:15,807 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 13:19:15,807 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 13:25:51,121 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 13:25:51,121 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 13:25:51,121 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 13:25:51,121 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 13:25:51,121 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 13:38:43,784 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 13:38:43,785 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 13:38:43,785 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 13:38:43,785 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 13:38:43,785 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 13:39:52,386 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 13:39:52,386 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 13:39:52,386 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 13:39:52,386 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 13:39:52,386 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 13:49:31,017 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 13:49:31,017 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 13:49:31,017 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 13:49:31,017 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 13:49:31,017 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 13:49:40,987 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 13:49:40,988 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 13:49:40,988 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 13:49:40,988 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 13:49:40,988 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 14:00:07,585 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 14:00:07,586 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 14:00:07,586 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 14:00:07,586 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 14:00:07,586 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 14:10:56,012 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 14:10:56,012 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 14:10:56,012 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 14:10:56,012 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 14:10:56,012 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 14:38:52,825 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 14:38:52,825 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 14:38:52,825 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 14:38:52,826 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 14:38:52,826 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 14:51:24,698 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 14:51:24,698 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 14:51:24,698 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 14:51:24,699 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 14:51:24,699 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 14:51:48,864 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 14:51:48,864 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 14:51:48,864 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 14:51:48,864 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 14:51:48,865 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:09:31,325 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:09:31,325 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:09:31,325 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:09:31,325 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:09:31,325 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:11:35,094 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:11:35,094 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:11:35,095 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:11:35,095 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:11:35,095 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:17:09,013 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:17:09,013 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:17:09,013 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:17:09,014 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:17:09,014 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:17:22,221 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:17:22,221 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:17:22,221 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:17:22,222 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:17:22,222 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:25:31,918 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:25:31,918 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:25:31,918 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:25:31,918 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:25:31,919 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:42:11,880 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:42:11,881 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:42:11,881 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:42:11,881 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:42:11,881 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:42:41,981 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:42:41,981 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:42:41,981 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:42:41,981 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:42:41,981 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:43:01,646 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:43:01,646 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:43:01,646 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:43:01,646 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:43:01,646 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:43:09,853 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:43:09,854 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:43:09,854 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:43:09,854 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:43:09,854 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:43:18,426 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:43:18,426 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:43:18,426 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:43:18,426 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:43:18,427 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:43:27,305 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:43:27,306 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:43:27,306 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:43:27,306 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:43:27,306 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:43:54,681 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:43:54,681 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:43:54,681 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:43:54,681 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:43:54,681 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:44:03,602 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:44:03,602 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:44:03,602 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:44:03,602 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:44:03,602 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:49:04,405 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:49:04,405 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:49:04,406 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:49:04,406 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:49:04,406 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:50:13,154 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:50:13,155 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:50:13,155 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:50:13,155 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:50:13,155 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:51:40,556 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:51:40,556 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:51:40,556 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:51:40,556 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:51:40,556 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:51:55,072 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:51:55,072 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:51:55,072 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:51:55,073 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:51:55,073 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:54:54,351 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:54:54,351 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:54:54,351 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:54:54,351 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:54:54,351 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:55:13,342 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:55:13,343 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:55:13,343 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:55:13,343 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:55:13,343 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:55:29,340 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:55:29,340 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:55:29,340 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:55:29,340 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:55:29,340 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:55:53,491 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:55:53,491 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:55:53,492 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:55:53,492 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:55:53,492 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 15:56:07,176 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 15:56:07,177 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 15:56:07,177 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 15:56:07,177 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 15:56:07,177 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 16:04:02,289 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 16:04:02,290 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 16:04:02,290 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 16:04:02,290 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 16:04:02,290 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 16:05:24,211 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 16:05:24,211 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 16:05:24,212 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 16:05:24,212 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 16:05:24,212 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 16:05:56,566 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 16:05:56,567 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 16:05:56,567 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 16:05:56,567 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 16:05:56,567 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 16:06:05,869 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 16:06:05,869 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 16:06:05,870 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 16:06:05,870 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 16:06:05,870 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 16:06:46,854 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 16:06:46,854 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 16:06:46,854 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 16:06:46,854 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 16:06:46,855 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias
+2026-01-11 16:06:56,332 - sistema_logging - INFO - __init__:81 - Sistema de logging inicializado
+2026-01-11 16:06:56,332 - sistema_logging - INFO - __init__:82 - Diretório de logs: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs
+2026-01-11 16:06:56,332 - sistema_logging - INFO - __init__:83 - Nível de logging: INFO
+2026-01-11 16:06:56,333 - sistema_logging - INFO - __init__:84 - Rotação: 10MB, 5 backups
+2026-01-11 16:06:56,333 - sistema_logging - INFO - __init__:85 - Retenção: 30 dias

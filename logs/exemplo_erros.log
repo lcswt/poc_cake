@@ -1,0 +1,6 @@
+2026-01-09 22:18:45,361 - exemplo_erros - ERROR - log_erro_com_contexto:209 - Erro em cálculo_divisão: ZeroDivisionError: division by zero (contexto: numerador=10, denominador=0, arquivo=exemplo.py, linha=42)
+Traceback (most recent call last):
+  File "C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\scripts\exemplo_uso_logging.py", line 91, in exemplo_logging_erros
+    resultado = 10 / 0
+                ~~~^~~
+ZeroDivisionError: division by zero

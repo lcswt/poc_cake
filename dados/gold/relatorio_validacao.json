@@ -1,0 +1,141 @@
+{
+  "timestamp": "2026-01-11T16:07:01.006410",
+  "processamento_completo": {
+    "sucesso": true,
+    "etapas_validadas": 3,
+    "etapas_com_erro": 0
+  },
+  "validacao_entrada": {
+    "timestamp": "2026-01-11T16:06:57.348869",
+    "validacao_passou": true,
+    "erros": [],
+    "avisos": [],
+    "estatisticas": {
+      "vendas": {
+        "total_registros": 6389,
+        "colunas": [
+          "data",
+          "tipo_bolo",
+          "quantidade_vendida",
+          "preco_unitario",
+          "mes",
+          "dia_semana",
+          "dia_ano",
+          "ano",
+          "trimestre",
+          "semana_ano",
+          "eh_feriado",
+          "eh_fim_semana",
+          "eh_dezembro",
+          "nome_feriado",
+          "receita_total"
+        ],
+        "valores_ausentes": "0",
+        "periodo_inicio": "2019-01-01",
+        "periodo_fim": "2023-12-31"
+      },
+      "custos": {
+        "total_registros": 60,
+        "colunas": [
+          "data",
+          "custo_ingredientes",
+          "custo_mao_obra",
+          "custo_energia",
+          "custo_logistica",
+          "mes",
+          "dia_semana",
+          "dia_ano",
+          "ano",
+          "trimestre",
+          "semana_ano",
+          "eh_feriado",
+          "eh_fim_semana",
+          "eh_dezembro",
+          "nome_feriado",
+          "custo_total"
+        ],
+        "valores_ausentes": "0",
+        "periodo_inicio": "2019-01-01",
+        "periodo_fim": "2023-12-01"
+      }
+    }
+  },
+  "validacao_agregados": {
+    "timestamp": "2026-01-11T16:06:58.082542",
+    "validacao_passou": true,
+    "erros": [],
+    "avisos": [],
+    "estatisticas": {
+      "diario": {
+        "total_registros": 1826,
+        "total_colunas": 45,
+        "valores_ausentes": "0",
+        "periodo_inicio": "2019-01-01 00:00:00",
+        "periodo_fim": "2023-12-31 00:00:00",
+        "colunas_numericas": 40,
+        "registros_com_dados": "1826"
+      },
+      "semanal": {
+        "total_registros": 261,
+        "total_colunas": 20,
+        "valores_ausentes": "0",
+        "periodo_inicio": "2018-12-31 00:00:00",
+        "periodo_fim": "2023-12-25 00:00:00",
+        "colunas_numericas": 17,
+        "registros_com_dados": "261"
+      },
+      "mensal": {
+        "total_registros": 60,
+        "total_colunas": 19,
+        "valores_ausentes": "0",
+        "periodo_inicio": "2019-01-01 00:00:00",
+        "periodo_fim": "2023-12-01 00:00:00",
+        "colunas_numericas": 16,
+        "registros_com_dados": "60"
+      },
+      "ml_features": {
+        "total_registros": 1826,
+        "total_colunas": 54,
+        "valores_ausentes": "114",
+        "periodo_inicio": "2019-01-01 00:00:00",
+        "periodo_fim": "2023-12-31 00:00:00",
+        "colunas_numericas": 49,
+        "registros_com_dados": "1826"
+      }
+    }
+  },
+  "validacao_ml": {
+    "timestamp": "2026-01-11T16:07:00.622070",
+    "validacao_passou": true,
+    "erros": [],
+    "avisos": [],
+    "estatisticas": {
+      "total_features": 214,
+      "total_registros": 1826,
+      "valores_ausentes": "0",
+      "features_temporais": 32,
+      "features_sazonais": 32,
+      "features_feriados": 7,
+      "features_lag": 32,
+      "features_ma": 64,
+      "features_tendencia": 12
+    }
+  },
+  "resumo_erros": {
+    "total_erros": 0,
+    "total_avisos": 0,
+    "erros_por_etapa": {
+      "entrada": 0,
+      "agregados": 0,
+      "ml": 0
+    },
+    "avisos_por_etapa": {
+      "entrada": 0,
+      "agregados": 0,
+      "ml": 0
+    }
+  },
+  "recomendacoes": [
+    "Processamento executado com sucesso - dados prontos para uso"
+  ]
+}

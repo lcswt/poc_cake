@@ -1,0 +1,37 @@
+================================================================================
+RELATÓRIO DE VALIDAÇÃO DO SISTEMA - POC FÁBRICA DE BOLOS ML
+================================================================================
+Data/Hora: 2026-01-11T15:17:09.014879
+Tempo Total: 2.5 segundos
+Status Geral: SUCESSO_COMPLETO
+Pontuação: 100.0/100
+
+📊 VALIDAÇÃO DE DADOS EXISTENTES
+--------------------------------------------------
+Status: ✅ SUCESSO
+  ✅ Dados Bronze
+    Arquivos encontrados: 2
+  ✅ Dados Silver
+    Arquivos encontrados: 2
+  ✅ Dados Gold
+    Arquivos encontrados: 4
+  ✅ Modelos
+    Modelos encontrados: 2
+
+🖥️ VALIDAÇÃO DO DASHBOARD
+--------------------------------------------------
+Status: ✅ SUCESSO
+
+⚡ VALIDAÇÃO DE PERFORMANCE
+--------------------------------------------------
+Status: ✅ SUCESSO
+Memória do sistema: 68.2%
+CPU: 7.0%
+
+📋 RESUMO FINAL
+------------------------------
+Validações executadas: 3
+Sucessos: 3
+Falhas: 0
+
+================================================================================

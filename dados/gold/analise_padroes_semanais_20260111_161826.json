@@ -1,0 +1,373 @@
+{
+  "analise_fim_semana_vs_dias_uteis": {
+    "estatisticas_fim_semana": {
+      "demanda_media": 641.48,
+      "demanda_mediana": 627.0,
+      "demanda_desvio": 132.08,
+      "receita_media": 12871.32,
+      "receita_mediana": 12784.19,
+      "receita_desvio": 2794.87,
+      "custo_medio": 1293.37,
+      "custo_mediano": 0.0,
+      "custo_desvio": 7309.18,
+      "margem_media": 11577.95,
+      "margem_mediana": 12626.5,
+      "margem_desvio": 7750.26,
+      "total_registros": 522
+    },
+    "estatisticas_dias_uteis": {
+      "demanda_media": 520.7,
+      "demanda_mediana": 500.0,
+      "demanda_desvio": 137.97,
+      "receita_media": 10433.14,
+      "receita_mediana": 9982.95,
+      "receita_desvio": 2875.84,
+      "custo_medio": 1496.7,
+      "custo_mediano": 0.0,
+      "custo_desvio": 8081.25,
+      "margem_media": 8936.45,
+      "margem_mediana": 9898.58,
+      "margem_desvio": 8651.77,
+      "total_registros": 1304
+    },
+    "diferencas_percentuais": {
+      "demanda": 23.19,
+      "receita": 23.37,
+      "custo": -13.59,
+      "margem": 29.56
+    },
+    "significancia_estatistica": {
+      "demanda": {
+        "t_statistic": 17.1066,
+        "p_value": 0.0,
+        "significativo": true
+      },
+      "receita": {
+        "t_statistic": 16.5004,
+        "p_value": 0.0,
+        "significativo": true
+      },
+      "custo": {
+        "t_statistic": -0.4989,
+        "p_value": 0.617898,
+        "significativo": false
+      },
+      "margem": {
+        "t_statistic": 6.0685,
+        "p_value": 0.0,
+        "significativo": true
+      }
+    },
+    "interpretacao": {
+      "fim_semana_maior_demanda": true,
+      "diferenca_significativa": true,
+      "magnitude_diferenca": "alta"
+    },
+    "timestamp_analise": "2026-01-11 16:18:24"
+  },
+  "padroes_por_dia_semana": {
+    "estatisticas_por_dia": {
+      "Domingo": {
+        "demanda_total_mean": 519.97,
+        "demanda_total_median": 495.0,
+        "demanda_total_std": 138.03,
+        "demanda_total_min": 270.0,
+        "demanda_total_max": 1074.0,
+        "demanda_total_count": 260.0,
+        "receita_total_mean": 10459.36,
+        "receita_total_median": 10014.76,
+        "receita_total_std": 2878.37,
+        "receita_total_min": 5186.92,
+        "receita_total_max": 20877.35,
+        "custo_total_mean": 1260.17,
+        "custo_total_median": 0.0,
+        "custo_total_std": 7102.88,
+        "custo_total_min": 0.0,
+        "custo_total_max": 44470.62,
+        "margem_mean": 9199.19,
+        "margem_median": 9874.12,
+        "margem_std": 7766.88,
+        "margem_min": -37168.17,
+        "margem_max": 20877.35,
+        "margem_percentual_mean": 86.72,
+        "margem_percentual_median": 100.0,
+        "margem_percentual_std": 76.82,
+        "margem_percentual_min": -508.98,
+        "margem_percentual_max": 100.0
+      },
+      "Segunda-feira": {
+        "demanda_total_mean": 516.85,
+        "demanda_total_median": 490.0,
+        "demanda_total_std": 140.42,
+        "demanda_total_min": 285.0,
+        "demanda_total_max": 1097.0,
+        "demanda_total_count": 261.0,
+        "receita_total_mean": 10350.98,
+        "receita_total_median": 9672.7,
+        "receita_total_std": 2969.91,
+        "receita_total_min": 5047.14,
+        "receita_total_max": 21821.83,
+        "custo_total_mean": 1534.42,
+        "custo_total_median": 0.0,
+        "custo_total_std": 8218.93,
+        "custo_total_min": 0.0,
+        "custo_total_max": 60188.77,
+        "margem_mean": 8816.55,
+        "margem_median": 9588.9,
+        "margem_std": 8769.16,
+        "margem_min": -43347.57,
+        "margem_max": 21821.83,
+        "margem_percentual_mean": 83.68,
+        "margem_percentual_median": 100.0,
+        "margem_percentual_std": 89.07,
+        "margem_percentual_min": -640.66,
+        "margem_percentual_max": 100.0
+      },
+      "Terça-feira": {
+        "demanda_total_mean": 523.48,
+        "demanda_total_median": 505.0,
+        "demanda_total_std": 132.66,
+        "demanda_total_min": 273.0,
+        "demanda_total_max": 1025.0,
+        "demanda_total_count": 261.0,
+        "receita_total_mean": 10434.03,
+        "receita_total_median": 9972.32,
+        "receita_total_std": 2753.42,
+        "receita_total_min": 5706.51,
+        "receita_total_max": 22263.46,
+        "custo_total_mean": 1767.5,
+        "custo_total_median": 0.0,
+        "custo_total_std": 8937.15,
+        "custo_total_min": 0.0,
+        "custo_total_max": 59957.27,
+        "margem_mean": 8666.53,
+        "margem_median": 9949.85,
+        "margem_std": 9528.69,
+        "margem_min": -41886.37,
+        "margem_max": 22263.46,
+        "margem_percentual_mean": 78.78,
+        "margem_percentual_median": 100.0,
+        "margem_percentual_std": 110.07,
+        "margem_percentual_min": -678.91,
+        "margem_percentual_max": 100.0
+      },
+      "Quarta-feira": {
+        "demanda_total_mean": 520.87,
+        "demanda_total_median": 515.0,
+        "demanda_total_std": 130.5,
+        "demanda_total_min": 300.0,
+        "demanda_total_max": 1074.0,
+        "demanda_total_count": 261.0,
+        "receita_total_mean": 10424.25,
+        "receita_total_median": 10314.63,
+        "receita_total_std": 2685.19,
+        "receita_total_min": 5667.74,
+        "receita_total_max": 22735.3,
+        "custo_total_mean": 1205.88,
+        "custo_total_median": 0.0,
+        "custo_total_std": 7319.6,
+        "custo_total_min": 0.0,
+        "custo_total_max": 53892.47,
+        "margem_mean": 9218.37,
+        "margem_median": 10274.48,
+        "margem_std": 7831.45,
+        "margem_min": -39640.93,
+        "margem_max": 22735.3,
+        "margem_percentual_mean": 87.3,
+        "margem_percentual_median": 100.0,
+        "margem_percentual_std": 79.91,
+        "margem_percentual_min": -675.76,
+        "margem_percentual_max": 100.0
+      },
+      "Quinta-feira": {
+        "demanda_total_mean": 522.37,
+        "demanda_total_median": 490.0,
+        "demanda_total_std": 148.47,
+        "demanda_total_min": 281.0,
+        "demanda_total_max": 1110.0,
+        "demanda_total_count": 261.0,
+        "receita_total_mean": 10497.19,
+        "receita_total_median": 9903.9,
+        "receita_total_std": 3093.71,
+        "receita_total_min": 5146.63,
+        "receita_total_max": 24484.42,
+        "custo_total_mean": 1714.59,
+        "custo_total_median": 0.0,
+        "custo_total_std": 8704.37,
+        "custo_total_min": 0.0,
+        "custo_total_max": 60863.35,
+        "margem_mean": 8782.6,
+        "margem_median": 9775.09,
+        "margem_std": 9260.16,
+        "margem_min": -45278.52,
+        "margem_max": 24484.42,
+        "margem_percentual_mean": 82.52,
+        "margem_percentual_median": 100.0,
+        "margem_percentual_std": 90.2,
+        "margem_percentual_min": -573.55,
+        "margem_percentual_max": 100.0
+      },
+      "Sexta-feira": {
+        "demanda_total_mean": 642.4,
+        "demanda_total_median": 632.0,
+        "demanda_total_std": 132.24,
+        "demanda_total_min": 373.0,
+        "demanda_total_max": 1034.0,
+        "demanda_total_count": 261.0,
+        "receita_total_mean": 12900.77,
+        "receita_total_median": 12676.57,
+        "receita_total_std": 2879.78,
+        "receita_total_min": 7175.85,
+        "receita_total_max": 21943.24,
+        "custo_total_mean": 1325.57,
+        "custo_total_median": 0.0,
+        "custo_total_std": 7479.28,
+        "custo_total_min": 0.0,
+        "custo_total_max": 45996.12,
+        "margem_mean": 11575.2,
+        "margem_median": 12613.92,
+        "margem_std": 7886.01,
+        "margem_min": -34074.79,
+        "margem_max": 21943.24,
+        "margem_percentual_mean": 89.96,
+        "margem_percentual_median": 100.0,
+        "margem_percentual_std": 57.49,
+        "margem_percentual_min": -313.74,
+        "margem_percentual_max": 100.0
+      },
+      "Sábado": {
+        "demanda_total_mean": 640.56,
+        "demanda_total_median": 620.0,
+        "demanda_total_std": 132.17,
+        "demanda_total_min": 365.0,
+        "demanda_total_max": 1036.0,
+        "demanda_total_count": 261.0,
+        "receita_total_mean": 12841.87,
+        "receita_total_median": 12798.12,
+        "receita_total_std": 2712.53,
+        "receita_total_min": 6662.27,
+        "receita_total_max": 21640.96,
+        "custo_total_mean": 1261.17,
+        "custo_total_median": 0.0,
+        "custo_total_std": 7149.27,
+        "custo_total_min": 0.0,
+        "custo_total_max": 49633.66,
+        "margem_mean": 11580.7,
+        "margem_median": 12687.45,
+        "margem_std": 7627.26,
+        "margem_min": -37528.37,
+        "margem_max": 21640.96,
+        "margem_percentual_mean": 90.17,
+        "margem_percentual_median": 100.0,
+        "margem_percentual_std": 56.39,
+        "margem_percentual_min": -324.27,
+        "margem_percentual_max": 100.0
+      }
+    },
+    "ranking_dias_por_demanda": {
+      "Sexta-feira": 642.4,
+      "Sábado": 640.56,
+      "Terça-feira": 523.48,
+      "Quinta-feira": 522.37,
+      "Quarta-feira": 520.87,
+      "Domingo": 519.97,
+      "Segunda-feira": 516.85
+    },
+    "dia_maior_demanda": "Sexta-feira",
+    "dia_menor_demanda": "Segunda-feira",
+    "coeficiente_variacao_por_dia": {
+      "Domingo": {
+        "demanda_total": 26.55,
+        "receita_total": 27.52,
+        "custo_total": 563.64,
+        "margem": 84.43
+      },
+      "Segunda-feira": {
+        "demanda_total": 27.17,
+        "receita_total": 28.69,
+        "custo_total": 535.64,
+        "margem": 99.46
+      },
+      "Terça-feira": {
+        "demanda_total": 25.34,
+        "receita_total": 26.39,
+        "custo_total": 505.64,
+        "margem": 109.95
+      },
+      "Quarta-feira": {
+        "demanda_total": 25.05,
+        "receita_total": 25.76,
+        "custo_total": 606.99,
+        "margem": 84.95
+      },
+      "Quinta-feira": {
+        "demanda_total": 28.42,
+        "receita_total": 29.47,
+        "custo_total": 507.66,
+        "margem": 105.44
+      },
+      "Sexta-feira": {
+        "demanda_total": 20.58,
+        "receita_total": 22.32,
+        "custo_total": 564.23,
+        "margem": 68.13
+      },
+      "Sábado": {
+        "demanda_total": 20.63,
+        "receita_total": 21.12,
+        "custo_total": 566.88,
+        "margem": 65.86
+      }
+    },
+    "sazonalidade_semanal_percentual": {
+      "Domingo": -6.35,
+      "Segunda-feira": -6.91,
+      "Terça-feira": -5.72,
+      "Quarta-feira": -6.19,
+      "Quinta-feira": -5.92,
+      "Sexta-feira": 15.7,
+      "Sábado": 15.37
+    },
+    "padroes_especificos": {
+      "demanda_media_fim_semana": 580.26,
+      "demanda_media_dias_uteis": 545.19,
+      "diferenca_fim_semana_dias_uteis_pct": 6.43,
+      "dias_acima_media_geral": [
+        "Sexta-feira",
+        "Sábado"
+      ],
+      "dias_abaixo_media_geral": [
+        "Domingo",
+        "Segunda-feira",
+        "Terça-feira",
+        "Quarta-feira",
+        "Quinta-feira"
+      ]
+    },
+    "timestamp_analise": "2026-01-11 16:18:24"
+  },
+  "visualizacao": {
+    "criada": true,
+    "caminho_arquivo": "dados/gold/visualizacao_padroes_semanais_20260111_161825.png"
+  },
+  "resumo_executivo": {
+    "diferenca_fim_semana_dias_uteis_pct": 23.19,
+    "diferenca_significativa": true,
+    "dia_maior_demanda": "Sexta-feira",
+    "dia_menor_demanda": "Segunda-feira",
+    "fim_semana_maior_demanda": true,
+    "magnitude_diferenca": "alta",
+    "dias_acima_media": [
+      "Sexta-feira",
+      "Sábado"
+    ],
+    "dias_abaixo_media": [
+      "Domingo",
+      "Segunda-feira",
+      "Terça-feira",
+      "Quarta-feira",
+      "Quinta-feira"
+    ]
+  },
+  "timestamp_analise": "2026-01-11 16:18:26"
+}

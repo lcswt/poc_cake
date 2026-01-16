@@ -1,0 +1,189 @@
+2026-01-09 22:18:45,257 - __main__ - DEBUG - exemplo_logging_basico:44 - Mensagem de debug - informações técnicas detalhadas
+2026-01-09 22:18:45,257 - __main__ - INFO - exemplo_logging_basico:45 - Mensagem informativa - operação normal do sistema
+2026-01-09 22:18:45,258 - __main__ - WARNING - exemplo_logging_basico:46 - Mensagem de aviso - situação que requer atenção
+2026-01-09 22:18:45,258 - __main__ - ERROR - exemplo_logging_basico:47 - Mensagem de erro - falha na operação
+2026-01-09 22:18:45,258 - exemplo_operacoes - INFO - log_inicio_operacao:157 - Iniciando processamento_dados com parâmetros: arquivo_entrada=dados/bronze/vendas_diarias.csv, registros_esperados=1000, modo=completo
+2026-01-09 22:18:45,359 - exemplo_operacoes - INFO - log_fim_operacao:190 - Operação processamento_dados concluída com sucesso - Dados processados com sucesso (registros_processados=1000, tempo_execucao=0.1)
+2026-01-09 22:18:45,361 - exemplo_erros - ERROR - log_erro_com_contexto:209 - Erro em cálculo_divisão: ZeroDivisionError: division by zero (contexto: numerador=10, denominador=0, arquivo=exemplo.py, linha=42)
+Traceback (most recent call last):
+  File "C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\scripts\exemplo_uso_logging.py", line 91, in exemplo_logging_erros
+    resultado = 10 / 0
+                ~~~^~~
+ZeroDivisionError: division by zero
+2026-01-09 22:18:45,417 - exemplo_performance - INFO - log_metricas_performance:233 - Performance treinamento_modelo: 0.05s (registros_treinamento=5000, acuracia=0.95, memoria_mb=128.5, iteracoes=100)
+2026-01-09 22:18:45,417 - __main__ - INFO - wrapper:290 - Entrando em exemplo_funcao_com_logging(teste, 123)
+2026-01-09 22:18:45,438 - __main__ - INFO - wrapper:294 - Saindo de exemplo_funcao_com_logging com sucesso
+2026-01-09 22:18:45,440 - exemplo_avancado - INFO - exemplo_configuracao_avancada:170 - Sistema de logging configurado com 9 arquivos
+2026-01-09 22:18:45,440 - exemplo_avancado - INFO - exemplo_configuracao_avancada:173 - Tamanho total dos logs: 0.0 MB
+2026-01-09 22:18:45,441 - exemplo_manutencao - INFO - exemplo_manutencao_logs:185 - Executando manutenção de logs...
+2026-01-09 22:18:45,441 - sistema_logging - INFO - executar_manutencao_logs:385 - Iniciando manutenção de logs
+2026-01-09 22:18:45,443 - sistema_logging - INFO - executar_manutencao_logs:398 - Manutenção de logs concluída: 0 comprimidos, 0 removidos
+2026-01-09 22:18:45,443 - exemplo_manutencao - INFO - exemplo_manutencao_logs:188 - Manutenção concluída:
+2026-01-09 22:18:45,443 - exemplo_manutencao - INFO - exemplo_manutencao_logs:189 -   Arquivos comprimidos: 0
+2026-01-09 22:18:45,443 - exemplo_manutencao - INFO - exemplo_manutencao_logs:192 -   Arquivos removidos: 0
+2026-01-09 22:18:45,444 - gerador_dados - INFO - exemplo_logging_modulos_diferentes:213 - Módulo gerador_dados inicializado com sucesso
+2026-01-09 22:18:45,444 - gerador_dados - INFO - log_inicio_operacao:159 - Iniciando operacao_gerador_dados
+2026-01-09 22:18:45,455 - gerador_dados - INFO - log_fim_operacao:190 - Operação operacao_gerador_dados concluída com sucesso
+2026-01-09 22:18:45,456 - treinamento_modelo - INFO - exemplo_logging_modulos_diferentes:213 - Módulo treinamento_modelo inicializado com sucesso
+2026-01-09 22:18:45,456 - treinamento_modelo - INFO - log_inicio_operacao:159 - Iniciando operacao_treinamento_modelo
+2026-01-09 22:18:45,467 - treinamento_modelo - INFO - log_fim_operacao:190 - Operação operacao_treinamento_modelo concluída com sucesso
+2026-01-09 22:18:45,467 - calculo_custos - INFO - exemplo_logging_modulos_diferentes:213 - Módulo calculo_custos inicializado com sucesso
+2026-01-09 22:18:45,468 - calculo_custos - INFO - log_inicio_operacao:159 - Iniciando operacao_calculo_custos
+2026-01-09 22:18:45,478 - calculo_custos - INFO - log_fim_operacao:190 - Operação operacao_calculo_custos concluída com sucesso
+2026-01-09 22:18:45,479 - dashboard_streamlit - INFO - exemplo_logging_modulos_diferentes:213 - Módulo dashboard_streamlit inicializado com sucesso
+2026-01-09 22:18:45,480 - dashboard_streamlit - INFO - log_inicio_operacao:159 - Iniciando operacao_dashboard_streamlit
+2026-01-09 22:18:45,491 - dashboard_streamlit - INFO - log_fim_operacao:190 - Operação operacao_dashboard_streamlit concluída com sucesso
+2026-01-09 22:19:19,723 - __main__ - INFO - log_inicio_operacao:157 - Iniciando manutenção de logs com parâmetros: dias_retencao=30, compressao=True, relatorio=True
+2026-01-09 22:19:19,724 - __main__ - INFO - executar_manutencao_completa:78 - Coletando estatísticas antes da manutenção
+2026-01-09 22:19:19,725 - __main__ - INFO - executar_manutencao_completa:82 - Executando manutenção de logs
+2026-01-09 22:19:19,726 - sistema_logging - INFO - executar_manutencao_logs:385 - Iniciando manutenção de logs
+2026-01-09 22:19:19,727 - sistema_logging - INFO - executar_manutencao_logs:398 - Manutenção de logs concluída: 0 comprimidos, 0 removidos
+2026-01-09 22:19:19,727 - __main__ - INFO - executar_manutencao_completa:92 - Coletando estatísticas após a manutenção
+2026-01-09 22:19:19,729 - __main__ - INFO - log_fim_operacao:190 - Operação manutenção de logs concluída com sucesso - 0 comprimidos, 0 removidos (duracao_segundos=0.004962)
+2026-01-09 22:19:36,291 - teste_final - DEBUG - <module>:4 - Teste DEBUG
+2026-01-09 22:19:36,291 - teste_final - INFO - <module>:5 - Teste INFO
+2026-01-09 22:19:36,292 - teste_final - WARNING - <module>:6 - Teste WARNING
+2026-01-09 22:19:36,292 - teste_final - ERROR - <module>:7 - Teste ERROR
+2026-01-11 12:03:02,038 - __main__ - INFO - main:51 - Iniciando validação de nomenclatura...
+2026-01-11 12:03:02,039 - __main__ - INFO - main:52 - Diretório: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0
+2026-01-11 12:03:02,040 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: .
+2026-01-11 12:03:02,041 - utils.validacao_nomenclatura - WARNING - analisar_arquivo_python:781 - Erro de sintaxe em .\config.py: unmatched '}' (config.py, line 440)
+2026-01-11 12:03:02,364 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 1148 violações em 53 arquivos
+2026-01-11 12:03:02,364 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 1.85%
+2026-01-11 12:03:02,366 - utils.validacao_nomenclatura - INFO - salvar_relatorio:989 - Relatório salvo em: logs\relatorio_nomenclatura.txt
+2026-01-11 12:10:17,276 - __main__ - WARNING - validar_arquivos_modificados:94 - Git não disponível ou não é um repositório Git. Validando projeto completo.
+2026-01-11 12:10:17,277 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: .
+2026-01-11 12:10:17,293 - utils.validacao_nomenclatura - WARNING - analisar_arquivo_python:781 - Erro de sintaxe em .\config.py: unmatched '}' (config.py, line 440)
+2026-01-11 12:10:18,288 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 1163 violações em 55 arquivos
+2026-01-11 12:10:18,289 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 1.79%
+2026-01-11 12:10:18,290 - utils.validacao_nomenclatura - INFO - salvar_relatorio:989 - Relatório salvo em: logs\relatorio_nomenclatura.txt
+2026-01-11 12:25:09,769 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: scripts
+2026-01-11 12:25:09,921 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 306 violações em 21 arquivos
+2026-01-11 12:25:09,921 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 0.00%
+2026-01-11 12:25:09,922 - utils.validacao_nomenclatura - INFO - salvar_relatorio:989 - Relatório salvo em: logs\relatorio_nomenclatura.txt
+2026-01-11 12:29:29,835 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: utils
+2026-01-11 12:29:29,876 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 166 violações em 7 arquivos
+2026-01-11 12:29:29,877 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 0.00%
+2026-01-11 12:29:29,878 - utils.validacao_nomenclatura - INFO - salvar_relatorio:989 - Relatório salvo em: logs\relatorio_nomenclatura.txt
+2026-01-11 13:19:15,809 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 13:19:15,809 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 13:19:17,619 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 13:38:43,786 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 13:38:43,787 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 13:38:45,108 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 13:38:45,109 - __main__ - INFO - gerar_relatorio_integridade:711 - Relatório de integridade salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_integridade_dashboard_20260111_133845.txt
+2026-01-11 13:39:52,388 - __main__ - INFO - _carregar_configuracao:83 - Configuração personalizada carregada: exemplo_configuracao_dashboard.json
+2026-01-11 13:39:52,389 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 13:39:52,389 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 13:39:53,714 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 13:49:31,018 - __main__ - INFO - log_inicio_operacao:157 - Iniciando limpeza de dados temporários com parâmetros: dias_retencao=7, manter_recentes=3, dry_run=True
+2026-01-11 13:49:31,018 - __main__ - INFO - executar_limpeza_dados_temporarios:204 - Analisando diretório: dados\gold
+2026-01-11 13:49:31,025 - __main__ - INFO - executar_limpeza_dados_temporarios:204 - Analisando diretório: dados\silver
+2026-01-11 13:49:31,026 - __main__ - INFO - executar_limpeza_dados_temporarios:204 - Analisando diretório: logs
+2026-01-11 13:49:31,027 - __main__ - INFO - executar_limpeza_dados_temporarios:204 - Analisando diretório: modelos
+2026-01-11 13:49:31,028 - __main__ - INFO - log_fim_operacao:190 - Operação limpeza de dados temporários concluída com sucesso - 0 arquivos removidos, 0.00 MB liberados (duracao_segundos=0.010345)
+2026-01-11 13:49:40,988 - __main__ - INFO - log_inicio_operacao:157 - Iniciando backup automático de modelos com parâmetros: diretorio_modelos=modelos, compressao=True, verificar_integridade=False
+2026-01-11 13:49:40,990 - __main__ - INFO - executar_backup_automatico_modelos:398 - Encontrados 2 modelos para backup
+2026-01-11 13:49:40,990 - __main__ - INFO - executar_backup_automatico_modelos:403 - Criando backup do modelo: modelos\xgboost_demanda_20260108_145049.pkl
+2026-01-11 13:49:41,473 - __main__ - INFO - criar_backup_modelo:213 - Backup criado: modelos\backups\xgboost_demanda_20260108_145049_backup_20260111_134940.zip
+2026-01-11 13:49:41,474 - __main__ - INFO - executar_backup_automatico_modelos:403 - Criando backup do modelo: modelos\xgboost_demanda_20260108_144156.pkl
+2026-01-11 13:49:41,864 - __main__ - INFO - criar_backup_modelo:213 - Backup criado: modelos\backups\xgboost_demanda_20260108_144156_backup_20260111_134941.zip
+2026-01-11 13:49:41,865 - __main__ - INFO - executar_backup_automatico_modelos:451 - Limpando backups antigos
+2026-01-11 13:49:41,865 - __main__ - INFO - log_fim_operacao:190 - Operação backup automático de modelos concluída com sucesso - 2 backups criados, 0 antigos removidos (duracao_segundos=0.876307)
+2026-01-11 14:00:07,587 - __main__ - INFO - log_inicio_operacao:157 - Iniciando validação de integridade do sistema com parâmetros: validacao_rapida=True
+2026-01-11 14:00:07,587 - __main__ - INFO - executar_validacao_completa:445 - === Validando estrutura de pastas ===
+2026-01-11 14:00:07,587 - __main__ - INFO - validar_estrutura_pastas:61 - Validando estrutura de pastas
+2026-01-11 14:00:07,588 - __main__ - INFO - executar_validacao_completa:451 - === Validando arquivos essenciais ===
+2026-01-11 14:00:07,588 - __main__ - INFO - validar_arquivos_essenciais:125 - Validando arquivos essenciais
+2026-01-11 14:00:07,589 - __main__ - INFO - executar_validacao_completa:464 - === Validando módulos do sistema ===
+2026-01-11 14:00:07,589 - __main__ - INFO - validar_modulos_sistema:254 - Validando módulos do sistema
+2026-01-11 14:00:08,974 - __main__ - INFO - executar_validacao_completa:477 - === Validando configurações ===
+2026-01-11 14:00:08,975 - __main__ - INFO - validar_configuracoes:383 - Validando configurações do sistema
+2026-01-11 14:00:08,975 - __main__ - INFO - log_fim_operacao:190 - Operação validação de integridade do sistema concluída com sucesso - Status: aprovado, 4/4 aprovadas (duracao_segundos=1.38815)
+2026-01-11 14:10:56,013 - __main__ - INFO - log_inicio_operacao:157 - Iniciando manutenção completa do sistema com parâmetros: operacoes=['validacao_integridade'], modo_agendado=True
+2026-01-11 14:10:56,013 - __main__ - INFO - executar_manutencao_completa_sistema:125 - Executando 1 operações de manutenção
+2026-01-11 14:10:56,013 - __main__ - INFO - executar_manutencao_completa_sistema:129 - === Executando validação de integridade ===
+2026-01-11 14:10:56,014 - scripts.validacao_integridade_sistema - INFO - log_inicio_operacao:157 - Iniciando validação de integridade do sistema com parâmetros: validacao_rapida=True
+2026-01-11 14:10:56,014 - scripts.validacao_integridade_sistema - INFO - executar_validacao_completa:445 - === Validando estrutura de pastas ===
+2026-01-11 14:10:56,014 - scripts.validacao_integridade_sistema - INFO - validar_estrutura_pastas:61 - Validando estrutura de pastas
+2026-01-11 14:10:56,015 - scripts.validacao_integridade_sistema - INFO - executar_validacao_completa:451 - === Validando arquivos essenciais ===
+2026-01-11 14:10:56,016 - scripts.validacao_integridade_sistema - INFO - validar_arquivos_essenciais:125 - Validando arquivos essenciais
+2026-01-11 14:10:56,016 - scripts.validacao_integridade_sistema - INFO - executar_validacao_completa:464 - === Validando módulos do sistema ===
+2026-01-11 14:10:56,016 - scripts.validacao_integridade_sistema - INFO - validar_modulos_sistema:254 - Validando módulos do sistema
+2026-01-11 14:10:57,373 - scripts.validacao_integridade_sistema - INFO - executar_validacao_completa:477 - === Validando configurações ===
+2026-01-11 14:10:57,373 - scripts.validacao_integridade_sistema - INFO - validar_configuracoes:383 - Validando configurações do sistema
+2026-01-11 14:10:57,373 - scripts.validacao_integridade_sistema - INFO - log_fim_operacao:190 - Operação validação de integridade do sistema concluída com sucesso - Status: aprovado, 4/4 aprovadas (duracao_segundos=1.359208)
+2026-01-11 14:10:57,373 - __main__ - INFO - executar_manutencao_completa_sistema:148 - Validação de integridade concluída com sucesso
+2026-01-11 14:10:57,374 - __main__ - INFO - log_fim_operacao:190 - Operação manutenção completa do sistema concluída com sucesso - 1/1 operações bem-sucedidas (duracao_segundos=1.360499)
+2026-01-11 15:09:31,326 - scripts.inicializar_dashboard - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 15:09:31,327 - __main__ - INFO - __init__:48 - ValidadorSistemaExistente inicializado
+2026-01-11 15:09:31,327 - __main__ - INFO - executar_validacao_completa:567 - === INICIANDO VALIDAÇÃO COMPLETA DO SISTEMA ===
+2026-01-11 15:09:31,327 - __main__ - INFO - validar_dados_existentes:57 - === VALIDANDO DADOS EXISTENTES ===
+2026-01-11 15:09:31,329 - __main__ - INFO - validar_dashboard_funcional:283 - === VALIDANDO DASHBOARD FUNCIONAL ===
+2026-01-11 15:09:31,329 - __main__ - INFO - validar_dashboard_funcional:296 - Verificando integridade do sistema...
+2026-01-11 15:09:31,330 - scripts.inicializar_dashboard - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 15:09:32,738 - scripts.inicializar_dashboard - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 15:09:32,738 - __main__ - INFO - validar_dashboard_funcional:301 - Testando carregamento de dados...
+2026-01-11 15:09:32,738 - scripts.inicializar_dashboard - INFO - carregar_dados_automaticamente:467 - Iniciando carregamento automático de dados...
+2026-01-11 15:09:32,739 - __main__ - INFO - validar_dashboard_funcional:310 - Validando estrutura do dashboard...
+2026-01-11 15:09:32,740 - __main__ - INFO - validar_dashboard_funcional:319 - Testando imports do dashboard...
+2026-01-11 15:09:32,811 - __main__ - INFO - validar_performance_sistema:428 - === VALIDANDO PERFORMANCE DO SISTEMA ===
+2026-01-11 15:09:33,817 - __main__ - INFO - executar_validacao_completa:591 - === VALIDAÇÃO COMPLETA FINALIZADA ===
+2026-01-11 15:09:33,820 - __main__ - INFO - gerar_relatorio_final:753 - Relatório salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_validacao_sistema_20260111_150933.txt
+2026-01-11 15:09:33,820 - __main__ - INFO - gerar_relatorio_final:754 - Resultados JSON salvos em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\resultados_validacao_sistema_20260111_150933.json
+2026-01-11 15:17:09,014 - scripts.inicializar_dashboard - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 15:17:09,015 - __main__ - INFO - __init__:48 - ValidadorSistemaExistente inicializado
+2026-01-11 15:17:09,015 - __main__ - INFO - executar_validacao_completa:567 - === INICIANDO VALIDAÇÃO COMPLETA DO SISTEMA ===
+2026-01-11 15:17:09,015 - __main__ - INFO - validar_dados_existentes:57 - === VALIDANDO DADOS EXISTENTES ===
+2026-01-11 15:17:09,072 - __main__ - INFO - validar_dashboard_funcional:283 - === VALIDANDO DASHBOARD FUNCIONAL ===
+2026-01-11 15:17:09,073 - __main__ - INFO - validar_dashboard_funcional:296 - Verificando integridade do sistema...
+2026-01-11 15:17:09,073 - scripts.inicializar_dashboard - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 15:17:10,468 - scripts.inicializar_dashboard - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 15:17:10,468 - __main__ - INFO - validar_dashboard_funcional:301 - Testando carregamento de dados...
+2026-01-11 15:17:10,469 - scripts.inicializar_dashboard - INFO - carregar_dados_automaticamente:467 - Iniciando carregamento automático de dados...
+2026-01-11 15:17:10,470 - scripts.inicializar_dashboard - INFO - carregar_dados_automaticamente:481 - ✅ Dados diários carregados: 30 registros
+2026-01-11 15:17:10,472 - scripts.inicializar_dashboard - INFO - carregar_dados_automaticamente:494 - ✅ Dados mensais carregados: 1 registros
+2026-01-11 15:17:10,473 - scripts.inicializar_dashboard - INFO - carregar_dados_automaticamente:509 - ✅ Custos mensais carregados: 1 registros
+2026-01-11 15:17:10,473 - __main__ - INFO - validar_dashboard_funcional:310 - Validando estrutura do dashboard...
+2026-01-11 15:17:10,474 - __main__ - INFO - validar_dashboard_funcional:319 - Testando imports do dashboard...
+2026-01-11 15:17:10,545 - __main__ - INFO - validar_performance_sistema:428 - === VALIDANDO PERFORMANCE DO SISTEMA ===
+2026-01-11 15:17:11,551 - __main__ - INFO - executar_validacao_completa:591 - === VALIDAÇÃO COMPLETA FINALIZADA ===
+2026-01-11 15:17:11,553 - __main__ - INFO - gerar_relatorio_final:753 - Relatório salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_validacao_sistema_20260111_151711.txt
+2026-01-11 15:17:11,554 - __main__ - INFO - gerar_relatorio_final:754 - Resultados JSON salvos em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\resultados_validacao_sistema_20260111_151711.json
+2026-01-11 15:17:22,223 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 15:17:22,224 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 15:17:23,555 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 15:25:31,920 - scripts.inicializar_dashboard - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 15:25:31,921 - __main__ - INFO - __init__:57 - ValidadorFinalTask141 inicializado
+2026-01-11 15:25:31,921 - __main__ - INFO - executar_validacao_completa_task_14_1:624 - === INICIANDO VALIDAÇÃO COMPLETA TASK 14.1 ===
+2026-01-11 15:25:31,921 - __main__ - INFO - executar_validacao_completa_task_14_1:630 - Executando validação 1/3: Pipeline com dados sintéticos...
+2026-01-11 15:25:31,921 - __main__ - INFO - validar_pipeline_completo_com_dados_sinteticos:66 - === VALIDANDO PIPELINE COMPLETO COM DADOS SINTÉTICOS ===
+2026-01-11 15:25:31,922 - __main__ - INFO - validar_pipeline_completo_com_dados_sinteticos:81 - Verificando dados sintéticos existentes...
+2026-01-11 15:25:31,942 - __main__ - INFO - validar_pipeline_completo_com_dados_sinteticos:91 - Validando etapas do pipeline...
+2026-01-11 15:25:31,942 - __main__ - INFO - executar_validacao_completa_task_14_1:634 - Executando validação 2/3: Visualizações do dashboard...
+2026-01-11 15:25:31,943 - __main__ - INFO - validar_todas_visualizacoes_dashboard:141 - === VALIDANDO TODAS AS VISUALIZAÇÕES DO DASHBOARD ===
+2026-01-11 15:25:31,943 - __main__ - INFO - validar_todas_visualizacoes_dashboard:155 - Verificando integridade do sistema...
+2026-01-11 15:25:31,943 - scripts.inicializar_dashboard - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 15:25:33,798 - scripts.inicializar_dashboard - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 15:25:33,798 - __main__ - INFO - validar_todas_visualizacoes_dashboard:160 - Testando carregamento de dados...
+2026-01-11 15:25:33,799 - scripts.inicializar_dashboard - INFO - carregar_dados_automaticamente:467 - Iniciando carregamento automático de dados...
+2026-01-11 15:25:33,806 - scripts.inicializar_dashboard - INFO - carregar_dados_automaticamente:481 - ✅ Dados diários carregados: 30 registros
+2026-01-11 15:25:33,807 - scripts.inicializar_dashboard - INFO - carregar_dados_automaticamente:494 - ✅ Dados mensais carregados: 1 registros
+2026-01-11 15:25:33,809 - scripts.inicializar_dashboard - INFO - carregar_dados_automaticamente:509 - ✅ Custos mensais carregados: 1 registros
+2026-01-11 15:25:33,809 - __main__ - INFO - validar_todas_visualizacoes_dashboard:169 - Validando estrutura do dashboard...
+2026-01-11 15:25:33,811 - __main__ - INFO - validar_todas_visualizacoes_dashboard:178 - Validando componentes Streamlit...
+2026-01-11 15:25:33,812 - __main__ - INFO - validar_todas_visualizacoes_dashboard:187 - Validando bibliotecas de visualização...
+2026-01-11 15:25:33,912 - __main__ - INFO - executar_validacao_completa_task_14_1:638 - Executando validação 3/3: Performance e memória...
+2026-01-11 15:25:33,912 - __main__ - INFO - verificar_performance_e_uso_memoria:210 - === VERIFICANDO PERFORMANCE E USO DE MEMÓRIA ===
+2026-01-11 15:25:33,913 - __main__ - INFO - verificar_performance_e_uso_memoria:223 - Capturando métricas do sistema...
+2026-01-11 15:25:34,914 - __main__ - INFO - verificar_performance_e_uso_memoria:228 - Executando benchmarks de performance...
+2026-01-11 15:25:34,939 - __main__ - INFO - verificar_performance_e_uso_memoria:233 - Analisando uso de memória...
+2026-01-11 15:25:34,939 - __main__ - INFO - executar_validacao_completa_task_14_1:651 - === VALIDAÇÃO COMPLETA TASK 14.1 FINALIZADA ===
+2026-01-11 15:25:34,942 - __main__ - INFO - gerar_relatorio_final_task_14_1:874 - Relatório da Task 14.1 salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_task_14_1_20260111_152534.txt
+2026-01-11 15:25:34,942 - __main__ - INFO - gerar_relatorio_final_task_14_1:875 - Resultados JSON salvos em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\resultados_task_14_1_20260111_152534.json
+2026-01-11 15:42:11,882 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 15:42:11,883 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 15:42:13,222 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-01-11 15:44:03,604 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-01-11 15:44:03,604 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-01-11 15:44:04,952 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas

@@ -1,0 +1,4 @@
+# file: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\scripts\enriquecimento_dados.py
+# hypothesis_version: 6.148.7
+
+['__main__', 'ano', 'colunas_adicionadas', 'colunas_finais', 'colunas_originais', 'custo_energia', 'custo_ingredientes', 'custo_logistica', 'custo_mao_obra', 'custo_medio', 'custo_total', 'custos', 'custos_enriquecidos', 'data', 'dia_ano', 'dia_semana', 'eh_dezembro', 'eh_feriado', 'eh_fim_semana', 'features_temporais', 'indicadores', 'mes', 'nome_feriado', 'preco_unitario', 'quantidade_vendida', 'receita_media', 'receita_total', 'registros_finais', 'registros_originais', 'relatorio_custos', 'relatorio_vendas', 'semana_ano', 'tipo_dataset', 'trimestre', 'vendas', 'vendas_enriquecidas']

@@ -1,0 +1,30 @@
+2026-01-11 12:03:02,040 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: .
+2026-01-11 12:03:02,041 - utils.validacao_nomenclatura - WARNING - analisar_arquivo_python:781 - Erro de sintaxe em .\config.py: unmatched '}' (config.py, line 440)
+2026-01-11 12:03:02,364 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 1148 violações em 53 arquivos
+2026-01-11 12:03:02,364 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 1.85%
+2026-01-11 12:03:02,366 - utils.validacao_nomenclatura - INFO - salvar_relatorio:989 - Relatório salvo em: logs\relatorio_nomenclatura.txt
+2026-01-11 12:10:17,277 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: .
+2026-01-11 12:10:17,293 - utils.validacao_nomenclatura - WARNING - analisar_arquivo_python:781 - Erro de sintaxe em .\config.py: unmatched '}' (config.py, line 440)
+2026-01-11 12:10:18,288 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 1163 violações em 55 arquivos
+2026-01-11 12:10:18,289 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 1.79%
+2026-01-11 12:10:18,290 - utils.validacao_nomenclatura - INFO - salvar_relatorio:989 - Relatório salvo em: logs\relatorio_nomenclatura.txt
+2026-01-11 12:20:49,714 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: utils
+2026-01-11 12:20:49,760 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 166 violações em 7 arquivos
+2026-01-11 12:20:49,760 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 0.00%
+2026-01-11 12:25:09,769 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: scripts
+2026-01-11 12:25:09,921 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 306 violações em 21 arquivos
+2026-01-11 12:25:09,921 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 0.00%
+2026-01-11 12:25:09,922 - utils.validacao_nomenclatura - INFO - salvar_relatorio:989 - Relatório salvo em: logs\relatorio_nomenclatura.txt
+2026-01-11 12:29:29,835 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: utils
+2026-01-11 12:29:29,876 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 166 violações em 7 arquivos
+2026-01-11 12:29:29,877 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 0.00%
+2026-01-11 12:29:29,878 - utils.validacao_nomenclatura - INFO - salvar_relatorio:989 - Relatório salvo em: logs\relatorio_nomenclatura.txt
+2026-01-11 12:37:47,520 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: utils
+2026-01-11 12:37:47,569 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 166 violações em 7 arquivos
+2026-01-11 12:37:47,569 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 0.00%
+2026-01-11 12:40:02,311 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: utils
+2026-01-11 12:40:02,344 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 166 violações em 7 arquivos
+2026-01-11 12:40:02,344 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 0.00%
+2026-01-11 14:38:53,305 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:931 - Iniciando validação de nomenclatura do projeto: utils
+2026-01-11 14:38:53,336 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:970 - Validação concluída: 166 violações em 7 arquivos
+2026-01-11 14:38:53,336 - utils.validacao_nomenclatura - INFO - validar_projeto_completo:973 - Taxa de conformidade: 0.00%

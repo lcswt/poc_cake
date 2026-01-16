@@ -1,0 +1,201 @@
+{
+  "validacao_temporal": {
+    "nivel": "mensal",
+    "validacao_passou": true,
+    "erros": [],
+    "avisos": [],
+    "estatisticas": {
+      "custo_ingredientes": {
+        "total_original": 1421980.9825,
+        "total_agregado": 1421980.9825,
+        "diferenca_absoluta": 0.0,
+        "diferenca_percentual": 0.0
+      },
+      "custo_mao_obra": {
+        "total_original": 807614.18,
+        "total_agregado": 807614.18,
+        "diferenca_absoluta": 0.0,
+        "diferenca_percentual": 0.0
+      },
+      "custo_energia": {
+        "total_original": 215564.34,
+        "total_agregado": 215564.34,
+        "diferenca_absoluta": 0.0,
+        "diferenca_percentual": 0.0
+      },
+      "custo_logistica": {
+        "total_original": 181669.97999999998,
+        "total_agregado": 181669.97999999998,
+        "diferenca_absoluta": 0.0,
+        "diferenca_percentual": 0.0
+      },
+      "custo_total": {
+        "total_original": 2626829.4825000004,
+        "total_agregado": 2626829.4825000004,
+        "diferenca_absoluta": 0.0,
+        "diferenca_percentual": 0.0
+      },
+      "periodo": {
+        "original_inicio": "2019-01-01T00:00:00",
+        "original_fim": "2023-12-01T00:00:00",
+        "agregado_inicio": "2019-01-01T00:00:00",
+        "agregado_fim": "2023-12-01T00:00:00"
+      }
+    }
+  },
+  "estatisticas_mensais": {
+    "periodo_analise": {
+      "inicio": "2019-01-01T00:00:00",
+      "fim": "2023-12-01T00:00:00",
+      "total_meses": 60
+    },
+    "custos_medios_mensais": {
+      "custo_ingredientes": {
+        "media": 23699.683041666667,
+        "mediana": 23184.07,
+        "minimo": 18005.72,
+        "maximo": 35096.21625,
+        "desvio_padrao": 3851.8260278344515,
+        "coeficiente_variacao": 0.16252647856355357
+      },
+      "custo_mao_obra": {
+        "media": 13460.236333333334,
+        "mediana": 13578.975,
+        "minimo": 10150.06,
+        "maximo": 18618.35,
+        "desvio_padrao": 2025.1927947879192,
+        "coeficiente_variacao": 0.15045744700430488
+      },
+      "custo_energia": {
+        "media": 3592.739,
+        "mediana": 3599.145,
+        "minimo": 2538.95,
+        "maximo": 5164.65,
+        "desvio_padrao": 657.5463860874078,
+        "coeficiente_variacao": 0.18302091693479758
+      },
+      "custo_logistica": {
+        "media": 3027.8329999999996,
+        "mediana": 3039.88,
+        "minimo": 2013.0,
+        "maximo": 5242.81,
+        "desvio_padrao": 686.1179469299153,
+        "coeficiente_variacao": 0.22660362937120884
+      },
+      "custo_total": {
+        "media": 43780.491375000005,
+        "mediana": 43179.20999999999,
+        "minimo": 35165.98,
+        "maximo": 60863.34625,
+        "desvio_padrao": 5397.53177476813,
+        "coeficiente_variacao": 0.12328623104148816
+      }
+    },
+    "variabilidade": {
+      "custo_ingredientes": {
+        "quartil_1": 20669.3975,
+        "quartil_3": 26440.125,
+        "amplitude_interquartil": 5770.727500000001,
+        "outliers_baixos": 0,
+        "outliers_altos": 0
+      },
+      "custo_mao_obra": {
+        "quartil_1": 11883.627499999999,
+        "quartil_3": 14668.93,
+        "amplitude_interquartil": 2785.3025000000016,
+        "outliers_baixos": 0,
+        "outliers_altos": 0
+      },
+      "custo_energia": {
+        "quartil_1": 2967.865,
+        "quartil_3": 4203.88,
+        "amplitude_interquartil": 1236.0150000000003,
+        "outliers_baixos": 0,
+        "outliers_altos": 0
+      },
+      "custo_logistica": {
+        "quartil_1": 2435.075,
+        "quartil_3": 3570.6875,
+        "amplitude_interquartil": 1135.6125000000002,
+        "outliers_baixos": 0,
+        "outliers_altos": 0
+      },
+      "custo_total": {
+        "quartil_1": 39998.572499999995,
+        "quartil_3": 45983.534999999996,
+        "amplitude_interquartil": 5984.9625000000015,
+        "outliers_baixos": 0,
+        "outliers_altos": 3
+      }
+    },
+    "sazonalidade": {
+      "mes_01": {
+        "custo_total_medio": 43046.572,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": -1.6763616669206578
+      },
+      "mes_02": {
+        "custo_total_medio": 42042.592,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": -3.96957485039193
+      },
+      "mes_03": {
+        "custo_total_medio": 41716.106,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": -4.715308828577544
+      },
+      "mes_04": {
+        "custo_total_medio": 41994.928,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": -4.078445259341279
+      },
+      "mes_05": {
+        "custo_total_medio": 42337.63,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": -3.2956719526997484
+      },
+      "mes_06": {
+        "custo_total_medio": 42595.619999999995,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": -2.706391220808927
+      },
+      "mes_07": {
+        "custo_total_medio": 43484.87000000001,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": -0.675235397583509
+      },
+      "mes_08": {
+        "custo_total_medio": 44322.638,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": 1.2383292374593498
+      },
+      "mes_09": {
+        "custo_total_medio": 42469.969999999994,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": -2.9933911974052414
+      },
+      "mes_10": {
+        "custo_total_medio": 44535.884,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": 1.7254091977399446
+      },
+      "mes_11": {
+        "custo_total_medio": 39911.984000000004,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": -8.836144258556761
+      },
+      "mes_12": {
+        "custo_total_medio": 56907.10249999999,
+        "ocorrencias": 5,
+        "variacao_vs_media_geral": 29.982786197086135
+      }
+    }
+  },
+  "resumo_agregacao": {
+    "total_meses": 60,
+    "periodo_inicio": "2019-01-01T00:00:00",
+    "periodo_fim": "2023-12-01T00:00:00",
+    "custo_total_medio_mensal": 43780.491375000005,
+    "custo_medio_diario": 43780.491375000005
+  }
+}

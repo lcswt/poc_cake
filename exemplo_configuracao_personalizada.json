@@ -1,0 +1,31 @@
+{
+  "_comentario": "Exemplo de arquivo de configuração personalizada para POC Fábrica de Bolos ML",
+  "_instrucoes": "Modifique apenas os valores que deseja alterar. Valores não especificados usarão os padrões.",
+
+  "dados": {
+    "quantidade_min": 40,
+    "quantidade_max": 600,
+    "multiplicador_dezembro": 3.0,
+    "multiplicador_feriado": 2.0
+  },
+
+  "modelo": {
+    "meses_previsao": 18,
+    "parametros_xgboost": {
+      "n_estimators": 150,
+      "max_depth": 8,
+      "learning_rate": 0.05
+    }
+  },
+
+  "dashboard": {
+    "porta": 8502,
+    "tema": "dark",
+    "altura_grafico": 500
+  },
+
+  "testes": {
+    "max_examples": 200,
+    "deadline": 15000
+  }
+}
