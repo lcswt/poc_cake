@@ -1,0 +1,29 @@
+================================================================================
+RELATÓRIO DE INTEGRIDADE DO SISTEMA - DASHBOARD FÁBRICA DE BOLOS
+================================================================================
+Data/Hora: 2026-02-01T20:31:01.652246
+Status Geral: ❌ PROBLEMAS
+
+📋 STATUS DOS COMPONENTES:
+--------------------------------------------------
+✅ DIRETORIOS: OK
+✅ DADOS: OK
+   - Arquivos OK: 7/7
+   - Previsões: Disponíveis
+✅ MODELOS: OK
+   - Modelos encontrados: 3
+   - Modelo principal: Disponível
+❌ DEPENDENCIAS: PROBLEMAS
+   - Dependências OK: 5
+   - Faltando: scikit-learn
+✅ CONFIGURACOES: OK
+
+⚠️ ALERTAS:
+--------------------
+   • Componente crítico com problemas: dependencias
+
+💡 RECOMENDAÇÕES:
+-------------------------
+   1. Instale dependências faltando: pip install scikit-learn
+
+================================================================================

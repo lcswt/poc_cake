@@ -187,3 +187,33 @@ ZeroDivisionError: division by zero
 2026-01-11 15:44:03,604 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
 2026-01-11 15:44:03,604 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
 2026-01-11 15:44:04,952 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-02-01 20:29:17,267 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-02-01 20:29:17,267 - __main__ - INFO - executar_inicializacao_completa:728 - === INICIANDO INICIALIZAÇÃO COMPLETA DO DASHBOARD ===
+2026-02-01 20:29:17,268 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-02-01 20:29:27,783 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-02-01 20:29:27,785 - __main__ - INFO - gerar_relatorio_integridade:711 - Relatório de integridade salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_integridade_dashboard_20260201_202927.txt
+2026-02-01 20:29:31,607 - __main__ - INFO - carregar_dados_automaticamente:467 - Iniciando carregamento automático de dados...
+2026-02-01 20:29:31,815 - __main__ - INFO - carregar_dados_automaticamente:481 - ✅ Dados diários carregados: 1826 registros
+2026-02-01 20:29:31,848 - __main__ - INFO - carregar_dados_automaticamente:494 - ✅ Dados mensais carregados: 60 registros
+2026-02-01 20:29:31,850 - __main__ - INFO - carregar_dados_automaticamente:509 - ✅ Custos mensais carregados: 60 registros
+2026-02-01 20:29:31,852 - __main__ - INFO - carregar_dados_automaticamente:527 - ✅ Previsões carregadas: 12 registros
+2026-02-01 20:29:31,852 - __main__ - INFO - inicializar_dashboard:559 - Inicializando dashboard na porta 8501...
+2026-02-01 20:29:31,853 - __main__ - INFO - inicializar_dashboard:589 - Executando comando: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\.venv\Scripts\python.exe -m streamlit run C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\app\dashboard_streamlit.py --server.port 8501 --server.headless true --server.enableCORS false --server.enableXsrfProtection false
+2026-02-01 20:29:31,862 - __main__ - INFO - inicializar_dashboard:601 - Dashboard iniciado com PID: 43864
+2026-02-01 20:29:31,862 - __main__ - INFO - inicializar_dashboard:602 - Acesse o dashboard em: http://localhost:8501
+2026-02-01 20:29:31,869 - __main__ - INFO - executar_inicializacao_completa:777 - === INICIALIZAÇÃO COMPLETA FINALIZADA ===
+2026-02-01 20:31:01,651 - __main__ - INFO - __init__:65 - InicializadorDashboard inicializado
+2026-02-01 20:31:01,651 - __main__ - INFO - executar_inicializacao_completa:728 - === INICIANDO INICIALIZAÇÃO COMPLETA DO DASHBOARD ===
+2026-02-01 20:31:01,652 - __main__ - INFO - verificar_integridade_sistema:100 - Iniciando verificação de integridade do sistema...
+2026-02-01 20:31:03,437 - __main__ - WARNING - verificar_integridade_sistema:142 - ⚠️ Verificação de integridade encontrou problemas
+2026-02-01 20:31:03,438 - __main__ - INFO - gerar_relatorio_integridade:711 - Relatório de integridade salvo em: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\logs\relatorio_integridade_dashboard_20260201_203103.txt
+2026-02-01 20:31:09,244 - __main__ - INFO - carregar_dados_automaticamente:467 - Iniciando carregamento automático de dados...
+2026-02-01 20:31:09,260 - __main__ - INFO - carregar_dados_automaticamente:481 - ✅ Dados diários carregados: 1826 registros
+2026-02-01 20:31:09,263 - __main__ - INFO - carregar_dados_automaticamente:494 - ✅ Dados mensais carregados: 60 registros
+2026-02-01 20:31:09,265 - __main__ - INFO - carregar_dados_automaticamente:509 - ✅ Custos mensais carregados: 60 registros
+2026-02-01 20:31:09,267 - __main__ - INFO - carregar_dados_automaticamente:527 - ✅ Previsões carregadas: 12 registros
+2026-02-01 20:31:09,268 - __main__ - INFO - inicializar_dashboard:559 - Inicializando dashboard na porta 8501...
+2026-02-01 20:31:09,268 - __main__ - INFO - inicializar_dashboard:589 - Executando comando: C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\.venv\Scripts\python.exe -m streamlit run C:\Users\NextPage dev 08\Desktop\Study\poc\cake2.0\app\dashboard_streamlit.py --server.port 8501 --server.headless true --server.enableCORS false --server.enableXsrfProtection false
+2026-02-01 20:31:09,276 - __main__ - INFO - inicializar_dashboard:601 - Dashboard iniciado com PID: 46972
+2026-02-01 20:31:09,277 - __main__ - INFO - inicializar_dashboard:602 - Acesse o dashboard em: http://localhost:8501
+2026-02-01 20:31:09,277 - __main__ - INFO - executar_inicializacao_completa:777 - === INICIALIZAÇÃO COMPLETA FINALIZADA ===

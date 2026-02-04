@@ -1,0 +1,571 @@
+{
+  "inicio_pipeline": "2026-02-03T13:20:52.008792",
+  "etapas_executadas": [
+    "geracao",
+    "bronze-silver",
+    "silver-gold",
+    "treinamento"
+  ],
+  "etapas_puladas": [],
+  "etapas_falharam": [
+    "previsao"
+  ],
+  "resultados_por_etapa": {
+    "geracao": {
+      "sucesso": true,
+      "acao": "dados_existentes_mantidos",
+      "arquivos": {
+        "vendas": "C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\dados\\bronze\\vendas_diarias.csv",
+        "custos": "C:\\Users\\NextPage dev 08\\Desktop\\Study\\poc\\cake2.0\\dados\\bronze\\custos_producao.csv"
+      },
+      "tempo_execucao": 9.368563,
+      "inicio": "2026-02-03T13:20:52.009556",
+      "fim": "2026-02-03T13:21:01.378119"
+    },
+    "bronze-silver": {
+      "sucesso": true,
+      "relatorio": {
+        "timestamp": "2026-02-03T13:21:01.610652",
+        "processamento_sucesso": true,
+        "integridade_bronze": {
+          "vendas": {
+            "nome_dataset": "vendas_bronze",
+            "total_registros": 6389,
+            "total_colunas": 4,
+            "colunas": [
+              "data",
+              "tipo_bolo",
+              "quantidade_vendida",
+              "preco_unitario"
+            ],
+            "tipos_dados": {
+              "data": "object",
+              "tipo_bolo": "object",
+              "quantidade_vendida": "int64",
+              "preco_unitario": "float64"
+            },
+            "valores_ausentes": {
+              "data": 0,
+              "tipo_bolo": 0,
+              "quantidade_vendida": 0,
+              "preco_unitario": 0
+            },
+            "total_valores_ausentes": "0",
+            "registros_duplicados": "0",
+            "periodo_dados": {
+              "data_inicio": "2019-01-01",
+              "data_fim": "2023-12-31",
+              "dias_unicos": 1826
+            },
+            "validacao_passou": true,
+            "erros": []
+          },
+          "custos": {
+            "nome_dataset": "custos_bronze",
+            "total_registros": 60,
+            "total_colunas": 5,
+            "colunas": [
+              "data",
+              "custo_ingredientes",
+              "custo_mao_obra",
+              "custo_energia",
+              "custo_logistica"
+            ],
+            "tipos_dados": {
+              "data": "object",
+              "custo_ingredientes": "float64",
+              "custo_mao_obra": "float64",
+              "custo_energia": "float64",
+              "custo_logistica": "float64"
+            },
+            "valores_ausentes": {
+              "data": 0,
+              "custo_ingredientes": 0,
+              "custo_mao_obra": 0,
+              "custo_energia": 0,
+              "custo_logistica": 0
+            },
+            "total_valores_ausentes": "0",
+            "registros_duplicados": "0",
+            "periodo_dados": {
+              "data_inicio": "2019-01-01",
+              "data_fim": "2023-12-01",
+              "dias_unicos": 60
+            },
+            "validacao_passou": true,
+            "erros": []
+          }
+        },
+        "validacao_silver": {
+          "timestamp": "2026-02-03T13:21:01.553954",
+          "vendas": {
+            "total_registros": 6389,
+            "valores_ausentes": "0",
+            "receita_total_valida": "True",
+            "datas_validas": true,
+            "tipos_bolo_validos": true
+          },
+          "custos": {
+            "total_registros": 60,
+            "valores_ausentes": "0",
+            "custos_positivos": true,
+            "custo_total_valido": true,
+            "datas_validas": true
+          },
+          "validacao_geral": true,
+          "erros_criticos": [],
+          "avisos": []
+        },
+        "limpeza": {
+          "vendas": {
+            "tipo_dataset": "vendas",
+            "registros_originais": 6389,
+            "registros_finais": 6389,
+            "registros_removidos": 0,
+            "percentual_retido": 100.0,
+            "valores_ausentes_original": "0",
+            "valores_ausentes_final": "0",
+            "colunas": [
+              "data",
+              "tipo_bolo",
+              "quantidade_vendida",
+              "preco_unitario"
+            ],
+            "tipos_dados": {
+              "data": "datetime64[ns]",
+              "tipo_bolo": "object",
+              "quantidade_vendida": "int64",
+              "preco_unitario": "float64"
+            }
+          },
+          "custos": {
+            "tipo_dataset": "custos",
+            "registros_originais": 60,
+            "registros_finais": 60,
+            "registros_removidos": 0,
+            "percentual_retido": 100.0,
+            "valores_ausentes_original": "0",
+            "valores_ausentes_final": "0",
+            "colunas": [
+              "data",
+              "custo_ingredientes",
+              "custo_mao_obra",
+              "custo_energia",
+              "custo_logistica"
+            ],
+            "tipos_dados": {
+              "data": "datetime64[ns]",
+              "custo_ingredientes": "float64",
+              "custo_mao_obra": "float64",
+              "custo_energia": "float64",
+              "custo_logistica": "float64"
+            }
+          }
+        },
+        "enriquecimento": {
+          "vendas": {
+            "tipo_dataset": "vendas",
+            "registros_originais": 6389,
+            "registros_finais": 6389,
+            "colunas_originais": 4,
+            "colunas_finais": 15,
+            "colunas_adicionadas": [
+              "mes",
+              "eh_fim_semana",
+              "dia_ano",
+              "semana_ano",
+              "nome_feriado",
+              "trimestre",
+              "eh_dezembro",
+              "eh_feriado",
+              "receita_total",
+              "ano",
+              "dia_semana"
+            ],
+            "features_temporais": [
+              "mes",
+              "dia_semana",
+              "dia_ano",
+              "ano",
+              "trimestre",
+              "semana_ano"
+            ],
+            "indicadores": [
+              "eh_feriado",
+              "eh_fim_semana",
+              "eh_dezembro",
+              "nome_feriado"
+            ],
+            "receita_media": 3181.0373078729062,
+            "receita_total": 20323647.36
+          },
+          "custos": {
+            "tipo_dataset": "custos",
+            "registros_originais": 60,
+            "registros_finais": 60,
+            "colunas_originais": 5,
+            "colunas_finais": 16,
+            "colunas_adicionadas": [
+              "custo_total",
+              "mes",
+              "eh_fim_semana",
+              "dia_ano",
+              "semana_ano",
+              "nome_feriado",
+              "trimestre",
+              "eh_dezembro",
+              "eh_feriado",
+              "ano",
+              "dia_semana"
+            ],
+            "features_temporais": [
+              "mes",
+              "dia_semana",
+              "dia_ano",
+              "ano",
+              "trimestre",
+              "semana_ano"
+            ],
+            "indicadores": [
+              "eh_feriado",
+              "eh_fim_semana",
+              "eh_dezembro",
+              "nome_feriado"
+            ],
+            "custo_medio": 43780.49137499999,
+            "custo_total": 2626829.4824999995
+          }
+        },
+        "resumo": {
+          "registros_processados": {
+            "vendas": 6389,
+            "custos": 60
+          },
+          "qualidade_dados": true,
+          "erros_criticos": 0,
+          "avisos": 0
+        }
+      },
+      "dados_processados": {
+        "vendas_enriquecidas": "           data  tipo_bolo  quantidade_vendida  ...  eh_dezembro                nome_feriado  receita_total\n0    2019-01-01  chocolate                 108  ...        False  Confraternização Universal        2172.96\n1    2019-01-01    morango                  93  ...        False  Confraternização Universal        2084.13\n2    2019-01-01   baunilha                 194  ...        False  Confraternização Universal        3755.84\n3    2019-01-02  chocolate                 109  ...        False               Não é feriado        2511.36\n4    2019-01-02      limao                  83  ...        False               Não é feriado        1617.67\n...         ...        ...                 ...  ...          ...                         ...            ...\n6384 2023-12-30      limao                 261  ...         True               Não é feriado        5491.44\n6385 2023-12-31    morango                 216  ...         True               Não é feriado        4205.52\n6386 2023-12-31    cenoura                 286  ...         True               Não é feriado        6251.96\n6387 2023-12-31   baunilha                 216  ...         True               Não é feriado        4678.56\n6388 2023-12-31  chocolate                 286  ...         True               Não é feriado        5657.08\n\n[6389 rows x 15 columns]",
+        "custos_enriquecidos": "         data  custo_ingredientes  custo_mao_obra  ...  eh_dezembro                nome_feriado  custo_total\n0  2019-01-01         24394.27000        10150.06  ...        False  Confraternização Universal  40040.81000\n1  2019-02-01         25364.71000        14060.20  ...        False               Não é feriado  45883.15000\n2  2019-03-01         22219.22000        10178.78  ...        False               Não é feriado  38345.99000\n3  2019-04-01         18265.36000        11193.03  ...        False               Não é feriado  36348.04000\n4  2019-05-01         20204.41000        13535.59  ...        False          Dia do Trabalhador  39871.86000\n5  2019-06-01         26058.19000        14188.84  ...        False               Não é feriado  45738.49000\n6  2019-07-01         27572.13000        12019.57  ...        False               Não é feriado  44470.62000\n7  2019-08-01         26474.94000        13622.36  ...        False               Não é feriado  47671.02000\n8  2019-09-01         23362.28000        15838.69  ...        False               Não é feriado  45562.12000\n9  2019-10-01         26294.05000        13711.12  ...        False               Não é feriado  47383.28000\n10 2019-11-01         25045.72000        10274.95  ...        False               Não é feriado  40855.25000\n11 2019-12-01         26317.09000        15955.44  ...         True               Não é feriado  49633.66000\n12 2020-01-01         24356.84000        12188.99  ...        False  Confraternização Universal  42205.20000\n13 2020-02-01         20669.78000        15619.93  ...        False               Não é feriado  43304.04000\n14 2020-03-01         19711.39000        14374.76  ...        False               Não é feriado  39671.86000\n15 2020-04-01         27895.23000        13840.00  ...        False               Não é feriado  48718.36000\n16 2020-05-01         26428.52000        14656.00  ...        False          Dia do Trabalhador  46106.82000\n17 2020-06-01         21154.53000        11606.45  ...        False               Não é feriado  39568.77000\n18 2020-07-01         26763.68000        11888.07  ...        False               Não é feriado  45253.89000\n19 2020-08-01         27145.48000        12753.11  ...        False               Não é feriado  45421.61000\n20 2020-09-01         23613.68000        11576.45  ...        False               Não é feriado  42654.95000\n21 2020-10-01         21994.01000        11315.92  ...        False               Não é feriado  40824.06000\n22 2020-11-01         18909.09000        10282.70  ...        False               Não é feriado  35165.98000\n23 2020-12-01         35096.21625        17546.14  ...         True               Não é feriado  60188.76625\n24 2021-01-01         27961.21000        13174.69  ...        False  Confraternização Universal  49299.62000\n25 2021-02-01         18114.81000        14324.33  ...        False               Não é feriado  39376.50000\n26 2021-03-01         20668.25000        13845.77  ...        False               Não é feriado  40106.65000\n27 2021-04-01         22537.24000        15722.90  ...        False               Não é feriado  45038.63000\n28 2021-05-01         23005.86000        11071.91  ...        False          Dia do Trabalhador  42144.07000\n29 2021-06-01         20984.45000        13833.70  ...        False               Não é feriado  40841.77000\n30 2021-07-01         25625.11000        13236.27  ...        False               Não é feriado  45979.34000\n31 2021-08-01         18005.72000        11944.94  ...        False               Não é feriado  36347.81000\n32 2021-09-01         26787.22000        14989.99  ...        False               Não é feriado  47008.09000\n33 2021-10-01         26780.10000        15681.70  ...        False               Não é feriado  48105.09000\n34 2021-11-01         18692.13000        14563.61  ...        False               Não é feriado  39544.19000\n35 2021-12-01         31853.95000        18618.35  ...         True               Não é feriado  59957.27000\n36 2022-01-01         22231.38000        11270.79  ...        False  Confraternização Universal  40540.62000\n37 2022-02-01         20011.51000        11870.30  ...        False               Não é feriado  39671.87000\n38 2022-03-01         22381.00000        13105.46  ...        False    Carnaval (Segunda-feira)  40677.86000\n39 2022-04-01         21380.86000        13529.85  ...        False               Não é feriado  40311.37000\n40 2022-05-01         18709.93000        13786.62  ...        False          Dia do Trabalhador  39265.27000\n41 2022-06-01         26596.35000        10425.14  ...        False               Não é feriado  43335.46000\n42 2022-07-01         20142.37000        10793.87  ...        False               Não é feriado  38449.36000\n43 2022-08-01         22726.71000        14707.72  ...        False               Não é feriado  43930.24000\n44 2022-09-01         18969.31000        12586.31  ...        False               Não é feriado  37836.83000\n45 2022-10-01         25290.76000        14040.19  ...        False               Não é feriado  45996.12000\n46 2022-11-01         22026.21000        12035.82  ...        False               Não é feriado  40782.69000\n47 2022-12-01         27862.92000        17768.35  ...         True               Não é feriado  53892.47000\n48 2023-01-01         20498.06000        15539.59  ...        False  Confraternização Universal  43146.61000\n49 2023-02-01         23503.25000        10303.53  ...        False               Não é feriado  41977.40000\n50 2023-03-01         27689.96000        15558.20  ...        False               Não é feriado  49778.17000\n51 2023-04-01         22856.41000        11282.48  ...        False               Não é feriado  39558.24000\n52 2023-05-01         21789.73000        15911.85  ...        False          Dia do Trabalhador  44300.13000\n53 2023-06-01         22550.08000        12538.04  ...        False               Não é feriado  43493.61000\n54 2023-07-01         23557.68000        14310.45  ...        False               Não é feriado  43271.14000\n55 2023-08-01         27687.09000        13475.08  ...        False               Não é feriado  48242.51000\n56 2023-09-01         18571.65000        13505.07  ...        False               Não é feriado  39287.86000\n57 2023-10-01         19574.33000        15764.67  ...        False               Não é feriado  40370.87000\n58 2023-11-01         23950.35000        14051.28  ...        False               Não é feriado  43211.81000\n59 2023-12-01         35096.21625        16068.21  ...         True               Não é feriado  60863.34625\n\n[60 rows x 16 columns]"
+      },
+      "tempo_execucao": 0.23302,
+      "inicio": "2026-02-03T13:21:01.379010",
+      "fim": "2026-02-03T13:21:01.612030"
+    },
+    "silver-gold": {
+      "sucesso": true,
+      "datasets": {
+        "diario": "           data  demanda_total  ...  margem_sazonalidade_semanal  margem_dezembro_vs_media\n0    2019-01-01            395  ...                    -9.028690                  0.000000\n1    2019-01-02            512  ...                   -10.576720                  0.000000\n2    2019-01-03            552  ...                    -4.882670                  0.000000\n3    2019-01-04            513  ...                    -9.379030                  0.000000\n4    2019-01-05            729  ...                    19.435711                  0.000000\n...         ...            ...  ...                          ...                       ...\n1821 2023-12-27            481  ...                   -10.576720                  7.947561\n1822 2023-12-28            568  ...                    -4.882670                 14.256752\n1823 2023-12-29            920  ...                    -9.379030                 73.385215\n1824 2023-12-30            833  ...                    19.435711                 61.806706\n1825 2023-12-31           1004  ...                    19.492476                114.548386\n\n[1826 rows x 45 columns]",
+        "semanal": "          data  demanda_total  ...  receita_media_diaria  custo_medio_diario\n0   2018-12-31           3432  ...           9812.192857         5720.115714\n1   2019-01-07           3302  ...           9620.510000            0.000000\n2   2019-01-14           3208  ...           9001.117143            0.000000\n3   2019-01-21           3611  ...          10183.365714            0.000000\n4   2019-01-28           3958  ...          10998.737143         6554.735714\n..         ...            ...  ...                   ...                 ...\n256 2023-11-27           4306  ...          12389.508571         8694.763750\n257 2023-12-04           5715  ...          16000.940000            0.000000\n258 2023-12-11           5788  ...          17725.035714            0.000000\n259 2023-12-18           6230  ...          17337.301429            0.000000\n260 2023-12-25           5233  ...          14858.680000            0.000000\n\n[261 rows x 20 columns]",
+        "mensal": "         data  demanda_total  receita_total  ...  demanda_media_diaria  receita_media_diaria  custo_medio_diario\n0  2019-01-01          15788      311828.03  ...            509.290323          10058.968710         1291.639032\n1  2019-02-01          15356      304149.27  ...            548.428571          10862.473929         1638.683929\n2  2019-03-01          17094      339773.84  ...            551.419355          10960.446452         1236.967419\n3  2019-04-01          16838      342672.00  ...            561.266667          11422.400000         1211.601333\n4  2019-05-01          15928      316508.58  ...            513.806452          10209.954194         1286.189032\n5  2019-06-01          17598      349064.09  ...            586.600000          11635.469667         1524.616333\n6  2019-07-01          16264      326718.99  ...            524.645161          10539.322258         1434.536129\n7  2019-08-01          16915      335413.18  ...            545.645161          10819.780000         1537.774839\n8  2019-09-01          16031      319181.95  ...            534.366667          10639.398333         1518.737333\n9  2019-10-01          15993      322474.31  ...            515.903226          10402.397097         1528.492903\n10 2019-11-01          16069      320490.06  ...            535.633333          10683.002000         1361.841667\n11 2019-12-01          26495      532885.38  ...            854.677419          17189.850968         1601.085806\n12 2020-01-01          16155      326063.61  ...            521.129032          10518.180968         1361.458065\n13 2020-02-01          16622      332985.66  ...            573.172414          11482.264138         1493.242759\n14 2020-03-01          16060      325943.43  ...            518.064516          10514.304194         1279.737419\n15 2020-04-01          15699      314030.04  ...            523.300000          10467.668000         1623.945333\n16 2020-05-01          16883      337326.60  ...            544.612903          10881.503226         1487.316774\n17 2020-06-01          15074      308959.95  ...            502.466667          10298.665000         1318.959000\n18 2020-07-01          16510      330484.64  ...            532.580645          10660.794839         1459.802903\n19 2020-08-01          17052      337734.83  ...            550.064516          10894.671935         1465.213226\n20 2020-09-01          14674      289986.91  ...            489.133333           9666.230333         1421.831667\n21 2020-10-01          16473      329067.45  ...            531.387097          10615.079032         1316.905161\n22 2020-11-01          15341      308135.83  ...            511.366667          10271.194333         1172.199333\n23 2020-12-01          25690      529992.20  ...            828.709677          17096.522581         1941.573105\n24 2021-01-01          16648      340682.44  ...            537.032258          10989.756129         1590.310323\n25 2021-02-01          14918      303854.43  ...            532.785714          10851.943929         1406.303571\n26 2021-03-01          16747      333267.11  ...            540.225806          10750.551935         1293.762903\n27 2021-04-01          15506      310647.10  ...            516.866667          10354.903333         1501.287667\n28 2021-05-01          16653      327805.91  ...            537.193548          10574.384194         1359.486129\n29 2021-06-01          15356      308091.38  ...            511.866667          10269.712667         1361.392333\n30 2021-07-01          15693      311593.68  ...            506.225806          10051.409032         1483.204516\n31 2021-08-01          14907      307943.33  ...            480.870968           9933.655806         1172.510000\n32 2021-09-01          15529      316805.81  ...            517.633333          10560.193667         1566.936333\n33 2021-10-01          16743      331537.46  ...            540.096774          10694.756774         1551.777097\n34 2021-11-01          16627      334231.68  ...            554.233333          11141.056000         1318.139667\n35 2021-12-01          24574      486957.09  ...            792.709677          15708.293226         1934.105484\n36 2022-01-01          16899      334595.47  ...            545.129032          10793.402258         1307.761935\n37 2022-02-01          15569      310280.73  ...            556.035714          11081.454643         1416.852500\n38 2022-03-01          15790      312802.26  ...            509.354839          10090.395484         1312.189032\n39 2022-04-01          16310      320969.95  ...            543.666667          10698.998333         1343.712333\n40 2022-05-01          17348      339901.31  ...            559.612903          10964.558387         1266.621613\n41 2022-06-01          16115      317858.58  ...            537.166667          10595.286000         1444.515333\n42 2022-07-01          15769      323144.12  ...            508.677419          10424.003871         1240.301935\n43 2022-08-01          16440      331106.83  ...            530.322581          10680.865484         1417.104516\n44 2022-09-01          15573      319168.04  ...            519.100000          10638.934667         1261.227667\n45 2022-10-01          17128      338587.53  ...            552.516129          10922.178387         1483.745806\n46 2022-11-01          15910      314677.39  ...            530.333333          10489.246333         1359.423000\n47 2022-12-01          25613      521610.27  ...            826.225806          16826.137742         1738.466774\n48 2023-01-01          16762      336092.43  ...            540.709677          10841.691290         1391.826129\n49 2023-02-01          15325      302162.66  ...            547.321429          10791.523571         1499.192857\n50 2023-03-01          16363      325937.67  ...            527.838710          10514.118387         1605.747419\n51 2023-04-01          14620      289739.98  ...            487.333333           9657.999333         1318.608000\n52 2023-05-01          16241      322851.92  ...            523.903226          10414.578065         1429.036452\n53 2023-06-01          15895      323878.09  ...            529.833333          10795.936333         1449.787000\n54 2023-07-01          17188      345288.43  ...            554.451613          11138.336452         1395.843226\n55 2023-08-01          16051      328209.02  ...            517.774194          10587.387742         1556.210000\n56 2023-09-01          15486      314859.59  ...            516.200000          10495.319667         1309.595333\n57 2023-10-01          16616      334401.69  ...            536.000000          10787.151290         1302.286129\n58 2023-11-01          15088      304096.92  ...            502.933333          10136.564000         1440.393667\n59 2023-12-01          25249      506138.23  ...            814.483871          16327.039677         1963.333750\n\n[60 rows x 19 columns]",
+        "ml_features": "           data  demanda_total  ...  receita_total_lag_30d  custo_total_lag_30d\n0    2019-01-01            395  ...                    NaN                  NaN\n1    2019-01-02            512  ...                    NaN                  NaN\n2    2019-01-03            552  ...                    NaN                  NaN\n3    2019-01-04            513  ...                    NaN                  NaN\n4    2019-01-05            729  ...                    NaN                  NaN\n...         ...            ...  ...                    ...                  ...\n1821 2023-12-27            481  ...                7519.71              0.00000\n1822 2023-12-28            568  ...               13235.06              0.00000\n1823 2023-12-29            920  ...               10966.04              0.00000\n1824 2023-12-30            833  ...               10321.22              0.00000\n1825 2023-12-31           1004  ...               15584.83          60863.34625\n\n[1826 rows x 54 columns]",
+        "ml_features_completo": "           data  demanda_total  receita_total  ...  dezembro_fim_semana  mes_dia_semana  trimestre_feriado\n0    2019-01-01            395        8012.93  ...                    0               1                  1\n1    2019-01-02            512       10340.87  ...                    0               2                  0\n2    2019-01-03            552       10762.59  ...                    0               3                  0\n3    2019-01-04            513       10837.26  ...                    0               4                  0\n4    2019-01-05            729       14411.88  ...                    0               5                  0\n...         ...            ...            ...  ...                  ...             ...                ...\n1821 2023-12-27            481       10461.82  ...                    0              24                  0\n1822 2023-12-28            568       11073.28  ...                    0              36                  0\n1823 2023-12-29            920       16803.76  ...                    0              48                  0\n1824 2023-12-30            833       15681.62  ...                    1              60                  0\n1825 2023-12-31           1004       20793.12  ...                    1              72                  0\n\n[1826 rows x 214 columns]"
+      },
+      "arquivos_salvos": {
+        "diario": "dados/gold\\diario_agregado.csv",
+        "semanal": "dados/gold\\semanal_agregado.csv",
+        "mensal": "dados/gold\\mensal_agregado.csv",
+        "ml_features": "dados/gold\\ml_features_agregado.csv",
+        "ml_features_completo": "dados/gold\\ml_features_completo_agregado.csv"
+      },
+      "validacao_entrada": {
+        "timestamp": "2026-02-03T13:21:01.652616",
+        "validacao_passou": true,
+        "erros": [],
+        "avisos": [],
+        "estatisticas": {
+          "vendas": {
+            "total_registros": 6389,
+            "colunas": [
+              "data",
+              "tipo_bolo",
+              "quantidade_vendida",
+              "preco_unitario",
+              "mes",
+              "dia_semana",
+              "dia_ano",
+              "ano",
+              "trimestre",
+              "semana_ano",
+              "eh_feriado",
+              "eh_fim_semana",
+              "eh_dezembro",
+              "nome_feriado",
+              "receita_total"
+            ],
+            "valores_ausentes": "0",
+            "periodo_inicio": "2019-01-01",
+            "periodo_fim": "2023-12-31"
+          },
+          "custos": {
+            "total_registros": 60,
+            "colunas": [
+              "data",
+              "custo_ingredientes",
+              "custo_mao_obra",
+              "custo_energia",
+              "custo_logistica",
+              "mes",
+              "dia_semana",
+              "dia_ano",
+              "ano",
+              "trimestre",
+              "semana_ano",
+              "eh_feriado",
+              "eh_fim_semana",
+              "eh_dezembro",
+              "nome_feriado",
+              "custo_total"
+            ],
+            "valores_ausentes": "0",
+            "periodo_inicio": "2019-01-01",
+            "periodo_fim": "2023-12-01"
+          }
+        }
+      },
+      "validacao_agregados": {
+        "timestamp": "2026-02-03T13:21:02.422705",
+        "validacao_passou": true,
+        "erros": [],
+        "avisos": [],
+        "estatisticas": {
+          "diario": {
+            "total_registros": 1826,
+            "total_colunas": 45,
+            "valores_ausentes": "0",
+            "periodo_inicio": "2019-01-01 00:00:00",
+            "periodo_fim": "2023-12-31 00:00:00",
+            "colunas_numericas": 40,
+            "registros_com_dados": "1826"
+          },
+          "semanal": {
+            "total_registros": 261,
+            "total_colunas": 20,
+            "valores_ausentes": "0",
+            "periodo_inicio": "2018-12-31 00:00:00",
+            "periodo_fim": "2023-12-25 00:00:00",
+            "colunas_numericas": 17,
+            "registros_com_dados": "261"
+          },
+          "mensal": {
+            "total_registros": 60,
+            "total_colunas": 19,
+            "valores_ausentes": "0",
+            "periodo_inicio": "2019-01-01 00:00:00",
+            "periodo_fim": "2023-12-01 00:00:00",
+            "colunas_numericas": 16,
+            "registros_com_dados": "60"
+          },
+          "ml_features": {
+            "total_registros": 1826,
+            "total_colunas": 54,
+            "valores_ausentes": "114",
+            "periodo_inicio": "2019-01-01 00:00:00",
+            "periodo_fim": "2023-12-31 00:00:00",
+            "colunas_numericas": 49,
+            "registros_com_dados": "1826"
+          }
+        }
+      },
+      "validacao_ml": {
+        "timestamp": "2026-02-03T13:21:05.424760",
+        "validacao_passou": true,
+        "erros": [],
+        "avisos": [],
+        "estatisticas": {
+          "total_features": 214,
+          "total_registros": 1826,
+          "valores_ausentes": "0",
+          "features_temporais": 32,
+          "features_sazonais": 32,
+          "features_feriados": 7,
+          "features_lag": 32,
+          "features_ma": 64,
+          "features_tendencia": 12
+        }
+      },
+      "relatorio_validacao": {
+        "timestamp": "2026-02-03T13:21:05.829137",
+        "processamento_completo": {
+          "sucesso": true,
+          "etapas_validadas": 3,
+          "etapas_com_erro": 0
+        },
+        "validacao_entrada": {
+          "timestamp": "2026-02-03T13:21:01.652616",
+          "validacao_passou": true,
+          "erros": [],
+          "avisos": [],
+          "estatisticas": {
+            "vendas": {
+              "total_registros": 6389,
+              "colunas": [
+                "data",
+                "tipo_bolo",
+                "quantidade_vendida",
+                "preco_unitario",
+                "mes",
+                "dia_semana",
+                "dia_ano",
+                "ano",
+                "trimestre",
+                "semana_ano",
+                "eh_feriado",
+                "eh_fim_semana",
+                "eh_dezembro",
+                "nome_feriado",
+                "receita_total"
+              ],
+              "valores_ausentes": "0",
+              "periodo_inicio": "2019-01-01",
+              "periodo_fim": "2023-12-31"
+            },
+            "custos": {
+              "total_registros": 60,
+              "colunas": [
+                "data",
+                "custo_ingredientes",
+                "custo_mao_obra",
+                "custo_energia",
+                "custo_logistica",
+                "mes",
+                "dia_semana",
+                "dia_ano",
+                "ano",
+                "trimestre",
+                "semana_ano",
+                "eh_feriado",
+                "eh_fim_semana",
+                "eh_dezembro",
+                "nome_feriado",
+                "custo_total"
+              ],
+              "valores_ausentes": "0",
+              "periodo_inicio": "2019-01-01",
+              "periodo_fim": "2023-12-01"
+            }
+          }
+        },
+        "validacao_agregados": {
+          "timestamp": "2026-02-03T13:21:02.422705",
+          "validacao_passou": true,
+          "erros": [],
+          "avisos": [],
+          "estatisticas": {
+            "diario": {
+              "total_registros": 1826,
+              "total_colunas": 45,
+              "valores_ausentes": "0",
+              "periodo_inicio": "2019-01-01 00:00:00",
+              "periodo_fim": "2023-12-31 00:00:00",
+              "colunas_numericas": 40,
+              "registros_com_dados": "1826"
+            },
+            "semanal": {
+              "total_registros": 261,
+              "total_colunas": 20,
+              "valores_ausentes": "0",
+              "periodo_inicio": "2018-12-31 00:00:00",
+              "periodo_fim": "2023-12-25 00:00:00",
+              "colunas_numericas": 17,
+              "registros_com_dados": "261"
+            },
+            "mensal": {
+              "total_registros": 60,
+              "total_colunas": 19,
+              "valores_ausentes": "0",
+              "periodo_inicio": "2019-01-01 00:00:00",
+              "periodo_fim": "2023-12-01 00:00:00",
+              "colunas_numericas": 16,
+              "registros_com_dados": "60"
+            },
+            "ml_features": {
+              "total_registros": 1826,
+              "total_colunas": 54,
+              "valores_ausentes": "114",
+              "periodo_inicio": "2019-01-01 00:00:00",
+              "periodo_fim": "2023-12-31 00:00:00",
+              "colunas_numericas": 49,
+              "registros_com_dados": "1826"
+            }
+          }
+        },
+        "validacao_ml": {
+          "timestamp": "2026-02-03T13:21:05.424760",
+          "validacao_passou": true,
+          "erros": [],
+          "avisos": [],
+          "estatisticas": {
+            "total_features": 214,
+            "total_registros": 1826,
+            "valores_ausentes": "0",
+            "features_temporais": 32,
+            "features_sazonais": 32,
+            "features_feriados": 7,
+            "features_lag": 32,
+            "features_ma": 64,
+            "features_tendencia": 12
+          }
+        },
+        "resumo_erros": {
+          "total_erros": 0,
+          "total_avisos": 0,
+          "erros_por_etapa": {
+            "entrada": 0,
+            "agregados": 0,
+            "ml": 0
+          },
+          "avisos_por_etapa": {
+            "entrada": 0,
+            "agregados": 0,
+            "ml": 0
+          }
+        },
+        "recomendacoes": [
+          "Processamento executado com sucesso - dados prontos para uso"
+        ]
+      },
+      "resumo": {
+        "datasets_gerados": 5,
+        "total_registros_diarios": 1826,
+        "total_registros_semanais": 261,
+        "total_registros_mensais": 60,
+        "features_ml_basicas": 54,
+        "features_ml_completas": 214,
+        "periodo_inicio": "2019-01-01 00:00:00",
+        "periodo_fim": "2023-12-31 00:00:00",
+        "arquivos_gerados": 5
+      },
+      "tempo_execucao": 4.217966,
+      "inicio": "2026-02-03T13:21:01.612886",
+      "fim": "2026-02-03T13:21:05.830852"
+    },
+    "treinamento": {
+      "sucesso": true,
+      "modelo_salvo": "modelos\\versoes\\xgboost_demanda_20260203_132110_v1.pkl",
+      "id_versao": "20260203_132110_v1",
+      "metricas": {
+        "rmse_test": 24.151126609413197,
+        "mae_test": 18.325496673583984,
+        "rmse_val": 27.14958405852254,
+        "mae_val": 19.371469497680664
+      },
+      "features_utilizadas": 209,
+      "tempo_execucao": 5.16257,
+      "inicio": "2026-02-03T13:21:05.831773",
+      "fim": "2026-02-03T13:21:10.994343"
+    },
+    "previsao": {
+      "sucesso": false,
+      "erro": "name 'erro_padrao' is not defined",
+      "tempo_execucao": 0.897413,
+      "inicio": "2026-02-03T13:21:10.995858",
+      "fim": "2026-02-03T13:21:11.893271"
+    }
+  },
+  "fim_pipeline": "2026-02-03T13:21:11.894347",
+  "tempo_total": 19.885555,
+  "sucesso_geral": false
+}

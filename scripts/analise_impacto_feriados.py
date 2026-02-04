@@ -38,8 +38,25 @@ def quantificar_impacto_feriados(dados_diarios: pd.DataFrame) -> Dict[str, Any]:
     media_demanda_normais = dados_normais["demanda_total"].mean()
     media_receita_feriados = dados_feriados["receita_total"].mean()
     media_receita_normais = dados_normais["receita_total"].mean()
-    media_custo_feriados = dados_feriados["custo_total"].mean()
-    media_custo_normais = dados_normais["custo_total"].mean()
+
+    # Para custos, considerar apenas dias com custos registrados (não-zero)
+    # para evitar distorção estatística causada por dados ausentes
+    feriados_com_custo = dados_feriados[dados_feriados["custo_total"] > 0]
+    normais_com_custo = dados_normais[dados_normais["custo_total"] > 0]
+
+    # Se houver dados suficientes com custos, usar apenas esses
+    # Caso contrário, usar todos os dados (incluindo zeros)
+    if len(feriados_com_custo) >= 5 and len(normais_com_custo) >= 30:
+        media_custo_feriados = feriados_com_custo["custo_total"].mean()
+        media_custo_normais = normais_com_custo["custo_total"].mean()
+        total_feriados_custo = len(feriados_com_custo)
+        total_normais_custo = len(normais_com_custo)
+    else:
+        # Fallback para todos os dados se não houver dados suficientes
+        media_custo_feriados = dados_feriados["custo_total"].mean()
+        media_custo_normais = dados_normais["custo_total"].mean()
+        total_feriados_custo = len(dados_feriados)
+        total_normais_custo = len(dados_normais)
 
     # Calcular impacto percentual
     impacto_demanda_pct = (
@@ -48,9 +65,14 @@ def quantificar_impacto_feriados(dados_diarios: pd.DataFrame) -> Dict[str, Any]:
     impacto_receita_pct = (
         (media_receita_feriados - media_receita_normais) / media_receita_normais
     ) * 100
-    impacto_custo_pct = (
-        (media_custo_feriados - media_custo_normais) / media_custo_normais
-    ) * 100
+
+    # Para custos, só calcular impacto se houver dados válidos
+    if media_custo_normais > 0:
+        impacto_custo_pct = (
+            (media_custo_feriados - media_custo_normais) / media_custo_normais
+        ) * 100
+    else:
+        impacto_custo_pct = 0.0
 
     # Estatísticas descritivas
     stats_feriados = {
@@ -108,6 +130,23 @@ def quantificar_impacto_feriados(dados_diarios: pd.DataFrame) -> Dict[str, Any]:
             "demanda": round(impacto_demanda_pct, 2),
             "receita": round(impacto_receita_pct, 2),
             "custo": round(impacto_custo_pct, 2),
+        },
+        "qualidade_dados_custo": {
+            "feriados_com_custo_registrado": total_feriados_custo,
+            "feriados_total": len(dados_feriados),
+            "percentual_feriados_com_custo": round(
+                (total_feriados_custo / len(dados_feriados)) * 100, 1
+            ),
+            "dias_normais_com_custo_registrado": total_normais_custo,
+            "dias_normais_total": len(dados_normais),
+            "percentual_dias_normais_com_custo": round(
+                (total_normais_custo / len(dados_normais)) * 100, 1
+            ),
+            "aviso": (
+                "Cálculo baseado apenas em dias com custos registrados (não-zero)"
+                if total_feriados_custo < len(dados_feriados)
+                else None
+            ),
         },
         "estatisticas_feriados": stats_feriados,
         "estatisticas_dias_normais": stats_normais,
@@ -176,6 +215,10 @@ def comparar_feriados_vs_dias_normais(dados_diarios: pd.DataFrame) -> Dict[str, 
     ]
 
     # Comparação de variabilidade (coeficiente de variação)
+    # Para custos, tratar zeros como dados ausentes (NaN)
+    custos_feriados = dados_feriados["custo_total"].replace(0, np.nan)
+    custos_normais = dados_normais["custo_total"].replace(0, np.nan)
+
     cv_feriados = {
         "demanda": (
             dados_feriados["demanda_total"].std()
@@ -188,9 +231,10 @@ def comparar_feriados_vs_dias_normais(dados_diarios: pd.DataFrame) -> Dict[str, 
         )
         * 100,
         "custo": (
-            dados_feriados["custo_total"].std() / dados_feriados["custo_total"].mean()
-        )
-        * 100,
+            (custos_feriados.std() / custos_feriados.mean()) * 100
+            if custos_feriados.notna().sum() > 0
+            else 0.0
+        ),
     }
 
     cv_normais = {
@@ -203,9 +247,10 @@ def comparar_feriados_vs_dias_normais(dados_diarios: pd.DataFrame) -> Dict[str, 
         )
         * 100,
         "custo": (
-            dados_normais["custo_total"].std() / dados_normais["custo_total"].mean()
-        )
-        * 100,
+            (custos_normais.std() / custos_normais.mean()) * 100
+            if custos_normais.notna().sum() > 0
+            else 0.0
+        ),
     }
 
     # Análise de extremos
@@ -222,6 +267,19 @@ def comparar_feriados_vs_dias_normais(dados_diarios: pd.DataFrame) -> Dict[str, 
         "coeficiente_variacao": {
             "feriados": {k: round(v, 2) for k, v in cv_feriados.items()},
             "dias_normais": {k: round(v, 2) for k, v in cv_normais.items()},
+        },
+        "qualidade_dados_cv_custo": {
+            "feriados_com_custo_registrado": int(custos_feriados.notna().sum()),
+            "feriados_total": len(dados_feriados),
+            "percentual_feriados_com_custo": round(
+                (custos_feriados.notna().sum() / len(dados_feriados)) * 100, 1
+            ),
+            "dias_normais_com_custo_registrado": int(custos_normais.notna().sum()),
+            "dias_normais_total": len(dados_normais),
+            "percentual_dias_normais_com_custo": round(
+                (custos_normais.notna().sum() / len(dados_normais)) * 100, 1
+            ),
+            "observacao": "CV de custo calculado apenas com dias que possuem custos registrados (zeros tratados como dados ausentes)",
         },
         "percentis_demanda": {
             "feriados": {

@@ -581,24 +581,35 @@ class GeradorPrevisoes:
         if len(X_val) > 0:
             previsoes_val = self.modelo.predict(X_val)
             residuos = y_val - previsoes_val
-            erro_padrao = np.std(residuos)
+            erro_padrao_base = np.std(residuos)
         else:
             # Fallback: usar 15% da média como erro padrão
-            erro_padrao = np.mean(previsoes) * 0.15
+            erro_padrao_base = np.mean(previsoes) * 0.15
 
-        # Calcular intervalos de confiança
+        # Calcular intervalos de confiança com incerteza crescente
+        # A incerteza aumenta com o horizonte de previsão (raiz quadrada do tempo)
+        num_periodos = len(previsoes)
+        horizonte = np.arange(1, num_periodos + 1)
+
+        # Fator de crescimento da incerteza: sqrt(horizonte)
+        # Isso reflete que a incerteza acumula ao longo do tempo
+        fator_crescimento = np.sqrt(horizonte)
+
+        # Erro padrão crescente para cada período
+        erro_padrao_crescente = erro_padrao_base * fator_crescimento
+
         # 95% de confiança (aproximadamente 1.96 * erro_padrao)
-        margem_95 = 1.96 * erro_padrao
+        margem_95 = 1.96 * erro_padrao_crescente
         # 80% de confiança (aproximadamente 1.28 * erro_padrao)
-        margem_80 = 1.28 * erro_padrao
+        margem_80 = 1.28 * erro_padrao_crescente
 
         intervalos = {
             "limite_inferior_95": previsoes - margem_95,
             "limite_superior_95": previsoes + margem_95,
             "limite_inferior_80": previsoes - margem_80,
             "limite_superior_80": previsoes + margem_80,
-            "erro_padrao": erro_padrao,
-            "metodo": "erro_historico",
+            "erro_padrao": erro_padrao_base,
+            "metodo": "erro_historico_crescente",
         }
 
         # Garantir que limites inferiores não sejam negativos
@@ -609,7 +620,10 @@ class GeradorPrevisoes:
             intervalos["limite_inferior_80"], 0
         )
 
-        logger.info(f"Erro padrão estimado: {erro_padrao:.2f}")
+        logger.info(f"Erro padrão base estimado: {erro_padrao_base:.2f}")
+        logger.info(
+            f"Incerteza cresce de {erro_padrao_base:.2f} (mês 1) até {erro_padrao_crescente[-1]:.2f} (mês {num_periodos})"
+        )
 
         return intervalos
 

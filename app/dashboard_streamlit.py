@@ -670,9 +670,9 @@ class DashboardFabricaBolos:
             "🔮 Previsões",
             "💰 Análise de Custos",
             "🎯 Impacto de Feriados",
-            "📅 Padrões Semanais",
-            "🌊 Sazonalidade",
-            "⚙️ Configurações",
+            # "📅 Padrões Semanais",
+            # "🌊 Sazonalidade",
+            # "⚙️ Configurações",
         ]
 
         secao_selecionada = st.sidebar.radio("Selecione uma seção:", secoes, index=0)
@@ -709,44 +709,57 @@ class DashboardFabricaBolos:
         col1, col2, col3, col4 = st.columns(4)
 
         if self.dados_diarios is not None:
-            # Demanda total
+            # Demanda média anual
             demanda_total = self.dados_diarios["demanda_total"].sum()
-            demanda_media = self.dados_diarios["demanda_total"].mean()
+            demanda_media_diaria = self.dados_diarios["demanda_total"].mean()
+            # Calcular número de anos no período
+            anos_periodo = (
+                self.dados_diarios["data"].max() - self.dados_diarios["data"].min()
+            ).days / 365.25
+            demanda_media_anual = demanda_total / anos_periodo
             with col1:
                 st.metric(
-                    label="🧁 Demanda Total",
-                    value=f"{demanda_total:,.0f}",
-                    delta=f"Média: {demanda_media:,.0f}/dia",
-                    help="Total de bolos vendidos no período e média diária",
+                    label="🧁 Demanda Média Anual",
+                    value=f"{demanda_media_anual:,.0f}".replace(",", "."),
+                    delta=f"Média diária: {demanda_media_diaria:,.0f}".replace(",", ".")
+                    + " bolos",
+                    help="Média anual de bolos vendidos no período (2019-2023)",
                 )
 
-            # Receita total
+            # Receita média anual
             receita_total = self.dados_diarios["receita_total"].sum()
+            receita_media_anual = receita_total / anos_periodo
             with col2:
                 st.metric(
-                    label="💰 Receita Total",
-                    value=f"R$ {receita_total:,.2f}",
-                    help="Receita total gerada no período",
+                    label="💰 Receita Média Anual",
+                    value=f"R$ {receita_media_anual:,.2f}".replace(",", "X")
+                    .replace(".", ",")
+                    .replace("X", "."),
+                    help="Receita média anual gerada no período (2019-2023)",
                 )
 
-            # Custo total
+            # Custo médio anual
             custo_total = self.dados_diarios["custo_total"].sum()
+            custo_medio_anual = custo_total / anos_periodo
             with col3:
                 st.metric(
-                    label="💸 Custo Total",
-                    value=f"R$ {custo_total:,.2f}",
-                    help="Custo total de produção no período",
+                    label="💸 Custo Médio Anual",
+                    value=f"R$ {custo_medio_anual:,.2f}".replace(",", "X")
+                    .replace(".", ",")
+                    .replace("X", "."),
+                    help="Custo médio anual de produção no período (2019-2023)",
                 )
 
-            # Margem total
+            # Margem média anual
             margem_total = receita_total - custo_total
-            margem_percentual = (margem_total / receita_total) * 100
+            margem_media_anual = margem_total / anos_periodo
             with col4:
                 st.metric(
-                    label="📊 Margem Total",
-                    value=f"R$ {margem_total:,.2f}",
-                    delta=f"{margem_percentual:.1f}%",
-                    help="Margem de lucro total e percentual",
+                    label="📊 Margem Média Anual",
+                    value=f"R$ {margem_media_anual:,.2f}".replace(",", "X")
+                    .replace(".", ",")
+                    .replace("X", "."),
+                    help="Margem de lucro média anual (2019-2023)",
                 )
 
         # Indicadores de Performance do Modelo
@@ -1101,67 +1114,60 @@ class DashboardFabricaBolos:
     def _criar_grafico_demanda_total(
         self, dados, destacar_feriados, destacar_fins_semana, mostrar_media_movel
     ):
-        """Cria gráfico de linha da demanda total com destacamentos"""
+        """Cria gráfico de linha da demanda mensal agregada"""
         fig = go.Figure()
 
-        # Linha principal de demanda
+        # Agregar dados por mês
+        dados_mensais = dados.copy()
+        dados_mensais["ano_mes"] = dados_mensais["data"].dt.to_period("M")
+
+        # Agrupar por mês e somar a demanda
+        demanda_mensal = (
+            dados_mensais.groupby("ano_mes")
+            .agg(
+                {
+                    "demanda_total": "sum",
+                    "eh_feriado": "sum",  # Conta quantos feriados no mês
+                    "eh_fim_semana": "sum",  # Conta quantos fins de semana no mês
+                }
+            )
+            .reset_index()
+        )
+
+        # Converter ano_mes de volta para datetime (primeiro dia do mês)
+        demanda_mensal["data"] = demanda_mensal["ano_mes"].dt.to_timestamp()
+
+        # Linha principal de demanda mensal
         fig.add_trace(
             go.Scatter(
-                x=dados["data"],
-                y=dados["demanda_total"],
-                mode="lines",
-                name="Demanda Diária",
-                line=dict(color="#1f77b4", width=2),
-                hovertemplate="<b>%{x}</b><br>Demanda: %{y:,.0f} bolos<extra></extra>",
+                x=demanda_mensal["data"],
+                y=demanda_mensal["demanda_total"],
+                mode="lines+markers",
+                name="Demanda Mensal",
+                line=dict(color="#1f77b4", width=3),
+                marker=dict(size=8),
+                hovertemplate="<b>%{x|%B/%Y}</b><br>Demanda: %{y:,.0f} bolos<extra></extra>",
             )
         )
 
-        # Média móvel de 7 dias
-        if mostrar_media_movel and "demanda_total_ma_7d" in dados.columns:
-            fig.add_trace(
-                go.Scatter(
-                    x=dados["data"],
-                    y=dados["demanda_total_ma_7d"],
-                    mode="lines",
-                    name="Média Móvel (7 dias)",
-                    line=dict(color="#ff7f0e", width=2, dash="dash"),
-                    hovertemplate="<b>%{x}</b><br>Média 7d: %{y:,.0f} bolos<extra></extra>",
-                )
-            )
-
-        # Destacar feriados
+        # Destacar meses com feriados (se solicitado)
         if destacar_feriados:
-            feriados = dados[dados["eh_feriado"] == True]
-            if len(feriados) > 0:
+            meses_com_feriados = demanda_mensal[demanda_mensal["eh_feriado"] > 0]
+            if len(meses_com_feriados) > 0:
                 fig.add_trace(
                     go.Scatter(
-                        x=feriados["data"],
-                        y=feriados["demanda_total"],
+                        x=meses_com_feriados["data"],
+                        y=meses_com_feriados["demanda_total"],
                         mode="markers",
-                        name="Feriados",
-                        marker=dict(color="red", size=8, symbol="star"),
-                        hovertemplate="<b>%{x}</b><br>%{text}<br>Demanda: %{y:,.0f} bolos<extra></extra>",
-                        text=feriados["nome_feriado"].fillna("Feriado"),
-                    )
-                )
-
-        # Destacar fins de semana
-        if destacar_fins_semana:
-            fins_semana = dados[dados["eh_fim_semana"] == True]
-            if len(fins_semana) > 0:
-                fig.add_trace(
-                    go.Scatter(
-                        x=fins_semana["data"],
-                        y=fins_semana["demanda_total"],
-                        mode="markers",
-                        name="Fins de Semana",
-                        marker=dict(color="orange", size=6, symbol="diamond"),
-                        hovertemplate="<b>%{x}</b><br>Fim de Semana<br>Demanda: %{y:,.0f} bolos<extra></extra>",
+                        name="Meses com Feriados",
+                        marker=dict(color="red", size=12, symbol="star"),
+                        hovertemplate="<b>%{x|%B/%Y}</b><br>Demanda: %{y:,.0f} bolos<br>Feriados: %{text}<extra></extra>",
+                        text=meses_com_feriados["eh_feriado"].astype(int).astype(str),
                     )
                 )
 
         fig.update_layout(
-            title="Demanda Diária de Bolos",
+            title="Demanda Mensal de Bolos",
             xaxis_title="Data",
             yaxis_title="Quantidade de Bolos",
             hovermode="x unified",
@@ -1174,20 +1180,25 @@ class DashboardFabricaBolos:
     def _criar_grafico_por_tipo_bolo(
         self, dados, destacar_feriados, destacar_fins_semana
     ):
-        """Cria gráfico de linhas por tipo de bolo"""
-        # Agregar por data e tipo
+        """Cria gráfico de linhas por tipo de bolo com agregação mensal"""
+        # Adicionar coluna de ano_mes
+        dados_com_mes = dados.copy()
+        dados_com_mes["ano_mes"] = dados_com_mes["data"].dt.to_period("M")
+
+        # Agregar por mês e tipo
         dados_agrupados = (
-            dados.groupby(["data", "tipo_bolo"])
+            dados_com_mes.groupby(["ano_mes", "tipo_bolo"])
             .agg(
                 {
                     "quantidade_vendida": "sum",
-                    "eh_feriado": "first",
-                    "eh_fim_semana": "first",
-                    "nome_feriado": "first",
+                    "eh_feriado": "sum",  # Conta quantos feriados no mês
                 }
             )
             .reset_index()
         )
+
+        # Converter ano_mes de volta para datetime
+        dados_agrupados["data"] = dados_agrupados["ano_mes"].dt.to_timestamp()
 
         fig = go.Figure()
 
@@ -1201,36 +1212,38 @@ class DashboardFabricaBolos:
                 go.Scatter(
                     x=dados_tipo["data"],
                     y=dados_tipo["quantidade_vendida"],
-                    mode="lines",
+                    mode="lines+markers",
                     name=f"Bolo de {tipo.title()}",
                     line=dict(color=cores[i % len(cores)], width=2),
-                    hovertemplate=f"<b>%{{x}}</b><br>Bolo de {tipo.title()}: %{{y:,.0f}}<extra></extra>",
+                    marker=dict(size=6),
+                    hovertemplate=f"<b>%{{x|%B/%Y}}</b><br>Bolo de {tipo.title()}: %{{y:,.0f}}<extra></extra>",
                 )
             )
 
-        # Adicionar marcadores para feriados e fins de semana se solicitado
-        if destacar_feriados or destacar_fins_semana:
-            for tipo in sorted(dados_agrupados["tipo_bolo"].unique()):
+        # Adicionar marcadores para meses com feriados se solicitado
+        if destacar_feriados:
+            for i, tipo in enumerate(sorted(dados_agrupados["tipo_bolo"].unique())):
                 dados_tipo = dados_agrupados[dados_agrupados["tipo_bolo"] == tipo]
+                meses_com_feriados = dados_tipo[dados_tipo["eh_feriado"] > 0]
 
-                if destacar_feriados:
-                    feriados_tipo = dados_tipo[dados_tipo["eh_feriado"] == True]
-                    if len(feriados_tipo) > 0:
-                        fig.add_trace(
-                            go.Scatter(
-                                x=feriados_tipo["data"],
-                                y=feriados_tipo["quantidade_vendida"],
-                                mode="markers",
-                                name=f"Feriados - {tipo.title()}",
-                                marker=dict(color="red", size=6, symbol="star"),
-                                showlegend=False,
-                                hovertemplate=f"<b>%{{x}}</b><br>%{{text}}<br>Bolo de {tipo.title()}: %{{y:,.0f}}<extra></extra>",
-                                text=feriados_tipo["nome_feriado"].fillna("Feriado"),
-                            )
+                if len(meses_com_feriados) > 0:
+                    fig.add_trace(
+                        go.Scatter(
+                            x=meses_com_feriados["data"],
+                            y=meses_com_feriados["quantidade_vendida"],
+                            mode="markers",
+                            name=f"Meses com Feriados - {tipo.title()}",
+                            marker=dict(color="red", size=10, symbol="star"),
+                            showlegend=False,
+                            hovertemplate=f"<b>%{{x|%B/%Y}}</b><br>Bolo de {tipo.title()}: %{{y:,.0f}}<br>Feriados: %{{text}}<extra></extra>",
+                            text=meses_com_feriados["eh_feriado"]
+                            .astype(int)
+                            .astype(str),
                         )
+                    )
 
         fig.update_layout(
-            title="Demanda por Tipo de Bolo",
+            title="Demanda Mensal por Tipo de Bolo",
             xaxis_title="Data",
             yaxis_title="Quantidade Vendida",
             hovermode="x unified",
@@ -1461,16 +1474,20 @@ class DashboardFabricaBolos:
 
         st.markdown("---")
 
-        # Gráfico principal: Histórico + Previsões
-        st.subheader("📈 Demanda Histórica vs Previsões Futuras")
+        # Gráficos separados: Histórico e Previsões
+        if mostrar_historico_comparacao:
+            st.subheader("📊 Demanda Histórica Recente")
+            fig_historico = self._criar_grafico_historico_apenas(meses_historico)
+            st.plotly_chart(fig_historico, use_container_width=True)
 
-        fig_principal = self._criar_grafico_historico_previsoes(
+            st.markdown("---")
+
+        st.subheader("🔮 Previsões Futuras")
+        fig_previsoes = self._criar_grafico_previsoes_apenas(
             mostrar_intervalos_95,
             mostrar_intervalos_80,
-            mostrar_historico_comparacao,
-            meses_historico if mostrar_historico_comparacao else 12,
         )
-        st.plotly_chart(fig_principal, width="stretch")
+        st.plotly_chart(fig_previsoes, use_container_width=True)
 
         # Análise de confiança das previsões
         st.subheader("🎯 Análise de Confiança das Previsões")
@@ -1519,6 +1536,122 @@ class DashboardFabricaBolos:
         except Exception as e:
             st.sidebar.warning(f"⚠️ Erro ao carregar metadados: {str(e)}")
             return None
+
+    def _criar_grafico_historico_apenas(self, meses_historico):
+        """Cria gráfico apenas com dados históricos"""
+        fig = go.Figure()
+
+        if self.dados_mensais is not None:
+            # Filtrar últimos N meses históricos
+            dados_historicos = self.dados_mensais.tail(meses_historico).copy()
+
+            fig.add_trace(
+                go.Scatter(
+                    x=dados_historicos["data"],
+                    y=dados_historicos["demanda_total"],
+                    mode="lines+markers",
+                    name="Demanda Histórica",
+                    line=dict(color="#1f77b4", width=3),
+                    marker=dict(size=8),
+                    hovertemplate="<b>%{x|%b/%Y}</b><br>Demanda: %{y:,.0f} bolos<extra></extra>",
+                )
+            )
+
+        fig.update_layout(
+            title=f"Demanda Histórica - Últimos {meses_historico} Meses",
+            xaxis_title="Data",
+            yaxis_title="Demanda (bolos)",
+            hovermode="x unified",
+            showlegend=True,
+            height=500,
+        )
+
+        return fig
+
+    def _criar_grafico_previsoes_apenas(self, mostrar_ic_95, mostrar_ic_80):
+        """Cria gráfico apenas com previsões futuras"""
+        fig = go.Figure()
+
+        # Linha de previsão principal
+        fig.add_trace(
+            go.Scatter(
+                x=self.previsoes["data"],
+                y=self.previsoes["previsao_demanda"],
+                mode="lines+markers",
+                name="Previsão de Demanda",
+                line=dict(color="#ff7f0e", width=3),
+                marker=dict(size=10, symbol="diamond"),
+                hovertemplate="<b>%{x|%b/%Y}</b><br>Previsão: %{y:,.0f} bolos<extra></extra>",
+            )
+        )
+
+        # Intervalos de confiança 95%
+        if mostrar_ic_95 and "limite_inferior_95" in self.previsoes.columns:
+            fig.add_trace(
+                go.Scatter(
+                    x=self.previsoes["data"],
+                    y=self.previsoes["limite_superior_95"],
+                    mode="lines",
+                    line=dict(width=0),
+                    showlegend=False,
+                    hoverinfo="skip",
+                )
+            )
+            fig.add_trace(
+                go.Scatter(
+                    x=self.previsoes["data"],
+                    y=self.previsoes["limite_inferior_95"],
+                    mode="lines",
+                    line=dict(width=0),
+                    name="Intervalo 95%",
+                    fill="tonexty",
+                    fillcolor="rgba(255, 127, 14, 0.2)",
+                    hovertemplate="<b>%{x|%b/%Y}</b><br>IC 95%: %{y:,.0f} - "
+                    + "%{customdata:,.0f} bolos<extra></extra>",
+                    customdata=self.previsoes["limite_superior_95"],
+                )
+            )
+
+        # Intervalos de confiança 80%
+        if mostrar_ic_80 and "limite_inferior_80" in self.previsoes.columns:
+            fig.add_trace(
+                go.Scatter(
+                    x=self.previsoes["data"],
+                    y=self.previsoes["limite_superior_80"],
+                    mode="lines",
+                    line=dict(width=0),
+                    showlegend=False,
+                    hoverinfo="skip",
+                )
+            )
+            fig.add_trace(
+                go.Scatter(
+                    x=self.previsoes["data"],
+                    y=self.previsoes["limite_inferior_80"],
+                    mode="lines",
+                    line=dict(width=0),
+                    name="Intervalo 80%",
+                    fill="tonexty",
+                    fillcolor="rgba(255, 127, 14, 0.4)",
+                    hovertemplate="<b>%{x|%b/%Y}</b><br>IC 80%: %{y:,.0f} - "
+                    + "%{customdata:,.0f} bolos<extra></extra>",
+                    customdata=self.previsoes["limite_superior_80"],
+                )
+            )
+
+        fig.update_layout(
+            title="Previsões de Demanda Futura",
+            xaxis_title="Data",
+            yaxis_title="Demanda Prevista (bolos)",
+            hovermode="x unified",
+            showlegend=True,
+            height=500,
+            legend=dict(
+                orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1
+            ),
+        )
+
+        return fig
 
     def _criar_grafico_historico_previsoes(
         self, mostrar_ic_95, mostrar_ic_80, mostrar_historico, meses_historico
@@ -1668,6 +1801,19 @@ class DashboardFabricaBolos:
             previsoes_com_larguras["largura_ic_95"] = (
                 previsoes_com_larguras["limite_superior_95"]
                 - previsoes_com_larguras["limite_inferior_95"]
+            )
+
+            # DEBUG: Mostrar valores calculados
+            st.write("DEBUG - Larguras IC 95% calculadas:")
+            st.write(
+                previsoes_com_larguras[
+                    [
+                        "data",
+                        "limite_inferior_95",
+                        "limite_superior_95",
+                        "largura_ic_95",
+                    ]
+                ]
             )
 
         if "limite_inferior_80" in previsoes_com_larguras.columns:
@@ -1824,79 +1970,144 @@ class DashboardFabricaBolos:
             estatisticas_mensais, on="mes", how="left"
         )
 
-        # Calcular desvios das previsões em relação à média histórica
+        # Obter o último valor registrado para cada mês
+        dados_mensais_com_ano = self.dados_mensais.copy()
+        dados_mensais_com_ano["ano"] = dados_mensais_com_ano["data"].dt.year
+
+        ultimo_valor_por_mes = (
+            dados_mensais_com_ano.sort_values("ano")
+            .groupby("mes")["demanda_total"]
+            .last()
+            .reset_index()
+            .rename(columns={"demanda_total": "ultimo_valor_registrado"})
+        )
+
+        previsoes_por_mes = previsoes_por_mes.merge(
+            ultimo_valor_por_mes, on="mes", how="left"
+        )
+
+        # Calcular o valor absoluto da previsão (incremento + último valor)
+        previsoes_por_mes["previsao_valor_absoluto"] = (
+            previsoes_por_mes["ultimo_valor_registrado"]
+            + previsoes_por_mes["previsao_demanda"]
+        )
+
+        # Calcular desvios usando o valor absoluto da previsão vs média histórica
         previsoes_por_mes["desvio_absoluto"] = (
-            previsoes_por_mes["previsao_demanda"] - previsoes_por_mes["mean"]
+            previsoes_por_mes["previsao_valor_absoluto"] - previsoes_por_mes["mean"]
         )
         previsoes_por_mes["desvio_percentual"] = (
             previsoes_por_mes["desvio_absoluto"] / previsoes_por_mes["mean"]
         ) * 100
 
-        # Gráfico de comparação
-        fig = go.Figure()
+        # Mapear nomes dos meses para os gráficos
+        nomes_meses = {
+            1: "Jan",
+            2: "Fev",
+            3: "Mar",
+            4: "Abr",
+            5: "Mai",
+            6: "Jun",
+            7: "Jul",
+            8: "Ago",
+            9: "Set",
+            10: "Out",
+            11: "Nov",
+            12: "Dez",
+        }
+        previsoes_por_mes["mes_nome"] = previsoes_por_mes["mes"].map(nomes_meses)
 
-        # Média histórica
-        fig.add_trace(
-            go.Scatter(
-                x=previsoes_por_mes["mes"],
-                y=previsoes_por_mes["mean"],
-                mode="lines+markers",
-                name="Média Histórica",
-                line=dict(color="blue", width=2),
-                marker=dict(size=6),
+        # Criar dois gráficos separados
+        col1, col2 = st.columns(2)
+
+        with col1:
+            # Gráfico 1: Padrões Históricos
+            fig_historico = go.Figure()
+
+            fig_historico.add_trace(
+                go.Scatter(
+                    x=previsoes_por_mes["mes_nome"],
+                    y=previsoes_por_mes["mean"],
+                    mode="lines+markers",
+                    name="Média Histórica",
+                    line=dict(color="#1f77b4", width=3),
+                    marker=dict(size=8),
+                    hovertemplate="<b>%{x}</b><br>Média: %{y:,.0f} bolos<extra></extra>",
+                )
             )
-        )
 
-        # Previsões
-        fig.add_trace(
-            go.Scatter(
-                x=previsoes_por_mes["mes"],
-                y=previsoes_por_mes["previsao_demanda"],
-                mode="lines+markers",
-                name="Previsões",
-                line=dict(color="orange", width=2, dash="dash"),
-                marker=dict(size=8, symbol="diamond"),
+            # Faixa de variação histórica (min-max)
+            fig_historico.add_trace(
+                go.Scatter(
+                    x=previsoes_por_mes["mes_nome"],
+                    y=previsoes_por_mes["max"],
+                    mode="lines",
+                    line=dict(width=0),
+                    showlegend=False,
+                    hoverinfo="skip",
+                )
             )
-        )
-
-        # Faixa de variação histórica (min-max)
-        fig.add_trace(
-            go.Scatter(
-                x=previsoes_por_mes["mes"],
-                y=previsoes_por_mes["max"],
-                mode="lines",
-                line=dict(width=0),
-                showlegend=False,
-                hoverinfo="skip",
+            fig_historico.add_trace(
+                go.Scatter(
+                    x=previsoes_por_mes["mes_nome"],
+                    y=previsoes_por_mes["min"],
+                    mode="lines",
+                    line=dict(width=0),
+                    name="Faixa (Min-Max)",
+                    fill="tonexty",
+                    fillcolor="rgba(31, 119, 180, 0.2)",
+                    hovertemplate="<b>%{x}</b><br>Min: %{y:,.0f}<br>Max: %{customdata:,.0f} bolos<extra></extra>",
+                    customdata=previsoes_por_mes["max"],
+                )
             )
-        )
-        fig.add_trace(
-            go.Scatter(
-                x=previsoes_por_mes["mes"],
-                y=previsoes_por_mes["min"],
-                mode="lines",
-                line=dict(width=0),
-                name="Faixa Histórica (Min-Max)",
-                fill="tonexty",
-                fillcolor="rgba(0, 0, 255, 0.1)",
+
+            fig_historico.update_layout(
+                title="📊 Padrões Históricos por Mês",
+                xaxis_title="Mês",
+                yaxis_title="Demanda Histórica (bolos)",
+                showlegend=True,
+                height=450,
             )
-        )
 
-        fig.update_layout(
-            title="Previsões vs Padrões Históricos por Mês",
-            xaxis_title="Mês",
-            yaxis_title="Demanda (bolos)",
-            showlegend=True,
-            height=400,
-        )
+            st.plotly_chart(fig_historico, use_container_width=True)
 
-        st.plotly_chart(fig, width="stretch")
+        with col2:
+            # Gráfico 2: Previsões Futuras
+            fig_previsoes = go.Figure()
+
+            fig_previsoes.add_trace(
+                go.Scatter(
+                    x=previsoes_por_mes["mes_nome"],
+                    y=previsoes_por_mes["previsao_demanda"],
+                    mode="lines+markers",
+                    name="Previsões",
+                    line=dict(color="#ff7f0e", width=3),
+                    marker=dict(size=10, symbol="diamond"),
+                    hovertemplate="<b>%{x}</b><br>Previsão: %{y:,.0f} bolos<extra></extra>",
+                )
+            )
+
+            fig_previsoes.update_layout(
+                title="🔮 Previsões por Mês",
+                xaxis_title="Mês",
+                yaxis_title="Demanda Prevista (bolos)",
+                showlegend=True,
+                height=450,
+            )
+
+            st.plotly_chart(fig_previsoes, use_container_width=True)
 
         # Tabela de desvios
         st.markdown("**📊 Análise de Desvios:**")
 
         desvios_formatados = previsoes_por_mes[
-            ["mes", "previsao_demanda", "mean", "desvio_absoluto", "desvio_percentual"]
+            [
+                "mes",
+                "previsao_valor_absoluto",
+                "mean",
+                "desvio_absoluto",
+                "desvio_percentual",
+            ]
         ].copy()
 
         # Mapear nomes dos meses
@@ -1916,9 +2127,9 @@ class DashboardFabricaBolos:
         }
 
         desvios_formatados["Mês"] = desvios_formatados["mes"].map(nomes_meses)
-        desvios_formatados["Previsão"] = desvios_formatados["previsao_demanda"].apply(
-            lambda x: f"{x:,.0f}"
-        )
+        desvios_formatados["Previsão"] = desvios_formatados[
+            "previsao_valor_absoluto"
+        ].apply(lambda x: f"{x:,.0f}")
         desvios_formatados["Média Histórica"] = desvios_formatados["mean"].apply(
             lambda x: f"{x:,.0f}"
         )
@@ -2052,10 +2263,23 @@ class DashboardFabricaBolos:
 
         # Gráfico principal: Custos mensais por categoria
         st.subheader("📈 Custos Mensais por Categoria")
-        fig_custos_categoria = self._criar_grafico_custos_categoria(
+
+        fig_historico, fig_projecoes = self._criar_grafico_custos_categoria(
             custos_filtrados, estimativas_custos, mostrar_projecoes
         )
-        st.plotly_chart(fig_custos_categoria, width="stretch")
+
+        if mostrar_projecoes and fig_projecoes is not None:
+            # Mostrar ambos os gráficos lado a lado
+            col1, col2 = st.columns(2)
+
+            with col1:
+                st.plotly_chart(fig_historico, use_container_width=True)
+
+            with col2:
+                st.plotly_chart(fig_projecoes, use_container_width=True)
+        else:
+            # Mostrar apenas o gráfico histórico em largura total
+            st.plotly_chart(fig_historico, use_container_width=True)
 
         # Breakdown de custos
         if mostrar_breakdown:
@@ -2076,10 +2300,19 @@ class DashboardFabricaBolos:
         # Comparação histórico vs projetado
         if mostrar_projecoes and estimativas_custos is not None:
             st.subheader("📊 Comparação: Histórico vs Projetado")
-            fig_comparacao = self._criar_grafico_comparacao_custos(
+
+            fig_historico, fig_projetado = self._criar_grafico_comparacao_custos(
                 custos_filtrados, estimativas_custos
             )
-            st.plotly_chart(fig_comparacao, width="stretch")
+
+            if fig_historico is not None and fig_projetado is not None:
+                col1, col2 = st.columns(2)
+
+                with col1:
+                    st.plotly_chart(fig_historico, use_container_width=True)
+
+                with col2:
+                    st.plotly_chart(fig_projetado, use_container_width=True)
 
         # Análise de tendências
         if mostrar_tendencias:
@@ -2194,9 +2427,7 @@ class DashboardFabricaBolos:
     def _criar_grafico_custos_categoria(
         self, custos_filtrados, estimativas_custos, mostrar_projecoes
     ):
-        """Cria gráfico de linhas dos custos mensais por categoria"""
-        fig = go.Figure()
-
+        """Cria gráficos separados dos custos mensais por categoria (histórico e projeções)"""
         # Cores para cada categoria
         cores = {
             "Ingredientes": "#1f77b4",
@@ -2206,150 +2437,66 @@ class DashboardFabricaBolos:
             "Total": "#9467bd",
         }
 
-        # Dados históricos
-        fig.add_trace(
+        # Gráfico 1: Dados históricos
+        fig_historico = go.Figure()
+
+        fig_historico.add_trace(
             go.Scatter(
                 x=custos_filtrados["data"],
                 y=custos_filtrados["custo_ingredientes_mensal"],
                 mode="lines+markers",
                 name="Ingredientes",
                 line=dict(color=cores["Ingredientes"], width=2),
-                hovertemplate="<b>%{x}</b><br>Ingredientes: R$ %{y:,.2f}<extra></extra>",
+                hovertemplate="<b>%{x|%b/%Y}</b><br>Ingredientes: R$ %{y:,.2f}<extra></extra>",
             )
         )
 
-        fig.add_trace(
+        fig_historico.add_trace(
             go.Scatter(
                 x=custos_filtrados["data"],
                 y=custos_filtrados["custo_mao_obra_mensal"],
                 mode="lines+markers",
                 name="Mão de Obra",
                 line=dict(color=cores["Mão de Obra"], width=2),
-                hovertemplate="<b>%{x}</b><br>Mão de Obra: R$ %{y:,.2f}<extra></extra>",
+                hovertemplate="<b>%{x|%b/%Y}</b><br>Mão de Obra: R$ %{y:,.2f}<extra></extra>",
             )
         )
 
-        fig.add_trace(
+        fig_historico.add_trace(
             go.Scatter(
                 x=custos_filtrados["data"],
                 y=custos_filtrados["custo_energia_mensal"],
                 mode="lines+markers",
                 name="Energia",
                 line=dict(color=cores["Energia"], width=2),
-                hovertemplate="<b>%{x}</b><br>Energia: R$ %{y:,.2f}<extra></extra>",
+                hovertemplate="<b>%{x|%b/%Y}</b><br>Energia: R$ %{y:,.2f}<extra></extra>",
             )
         )
 
-        fig.add_trace(
+        fig_historico.add_trace(
             go.Scatter(
                 x=custos_filtrados["data"],
                 y=custos_filtrados["custo_logistica_mensal"],
                 mode="lines+markers",
                 name="Logística",
                 line=dict(color=cores["Logística"], width=2),
-                hovertemplate="<b>%{x}</b><br>Logística: R$ %{y:,.2f}<extra></extra>",
+                hovertemplate="<b>%{x|%b/%Y}</b><br>Logística: R$ %{y:,.2f}<extra></extra>",
             )
         )
 
-        fig.add_trace(
+        fig_historico.add_trace(
             go.Scatter(
                 x=custos_filtrados["data"],
                 y=custos_filtrados["custo_total_mensal"],
                 mode="lines+markers",
                 name="Total",
                 line=dict(color=cores["Total"], width=3),
-                hovertemplate="<b>%{x}</b><br>Total: R$ %{y:,.2f}<extra></extra>",
+                hovertemplate="<b>%{x|%b/%Y}</b><br>Total: R$ %{y:,.2f}<extra></extra>",
             )
         )
 
-        # Adicionar projeções se disponível e solicitado
-        if mostrar_projecoes and estimativas_custos is not None:
-            try:
-                custos_projetados = estimativas_custos.get("projecoes_custos", {}).get(
-                    "custos_projetados", []
-                )
-                if custos_projetados:
-                    datas_projecao = [
-                        pd.to_datetime(item["data"]) for item in custos_projetados
-                    ]
-
-                    # Projeções por categoria
-                    fig.add_trace(
-                        go.Scatter(
-                            x=datas_projecao,
-                            y=[
-                                item["custo_ingredientes_projetado"]
-                                for item in custos_projetados
-                            ],
-                            mode="lines+markers",
-                            name="Ingredientes (Projeção)",
-                            line=dict(
-                                color=cores["Ingredientes"], width=2, dash="dash"
-                            ),
-                            hovertemplate="<b>%{x}</b><br>Ingredientes (Proj.): R$ %{y:,.2f}<extra></extra>",
-                        )
-                    )
-
-                    fig.add_trace(
-                        go.Scatter(
-                            x=datas_projecao,
-                            y=[
-                                item["custo_mao_obra_projetado"]
-                                for item in custos_projetados
-                            ],
-                            mode="lines+markers",
-                            name="Mão de Obra (Projeção)",
-                            line=dict(color=cores["Mão de Obra"], width=2, dash="dash"),
-                            hovertemplate="<b>%{x}</b><br>Mão de Obra (Proj.): R$ %{y:,.2f}<extra></extra>",
-                        )
-                    )
-
-                    fig.add_trace(
-                        go.Scatter(
-                            x=datas_projecao,
-                            y=[
-                                item["custo_energia_projetado"]
-                                for item in custos_projetados
-                            ],
-                            mode="lines+markers",
-                            name="Energia (Projeção)",
-                            line=dict(color=cores["Energia"], width=2, dash="dash"),
-                            hovertemplate="<b>%{x}</b><br>Energia (Proj.): R$ %{y:,.2f}<extra></extra>",
-                        )
-                    )
-
-                    fig.add_trace(
-                        go.Scatter(
-                            x=datas_projecao,
-                            y=[
-                                item["custo_logistica_projetado"]
-                                for item in custos_projetados
-                            ],
-                            mode="lines+markers",
-                            name="Logística (Projeção)",
-                            line=dict(color=cores["Logística"], width=2, dash="dash"),
-                            hovertemplate="<b>%{x}</b><br>Logística (Proj.): R$ %{y:,.2f}<extra></extra>",
-                        )
-                    )
-
-                    fig.add_trace(
-                        go.Scatter(
-                            x=datas_projecao,
-                            y=[
-                                item["custo_total_projetado"]
-                                for item in custos_projetados
-                            ],
-                            mode="lines+markers",
-                            name="Total (Projeção)",
-                            line=dict(color=cores["Total"], width=3, dash="dash"),
-                            hovertemplate="<b>%{x}</b><br>Total (Proj.): R$ %{y:,.2f}<extra></extra>",
-                        )
-                    )
-            except Exception as e:
-                st.sidebar.warning(f"⚠️ Erro ao adicionar projeções: {str(e)}")
-
-        fig.update_layout(
-            title="Evolução dos Custos Mensais por Categoria",
+        fig_historico.update_layout(
+            title="📊 Custos Históricos por Categoria",
             xaxis_title="Data",
             yaxis_title="Custo (R$)",
             hovermode="x unified",
@@ -2357,7 +2504,103 @@ class DashboardFabricaBolos:
             height=500,
         )
 
-        return fig
+        # Gráfico 2: Projeções (se disponível)
+        fig_projecoes = None
+        if mostrar_projecoes and estimativas_custos is not None:
+            try:
+                custos_projetados = estimativas_custos.get("projecoes_custos", {}).get(
+                    "custos_projetados", []
+                )
+                if custos_projetados:
+                    fig_projecoes = go.Figure()
+
+                    datas_projecao = [
+                        pd.to_datetime(item["data"]) for item in custos_projetados
+                    ]
+
+                    # Projeções por categoria
+                    fig_projecoes.add_trace(
+                        go.Scatter(
+                            x=datas_projecao,
+                            y=[
+                                item["custo_ingredientes_projetado"]
+                                for item in custos_projetados
+                            ],
+                            mode="lines+markers",
+                            name="Ingredientes",
+                            line=dict(color=cores["Ingredientes"], width=2),
+                            hovertemplate="<b>%{x|%b/%Y}</b><br>Ingredientes: R$ %{y:,.2f}<extra></extra>",
+                        )
+                    )
+
+                    fig_projecoes.add_trace(
+                        go.Scatter(
+                            x=datas_projecao,
+                            y=[
+                                item["custo_mao_obra_projetado"]
+                                for item in custos_projetados
+                            ],
+                            mode="lines+markers",
+                            name="Mão de Obra",
+                            line=dict(color=cores["Mão de Obra"], width=2),
+                            hovertemplate="<b>%{x|%b/%Y}</b><br>Mão de Obra: R$ %{y:,.2f}<extra></extra>",
+                        )
+                    )
+
+                    fig_projecoes.add_trace(
+                        go.Scatter(
+                            x=datas_projecao,
+                            y=[
+                                item["custo_energia_projetado"]
+                                for item in custos_projetados
+                            ],
+                            mode="lines+markers",
+                            name="Energia",
+                            line=dict(color=cores["Energia"], width=2),
+                            hovertemplate="<b>%{x|%b/%Y}</b><br>Energia: R$ %{y:,.2f}<extra></extra>",
+                        )
+                    )
+
+                    fig_projecoes.add_trace(
+                        go.Scatter(
+                            x=datas_projecao,
+                            y=[
+                                item["custo_logistica_projetado"]
+                                for item in custos_projetados
+                            ],
+                            mode="lines+markers",
+                            name="Logística",
+                            line=dict(color=cores["Logística"], width=2),
+                            hovertemplate="<b>%{x|%b/%Y}</b><br>Logística: R$ %{y:,.2f}<extra></extra>",
+                        )
+                    )
+
+                    fig_projecoes.add_trace(
+                        go.Scatter(
+                            x=datas_projecao,
+                            y=[
+                                item["custo_total_projetado"]
+                                for item in custos_projetados
+                            ],
+                            mode="lines+markers",
+                            name="Total",
+                            line=dict(color=cores["Total"], width=3),
+                            hovertemplate="<b>%{x|%b/%Y}</b><br>Total: R$ %{y:,.2f}<extra></extra>",
+                        )
+                    )
+
+                    fig_projecoes.update_layout(
+                        title="🔮 Projeções de Custos por Categoria",
+                        xaxis_title="Data",
+                        yaxis_title="Custo Projetado (R$)",
+                        hovermode="x unified",
+                        showlegend=True,
+                        height=500,
+                    )
+            except Exception as e:
+                st.sidebar.warning(f"⚠️ Erro ao criar projeções: {str(e)}")
+
+        return fig_historico, fig_projecoes
 
     def _criar_grafico_pizza_custos(self, custos_filtrados):
         """Cria gráfico de pizza com breakdown de custos"""
@@ -2442,30 +2685,17 @@ class DashboardFabricaBolos:
         return fig
 
     def _criar_grafico_comparacao_custos(self, custos_filtrados, estimativas_custos):
-        """Cria gráfico comparando custos históricos vs projetados"""
+        """Cria gráficos separados comparando custos históricos vs projetados"""
         try:
             custos_projetados = estimativas_custos.get("projecoes_custos", {}).get(
                 "custos_projetados", []
             )
             if not custos_projetados:
                 st.warning("⚠️ Dados de projeção não disponíveis para comparação.")
-                return go.Figure()
-
-            fig = go.Figure()
+                return None, None
 
             # Dados históricos (últimos 12 meses)
             custos_recentes = custos_filtrados.tail(12).copy()
-
-            fig.add_trace(
-                go.Bar(
-                    x=custos_recentes["data"],
-                    y=custos_recentes["custo_total_mensal"],
-                    name="Histórico",
-                    marker_color="#1f77b4",
-                    opacity=0.7,
-                    hovertemplate="<b>%{x}</b><br>Histórico: R$ %{y:,.2f}<extra></extra>",
-                )
-            )
 
             # Dados projetados
             datas_projecao = [
@@ -2475,31 +2705,55 @@ class DashboardFabricaBolos:
                 item["custo_total_projetado"] for item in custos_projetados
             ]
 
-            fig.add_trace(
+            # Gráfico 1: Custos Históricos
+            fig_historico = go.Figure()
+
+            fig_historico.add_trace(
+                go.Bar(
+                    x=custos_recentes["data"],
+                    y=custos_recentes["custo_total_mensal"],
+                    name="Histórico",
+                    marker_color="#1f77b4",
+                    opacity=0.8,
+                    hovertemplate="<b>%{x|%b/%Y}</b><br>Custo: R$ %{y:,.2f}<extra></extra>",
+                )
+            )
+
+            fig_historico.update_layout(
+                title="💰 Custos Históricos (Últimos 12 Meses)",
+                xaxis_title="Data",
+                yaxis_title="Custo Total (R$)",
+                showlegend=True,
+                height=450,
+            )
+
+            # Gráfico 2: Custos Projetados
+            fig_projetado = go.Figure()
+
+            fig_projetado.add_trace(
                 go.Bar(
                     x=datas_projecao,
                     y=custos_projecao,
                     name="Projetado",
                     marker_color="#ff7f0e",
-                    opacity=0.7,
-                    hovertemplate="<b>%{x}</b><br>Projetado: R$ %{y:,.2f}<extra></extra>",
+                    opacity=0.8,
+                    hovertemplate="<b>%{x|%b/%Y}</b><br>Projeção: R$ %{y:,.2f}<extra></extra>",
                 )
             )
 
-            fig.update_layout(
-                title="Comparação: Custos Históricos vs Projetados",
+            fig_projetado.update_layout(
+                title="🔮 Custos Projetados (Próximos Meses)",
                 xaxis_title="Data",
-                yaxis_title="Custo Total (R$)",
-                barmode="group",
+                yaxis_title="Custo Projetado (R$)",
                 showlegend=True,
-                height=400,
+                height=450,
             )
 
-            return fig
+            return fig_historico, fig_projetado
 
         except Exception as e:
             st.warning(f"⚠️ Erro ao criar gráfico de comparação: {str(e)}")
-            return go.Figure()
+            return None, None
 
     def _criar_grafico_tendencia_custos_total(self, custos_filtrados):
         """Cria gráfico de tendência dos custos totais"""
@@ -2778,10 +3032,37 @@ class DashboardFabricaBolos:
 
         with col4:
             impacto_custo = impacto_geral.get("impacto_percentual", {}).get("custo", 0)
+
+            # Verificar qualidade dos dados de custo
+            qualidade_custo = impacto_geral.get("qualidade_dados_custo", {})
+            percentual_feriados_com_custo = qualidade_custo.get(
+                "percentual_feriados_com_custo", 100
+            )
+
+            help_text = "Impacto percentual médio dos feriados nos custos"
+            if percentual_feriados_com_custo < 50:
+                help_text += f"\n⚠️ Atenção: Apenas {percentual_feriados_com_custo:.0f}% dos feriados têm custos registrados"
+
             st.metric(
                 "💸 Impacto nos Custos",
                 f"{impacto_custo:+.1f}%",
-                help="Impacto percentual médio dos feriados nos custos",
+                help=help_text,
+            )
+
+        # Mostrar aviso se houver dados limitados de custos
+        qualidade_custo = impacto_geral.get("qualidade_dados_custo", {})
+        if qualidade_custo.get("aviso"):
+            percentual_feriados = qualidade_custo.get(
+                "percentual_feriados_com_custo", 0
+            )
+            percentual_normais = qualidade_custo.get(
+                "percentual_dias_normais_com_custo", 0
+            )
+
+            st.info(
+                f"ℹ️ **Dados de Custos Limitados:** O cálculo de impacto nos custos considera apenas dias com custos registrados "
+                f"({percentual_feriados:.0f}% dos feriados e {percentual_normais:.0f}% dos dias normais têm custos). "
+                f"Isso evita distorções causadas por dados ausentes."
             )
 
     def _mostrar_comparacao_feriados_vs_normais(self):
@@ -3183,20 +3464,72 @@ class DashboardFabricaBolos:
             st.metric(
                 "💸 CV Custo - Feriados",
                 f"{cv_feriados.get('custo', 0):.1f}%",
-                help="Coeficiente de variação do custo em feriados",
+                help="Coeficiente de variação do custo em feriados (calculado apenas com dias que possuem custos registrados)",
             )
             st.metric(
                 "💸 CV Custo - Dias Normais",
                 f"{cv_normais.get('custo', 0):.1f}%",
-                help="Coeficiente de variação do custo em dias normais",
+                help="Coeficiente de variação do custo em dias normais (calculado apenas com dias que possuem custos registrados)",
             )
+
+        # Aviso sobre qualidade dos dados de custo
+        qualidade_cv_custo = comparacao_detalhada.get("qualidade_dados_cv_custo", {})
+        if qualidade_cv_custo:
+            perc_feriados = qualidade_cv_custo.get("percentual_feriados_com_custo", 0)
+            perc_normais = qualidade_cv_custo.get(
+                "percentual_dias_normais_com_custo", 0
+            )
+
+            if perc_feriados < 50 or perc_normais < 50:
+                st.info(
+                    f"ℹ️ **Dados de Custo Limitados**: CV calculado com base em "
+                    f"{perc_feriados:.1f}% dos feriados e {perc_normais:.1f}% dos dias normais "
+                    f"(dias sem custo registrado foram excluídos do cálculo)."
+                )
 
         # Interpretação dos coeficientes de variação
         st.markdown("**💡 Interpretação:**")
+
+        # Interpretação de demanda
         if cv_feriados.get("demanda", 0) < cv_normais.get("demanda", 0):
             st.info(
                 "📊 A demanda em feriados é mais previsível (menor variabilidade) que em dias normais."
             )
+        else:
+            st.info(
+                "📊 A demanda em feriados é mais volátil (maior variabilidade) que em dias normais."
+            )
+
+        # Interpretação de custos
+        cv_custo_feriados = cv_feriados.get("custo", 0)
+        cv_custo_normais = cv_normais.get("custo", 0)
+
+        if cv_custo_feriados > 0 and cv_custo_normais > 0:
+            if cv_custo_feriados < 15:
+                interpretacao_feriados = "muito previsíveis"
+            elif cv_custo_feriados < 30:
+                interpretacao_feriados = "moderadamente previsíveis"
+            else:
+                interpretacao_feriados = "imprevisíveis"
+
+            if cv_custo_normais < 15:
+                interpretacao_normais = "muito previsíveis"
+            elif cv_custo_normais < 30:
+                interpretacao_normais = "moderadamente previsíveis"
+            else:
+                interpretacao_normais = "imprevisíveis"
+
+            if cv_custo_feriados < cv_custo_normais:
+                st.info(
+                    f"💸 Os custos em feriados são **{interpretacao_feriados}** (CV={cv_custo_feriados:.1f}%), "
+                    f"mais estáveis que em dias normais (CV={cv_custo_normais:.1f}%)."
+                )
+            else:
+                st.info(
+                    f"💸 Os custos em dias normais são **{interpretacao_normais}** (CV={cv_custo_normais:.1f}%), "
+                    f"mais estáveis que em feriados (CV={cv_custo_feriados:.1f}%)."
+                )
+
         else:
             st.info(
                 "📊 A demanda em feriados é mais volátil (maior variabilidade) que em dias normais."

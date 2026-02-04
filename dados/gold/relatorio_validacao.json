@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-01-11T16:07:01.006410",
+  "timestamp": "2026-02-03T13:21:05.829137",
   "processamento_completo": {
     "sucesso": true,
     "etapas_validadas": 3,
     "etapas_com_erro": 0
   },
   "validacao_entrada": {
-    "timestamp": "2026-01-11T16:06:57.348869",
+    "timestamp": "2026-02-03T13:21:01.652616",
     "validacao_passou": true,
     "erros": [],
     "avisos": [],
@@ -61,7 +61,7 @@
     }
   },
   "validacao_agregados": {
-    "timestamp": "2026-01-11T16:06:58.082542",
+    "timestamp": "2026-02-03T13:21:02.422705",
     "validacao_passou": true,
     "erros": [],
     "avisos": [],
@@ -105,7 +105,7 @@
     }
   },
   "validacao_ml": {
-    "timestamp": "2026-01-11T16:07:00.622070",
+    "timestamp": "2026-02-03T13:21:05.424760",
     "validacao_passou": true,
     "erros": [],
     "avisos": [],
